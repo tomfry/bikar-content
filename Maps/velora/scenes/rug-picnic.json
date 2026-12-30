@@ -3,6 +3,6 @@
     {"model": "base:man-sitting", "at": [-0.1, 1.35], "yaw": 350, "tint": {"clothes": "#ee5a45", "clothes-legs": "#2f5f9f", "clothes-sleeve": "#ee5a45", "skin": "#c98a62", "skin-face": "#c98a62", "skin-hand": "#c98a62", "skin-forearm": "#c98a62", "hair": "#3a2418"}},
     {"model": "base:woman-sitting", "at": [0.75, -1.45], "yaw": 190, "tint": {"clothes": "#f0b52a", "clothes-legs": "#2f7f86", "clothes-sleeve": "#f0b52a", "skin": "#f0c2a0", "skin-face": "#f0c2a0", "skin-hand": "#f0c2a0", "skin-forearm": "#f0c2a0", "hair": "#8a3a22"}},
     {"model": "base:stereo-80s", "at": [-1.25, 1.5], "yaw": 8},
-    {"model": "base:bike-parked", "at": [1.75, 0.7], "yaw": 20, "tint": {"paint": "#1fb0b4"}},
-    {"model": "base:bike-parked", "at": [1.95, -0.2], "yaw": 8, "tint": {"paint": "#ef6f9f"}, "from": "balanced"}
+    {"model": "base:bike-parked", "at": [1.75, 0.7], "slope": true, "yaw": 20, "tint": {"paint": "#1fb0b4"}},
+    {"model": "base:bike-parked", "at": [1.95, -0.2], "slope": true, "yaw": 8, "tint": {"paint": "#ef6f9f"}, "from": "balanced"}
 ] }

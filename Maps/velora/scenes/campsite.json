@@ -4,5 +4,5 @@
     {"model": "base:deckchairs", "at": [-1.8, -0.8], "yaw": 10},
     {"model": "base:man-headband", "at": [-2.2, -2.6], "yaw": 250, "tint": {"clothes": "#1fb0b4", "clothes-legs": "#33507a", "clothes-sleeve": "#1fb0b4", "skin": "#e0a884", "skin-face": "#e0a884", "skin-hand": "#e0a884", "skin-forearm": "#e0a884", "hair": "#c79a4c"}},
     {"model": "base:woman-visor", "at": [-1.3, 2.2], "yaw": 290, "tint": {"clothes": "#8a5bd0", "clothes-legs": "#1f8f96", "clothes-sleeve": "#8a5bd0", "skin": "#8a5a3c", "skin-face": "#8a5a3c", "skin-hand": "#8a5a3c", "skin-forearm": "#8a5a3c", "hair": "#6b4526"}},
-    {"model": "base:coupe-80s", "at": [-1.0, 5.0], "yaw": 95, "tint": {"paint": "#ee5a45"}, "from": "spectacular"}
+    {"model": "base:coupe-80s", "at": [-1.0, 5.0], "slope": true, "yaw": 95, "tint": {"paint": "#ee5a45"}, "from": "spectacular"}
 ] }

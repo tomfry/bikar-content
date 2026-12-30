@@ -2,5 +2,5 @@
     {"model": "base:fruit-stand", "at": [0.3, 0]},
     {"model": "base:woman-sunhat", "at": [0.2, -2.4], "yaw": 270, "tint": {"clothes": "#2f6fd0", "clothes-legs": "#f0ece0", "clothes-sleeve": "#2f6fd0", "skin": "#c98a62", "skin-face": "#c98a62", "skin-hand": "#c98a62", "skin-forearm": "#c98a62", "hair": "#6b4526"}},
     {"model": "base:man-cap", "at": [-1.9, 0.6], "yaw": 100, "tint": {"clothes": "#ee5a45", "clothes-legs": "#d8453a", "clothes-sleeve": "#ee5a45", "skin": "#f0c2a0", "skin-face": "#f0c2a0", "skin-hand": "#f0c2a0", "skin-forearm": "#f0c2a0", "hair": "#1f1a18"}, "from": "spectacular"},
-    {"model": "base:scooter", "at": [0.5, 2.5], "yaw": 20, "tint": {"paint": "#7fd0c4"}, "from": "spectacular"}
+    {"model": "base:scooter", "at": [0.5, 2.5], "slope": true, "yaw": 20, "tint": {"paint": "#7fd0c4"}, "from": "spectacular"}
 ] }

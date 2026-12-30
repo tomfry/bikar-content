@@ -1,5 +1,5 @@
 { "pieces": [
-    {"model": "base:coupe-80s", "at": [1.8, -1.2], "yaw": 6, "tint": {"paint": "#f0b52a"}},
+    {"model": "base:coupe-80s", "at": [1.8, -1.2], "slope": true, "yaw": 6, "tint": {"paint": "#f0b52a"}},
     {"model": "base:towels", "at": [-1.6, 1.4], "yaw": 15},
     {"model": "base:parasol-80s", "at": [-1.0, 2.9], "tint": {"paint": "#ee5a45", "accent": "#f6f0e2"}},
     {"model": "base:woman-bighair", "at": [-2.2, -0.6], "yaw": 240, "tint": {"clothes": "#ee5a45", "clothes-legs": "#e8d8b0", "clothes-sleeve": "#ee5a45", "skin": "#8a5a3c", "skin-face": "#8a5a3c", "skin-hand": "#8a5a3c", "skin-forearm": "#8a5a3c", "hair": "#1f1a18"}},

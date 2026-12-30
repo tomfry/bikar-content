@@ -1,6 +1,6 @@
 { "pieces": [
     {"model": "base:bike-upturned", "at": [-0.2, 0.1], "tint": {"paint": "#ee5a45"}},
     {"model": "base:man-kneeling", "at": [0.72, 0.45], "yaw": 270, "tint": {"clothes": "#f0b52a", "clothes-legs": "#26304a", "clothes-sleeve": "#f0b52a", "skin": "#f0c2a0", "skin-face": "#f0c2a0", "skin-hand": "#f0c2a0", "skin-forearm": "#f0c2a0", "hair": "#c79a4c"}},
-    {"model": "base:bike-parked", "at": [0.75, -1.3], "yaw": 12, "tint": {"paint": "#1fb0b4"}},
+    {"model": "base:bike-parked", "at": [0.75, -1.3], "slope": true, "yaw": 12, "tint": {"paint": "#1fb0b4"}},
     {"model": "base:woman-visor", "at": [-0.35, -1.45], "yaw": 200, "tint": {"clothes": "#1fb0b4", "clothes-legs": "#26304a", "clothes-sleeve": "#1fb0b4", "skin": "#c98a62", "skin-face": "#c98a62", "skin-hand": "#c98a62", "skin-forearm": "#c98a62", "hair": "#3a2418"}}
 ] }

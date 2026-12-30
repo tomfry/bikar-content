@@ -1,6 +1,6 @@
 { "pieces": [
     { "model": "base:scene-farmstead-warm", "at": [0, 0] },
-    { "model": "base:tractor", "from": "spectacular", "at": [-10.5, -7], "yaw": -51.322, "tint": { "paint": "#2e5a9a" } },
+    { "model": "base:tractor", "from": "spectacular", "at": [-10.5, -7], "slope": true, "yaw": -51.322, "tint": { "paint": "#2e5a9a" } },
     { "model": "base:man", "at": [-9.5, -4.2], "yaw": -126.051, "tint": { "clothes": "#c8402e", "clothes-legs": "#2e3440" } },
     { "model": "base:dog", "at": [-13.6, 3.2], "yaw": -107.189 },
     { "model": "base:hen", "at": [-5.7978, -0.6207], "yaw": -173.984, "tint": { "paint": "#e8e0d0" } },

@@ -15,6 +15,6 @@
     {"model": "harbour-container", "at": [9, -11], "yaw": 90, "lift": 2.59, "tint": {"paint": "#4d6b57"}},
     {"model": "harbour-container", "at": [12, 7], "yaw": 12, "tint": {"paint": "#7c8287"}},
     {"model": "base:quay-crates", "at": [3, -6]},
-    {"model": "base:pickup", "at": [4, 6], "yaw": 75, "tint": {"paint": "#e4e2dc"}},
+    {"model": "base:pickup", "at": [4, 6], "slope": true, "yaw": 75, "tint": {"paint": "#e4e2dc"}},
     {"model": "base:quay-crates", "at": [-3, 9], "yaw": 90}
 ] }

@@ -1,6 +1,6 @@
 { "pieces": [
-    {"model": "base:scooter", "at": [-0.4, -1.1], "yaw": 78, "tint": {"paint": "#f2f0e6"}},
-    {"model": "base:scooter", "at": [-0.4, 0], "yaw": 82, "tint": {"paint": "#ee5a45"}},
-    {"model": "base:scooter", "at": [-0.4, 1.15], "yaw": 76, "tint": {"paint": "#7fd0c4"}},
+    {"model": "base:scooter", "at": [-0.4, -1.1], "slope": true, "yaw": 78, "tint": {"paint": "#f2f0e6"}},
+    {"model": "base:scooter", "at": [-0.4, 0], "slope": true, "yaw": 82, "tint": {"paint": "#ee5a45"}},
+    {"model": "base:scooter", "at": [-0.4, 1.15], "slope": true, "yaw": 76, "tint": {"paint": "#7fd0c4"}},
     {"model": "base:oleander-pink", "at": [1.4, 0.2]}
 ] }

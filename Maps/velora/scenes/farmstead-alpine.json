@@ -1,6 +1,6 @@
 { "pieces": [
     { "model": "base:scene-farmstead-alpine", "at": [0, 0] },
-    { "model": "base:tractor", "from": "spectacular", "at": [-10.5, -7], "yaw": -29.178, "tint": { "paint": "#2e7a3a" } },
+    { "model": "base:tractor", "from": "spectacular", "at": [-10.5, -7], "slope": true, "yaw": -29.178, "tint": { "paint": "#2e7a3a" } },
     { "model": "base:man", "at": [-9.5, -4.2], "yaw": -126.051, "tint": { "clothes": "#3a8a5a", "clothes-legs": "#8a8a80" } },
     { "model": "base:dog", "at": [-13.6, 3.2], "yaw": -107.189 },
     { "model": "base:hen", "at": [-8.1166, 1.7994], "yaw": 40.348, "tint": { "paint": "#e8e0d0" } },

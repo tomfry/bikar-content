@@ -1,6 +1,6 @@
 { "pieces": [
     {"model": "base:surf-rack", "at": [2.2, -1.4]},
-    {"model": "base:convertible-80s", "at": [-1.6, 4.0], "yaw": 172, "tint": {"paint": "#19a7ad"}},
+    {"model": "base:convertible-80s", "at": [-1.6, 4.0], "slope": true, "yaw": 172, "tint": {"paint": "#19a7ad"}},
     {"model": "base:beach-flag", "at": [-3.2, -5.2]},
     {"model": "base:beach-flag", "at": [3.4, 1.6], "from": "balanced"},
     {"model": "base:man-headband", "at": [-0.6, -2.6], "yaw": 60, "tint": {"clothes": "#ee5a45", "clothes-legs": "#1f8f96", "clothes-sleeve": "#ee5a45", "skin": "#8a5a3c", "skin-face": "#8a5a3c", "skin-hand": "#8a5a3c", "skin-forearm": "#8a5a3c", "hair": "#3a2418"}},

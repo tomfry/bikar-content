@@ -1,5 +1,5 @@
 { "pieces": [
-    {"model": "base:camper-80s", "at": [1.2, 0.2], "tint": {"paint": "#e8743a"}},
+    {"model": "base:camper-80s", "at": [1.2, 0.2], "slope": true, "tint": {"paint": "#e8743a"}},
     {"model": "base:woman-chair", "at": [-0.6, -0.7], "yaw": 260, "tint": {"clothes": "#1fb0b4", "clothes-legs": "#f0ece0", "clothes-sleeve": "#1fb0b4", "skin": "#f0c2a0", "skin-face": "#f0c2a0", "skin-hand": "#f0c2a0", "skin-forearm": "#f0c2a0", "hair": "#3a2418", "clothes-hat": "#f6f0e2"}},
     {"model": "base:man-bucket", "at": [-0.75, 0.75], "yaw": 300, "tint": {"clothes": "#2f6fd0", "clothes-legs": "#ee5a45", "clothes-sleeve": "#2f6fd0", "skin": "#8a5a3c", "skin-face": "#8a5a3c", "skin-hand": "#8a5a3c", "skin-forearm": "#8a5a3c", "hair": "#1f1a18", "clothes-hat": "#f6f0e2"}},
     {"model": "base:stereo-80s", "at": [-1.2, 1.7], "yaw": -10}

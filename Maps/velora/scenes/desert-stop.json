@@ -1,6 +1,6 @@
 { "pieces": [
     {"model": "base:sign-motel", "at": [1.6, -3.0], "yaw": -90},
-    {"model": "base:convertible-80s", "at": [-0.4, 1.2], "yaw": 184, "tint": {"paint": "#ef6f9f"}},
+    {"model": "base:convertible-80s", "at": [-0.4, 1.2], "slope": true, "yaw": 184, "tint": {"paint": "#ef6f9f"}},
     {"model": "base:woman-visor", "at": [-2.1, -0.6], "yaw": 265, "tint": {"clothes": "#8a5bd0", "clothes-legs": "#f0ece0", "clothes-sleeve": "#8a5bd0", "skin": "#e0a884", "skin-face": "#e0a884", "skin-hand": "#e0a884", "skin-forearm": "#e0a884", "hair": "#3a2418"}},
     {"model": "base:man-headband", "at": [-1.9, -1.7], "yaw": 275, "tint": {"clothes": "#2f6fd0", "clothes-legs": "#f0ece0", "clothes-sleeve": "#2f6fd0", "skin": "#8a5a3c", "skin-face": "#8a5a3c", "skin-hand": "#8a5a3c", "skin-forearm": "#8a5a3c", "hair": "#3a2418"}},
     {"model": "base:beach-flag", "at": [-2.4, -3.8]},
