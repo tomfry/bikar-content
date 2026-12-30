@@ -1,0 +1,4 @@
+{ "pieces": [
+    {"model": "base:convertible-80s", "at": [-0.6, 0], "yaw": 6, "tint": {"paint": "#e8283c"}},
+    {"model": "base:surf-rack", "at": [2.0, 0.3], "from": "balanced"}
+] }

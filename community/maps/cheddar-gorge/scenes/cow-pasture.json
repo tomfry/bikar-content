@@ -1,0 +1,51 @@
+{
+  "pieces": [
+    {
+      "model": "base:scene-cow-pasture",
+      "at": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "base:cow-black",
+      "at": [
+        -1.3104,
+        7.2365
+      ],
+      "yaw": -49.146
+    },
+    {
+      "model": "base:cow-black",
+      "at": [
+        -3.0539,
+        4.3556
+      ],
+      "yaw": 43.898
+    },
+    {
+      "model": "base:cow-chestnut-and-white-grazing",
+      "at": [
+        4.1017,
+        -4.2967
+      ],
+      "yaw": 118.107
+    },
+    {
+      "model": "base:cow-jersey",
+      "at": [
+        6.1675,
+        2.862
+      ],
+      "yaw": 20.96
+    },
+    {
+      "model": "base:cow-black-grazing",
+      "at": [
+        5.1831,
+        3.5746
+      ],
+      "yaw": 0.74
+    }
+  ]
+}

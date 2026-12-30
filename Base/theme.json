@@ -1,0 +1,146 @@
+{
+  "times": {
+    "sunrise": {
+      "zenith": "#2b52b4", "band": "#dd8fae", "horizon": "#ffbd8c", "distance": "#a58cc4",
+      "clouds": { "lit": "#ffcdb4", "dark": "#7a6fb2" },
+      "sun": { "size": 3.6, "disc": "plain" },
+      "ambient": { "ground": "#9a8878", "groundStrength": 0.5 }
+    },
+    "day": {
+      "zenith": "#042c8c", "band": "#1c70d6", "horizon": "#94d2ee", "glow": "#e6ecf0",
+      "sun": { "color": "#ffe6be", "strength": 1.9, "size": 1.8 },
+      "ambient": { "sky": "#7cb2f4", "skyStrength": 0.5, "ground": "#aaa682", "groundStrength": 0.5 },
+      "clouds": { "lit": "#ffffff", "dark": "#7b93c8", "cover": 0.5 },
+      "haze": 0.00026, "distance": "#9ab0de", "clear": 120, "water": "#0650a4"
+    },
+    "sunset": {
+      "zenith": "#11195f", "band": "#843792", "horizon": "#ff8052", "glow": "#ffb45e",
+      "sun": { "color": "#ffa662", "strength": 2.5, "size": 5, "disc": "plain" },
+      "ambient": { "sky": "#968cdc", "skyStrength": 1.0, "ground": "#8a6a5c", "groundStrength": 0.7 },
+      "clouds": { "lit": "#ffa184", "dark": "#4a2f7c", "cover": 0.42 },
+      "haze": 0.0003, "distance": "#8c4f8c", "clear": 80
+    },
+    "night": { "zenith": "#0b0a34", "band": "#1d2062", "horizon": "#34387e", "distance": "#1d2263", "haze": 0.00036, "clear": 60,
+      "clouds": { "lit": "#6672bc", "dark": "#15163c", "cover": 0.3 },
+      "ambient": { "sky": "#4c58ac", "skyStrength": 0.42 },
+      "sun": { "size": 2.6 } }
+  },
+  "shading": {
+    "shade": { "lift": 2.6, "cover": 0.4, "bounce": 0.08, "strength": 0.49, "lowStrength": 0.54, "sky": 0.1, "lowSky": 0.08, "soft": 1.6, "hill": 0.6, "walls": 0.8, "hillside": 0.75 },
+    "riders": { "ambient": 1.9, "back": 0.4, "even": 0.45, "fill": 0.25, "lamp": 0.1, "lampNight": 0.45, "lampOwn": 2.8, "lampReach": 12, "ink": 0.55, "knee": 0.45, "charcoal": "#262b38", "suitGlow": "#0e1a2e",
+                "lenses": ["#ff7a1e", "#ff3d9a", "#19c3e6", "#f2b01e", "#8a5cff", "#2fd08a"], "hairs": ["#211813", "#2a1c16", "#3a2a22", "#5a3a26", "#8a4a26", "#b08850"], "tanwall": "#c08f56", "under": 0.35, "folds": 4, "crease": 0.28, "sheen": 0.45,
+                "skinShine": 0.06, "warmth": 0, "flush": "#ff6a48", "blood": "#fff3f2", "lacquer": 0.12, "metal": 0.55, "glint": 2, "rim": 3, "skinRim": 0.4 },
+    "night": { "line": 0.10, "spill": 0.12, "wet": 0.95, "dry": 0.24, "glass": 0.4, "rise": 0.12, "form": 0.035, "head": "#ffdca6", "pool": 0.34, "indoors": 0.3, "indoorsSize": 0.6 },
+    "tints": {
+      "grid-line": [0.3, 0.029, 0.156], "grid-wide": [0.032, 0.5, 0.6],
+      "rock-shade": [1.05, 1.15, 1.5], "rock-sun": [1.2, 1.08, 0.95], "rock-bounce": [1.55, 1.36, 1.2], "scree": [0.29, 0.255, 0.21], "turf": [0.11, 0.19, 0.04],
+      "far-sun": [0.115, 0.088, 0.072], "far-shade": [0.6, 0.56, 0.86],
+      "bed-cream": [1.08, 1.6, 1.35], "bed-coral": [1.02, 0.92, 0.82], "bed-red": [0.62, 0.33, 0.32], "bed-violet": [0.5, 0.52, 1.15],
+      "sand-deep": [0.86, 0.66, 0.56], "sand-pale": [1.1, 1.1, 1.02],
+      "snow": [0.89, 0.92, 0.96], "snow-shade": [1.2, 1.16, 1.12], "snow-sun": [0.62, 0.66, 0.74], "high-shade": [4.0, 3.6, 2.9], "high-sun": [0.86, 0.75, 0.62],
+      "leaf-shade": [0.78, 0.96, 1.18], "leaf-sun": [0.88, 0.92, 1.02], "leaf-among-flowers": [0.13, 0.26, 0.07],
+      "leaf-deep": [0.47, 0.67, 0.58], "leaf-through": [0.9, 1, 0.5],
+      "leaf-own": [0.26, 0.03, -0.16], "leaf-high": [0.72, 0.88, 1.05], "leaf-night": [0.66, 0.9, 1.1], "leaf-gloss": [0.04, 0.05, 0.035],
+      "blade-root": [0.42, 0.5, 0.5], "blade-tip": [1.22, 1.16, 0.95],
+      "road-paint": [0.84, 0.84, 0.81], "road-dust": [0.3, 0.19, 0.06], "road-leaf": [0.12, 0.062, 0.02], "road-iron": [0.05, 0.05, 0.055], "road-sand": [0.56, 0.43, 0.27], "pavement": [0.31, 0.29, 0.262], "kerbstone": [1.15, 1.12, 1.05], "wall-shade": [1.15, 0.93, 1.0]
+    },
+    "road": {
+      "tarmac": { "texture": "base:road-tarmac.png", "normal": "base:road-tarmac-n.png", "tile": 1.2, "contrast": 1.7, "bump": 1.4 },
+      "gravel": { "texture": "base:gravel.png", "normal": "base:gravel-n.png", "tile": 2, "contrast": 1.1 },
+      "cobbles": { "texture": "base:cobbles.png", "normal": "base:cobbles-n.png", "tile": 2 },
+      "boardwalk": { "texture": "base:timber-weathered.png", "normal": "base:timber-weathered-n.png", "tile": 1, "contrast": 0.7, "turned": true },
+      "concrete": { "texture": "base:kerb.png", "normal": "base:kerb-n.png", "tile": 1, "contrast": 0.8 },
+      "cracks": { "texture": "base:road-cracks.png", "tile": 5, "contrast": 0.55 }
+    },
+    "build": {
+      "photos": "base:build-photos.png",
+      "normals": "base:build-photos-n.png",
+      "materials": {
+        "brick": { "tile": 1, "chroma": 0.6, "weather": 0.35 },
+        "ashlar": { "tile": 2.1, "contrast": 1.2, "chroma": 0.3, "weather": 0.45 },
+        "rubble": { "tile": 2, "chroma": 0.4, "weather": 0.3 },
+        "render": { "tile": 2, "contrast": 0.9, "chroma": 0.15, "weather": 0.4 },
+        "limewash": { "tile": 1.5, "contrast": 1.1, "chroma": 0, "weather": 0.6 },
+        "weatherboard": { "tile": 2.1, "chroma": 0, "weather": 0.45 },
+        "logs": { "tile": 1.6, "chroma": 0.4, "weather": 0.4 },
+        "battens": { "tile": 1, "chroma": 0.4, "weather": 0.4 },
+        "adobe": { "tile": 2, "contrast": 1.2, "chroma": 0.2, "weather": 0.6 },
+        "pantile": { "tile": 3, "chroma": 0.5, "weather": 0.4 },
+        "slate": { "tile": 2.5, "chroma": 0.4, "weather": 0.4 },
+        "shingle": { "tile": 1.4, "chroma": 0.3, "weather": 0.5 },
+        "stone-slab": { "tile": 4.5, "chroma": 0.4, "weather": 0.45 },
+        "plain-tile": { "tile": 3.5, "chroma": 0.5, "weather": 0.5 },
+        "screed": { "tile": 1.5, "contrast": 1.2, "chroma": 0.2, "weather": 0.5 }
+      }
+    }
+  },
+  "ground": {
+    "kinds": {
+      "grass": {
+        "pictures": [
+          { "texture": "ground-grass-worn.png", "normal": "ground-grass-worn-n.png", "tile": 2.2, "share": 0.35 },
+          { "texture": "ground-grass-lush.png", "normal": "ground-grass-lush-n.png", "tile": 1.6, "share": 0.45 },
+          { "texture": "ground-grass-dry.png", "normal": "ground-grass-dry-n.png", "tile": 2.5, "share": 0.2 }
+        ],
+        "contrast": 1.1, "banks": 0.45, "bump": 1.5, "patches": 22, "tint": { "color": "#eae6c4", "amount": 0.2 },
+        "tracks": { "every": 1.5, "amount": 0.75, "from": 13, "to": 42 },
+        "clumps": { "thin": [1.1, 1.06, 0.92], "thick": [0.66, 0.8, 0.66] }
+      },
+      "forest": {
+        "pictures": [
+          { "texture": "ground-litter.png", "normal": "ground-litter-n.png", "tile": 2.2, "share": 0.45 },
+          { "texture": "ground-moss.png", "normal": "ground-moss-n.png", "tile": 1.1, "share": 0.3 },
+          { "texture": "ground-needles.png", "normal": "ground-needles-n.png", "tile": 1.6, "share": 0.25 }
+        ],
+        "own": 0.2, "contrast": 1.25, "banks": 0.7, "patches": 18, "soften": 0.042, "tint": { "color": "#a8b092", "amount": 0.3 },
+        "clumps": { "thin": [1.1, 1.06, 0.95], "thick": [0.7, 0.82, 0.7] }
+      },
+      "soil": {
+        "pictures": [
+          { "texture": "ground-soil.png", "normal": "ground-soil-n.png", "tile": 2, "share": 0.5 },
+          { "texture": "ground-soil-dry.png", "normal": "ground-soil-dry-n.png", "tile": 1.4, "share": 0.5 }
+        ],
+        "contrast": 1.6, "banks": 0.6, "bump": 1.5, "patches": 40, "clumps": { "thin": [1.12, 1.1, 1.06], "thick": [0.8, 0.8, 0.82] }
+      },
+      "shoulder": {
+        "pictures": [
+          { "texture": "ground-sand-pebbly.png", "normal": "ground-sand-pebbly-n.png", "tile": 1.8, "share": 0.55 },
+          { "texture": "ground-soil-dry.png", "normal": "ground-soil-dry-n.png", "tile": 1.6, "share": 0.45 }
+        ],
+        "contrast": 1.5, "bump": 1.5, "patches": 10,
+        "verge": { "from": 0.6, "to": 1.4, "ragged": 0.6, "own": 0.8, "reach": 2.2, "grass": [0.7, 0.86, 0.6] }
+      },
+      "sand": { "texture": "ground-sand.png", "normal": "ground-sand-n.png", "tile": 2.2, "contrast": 1.2,
+        "dunes": { "wind": 60, "length": 17, "ripples": 0.62, "steep": 0.2, "shade": 1 } },
+      "snow": { "texture": "ground-snow.png", "normal": "ground-snow-n.png", "tile": 3, "contrast": 1.5, "bump": 2,
+        "patches": 14, "tint": { "color": "#c6daf0", "amount": 0.5 } },
+      "paving": {
+        "pictures": [
+          { "texture": "concrete.png", "normal": "concrete-n.png", "tile": 2.7, "share": 0.45 },
+          { "texture": "ground-paving.png", "normal": "ground-paving-n.png", "tile": 2.4, "share": 0.55 }
+        ],
+        "contrast": 1.1, "patches": 18
+      },
+      "rock": {
+        "pictures": [
+          { "texture": "rock.png", "normal": "rock-n.png", "tile": 3, "share": 0.6 },
+          { "texture": "cliff.png", "normal": "cliff-n.png", "tile": 8, "share": 0.4 }
+        ],
+        "own": 0.3, "contrast": 1.2, "from": 44, "blend": 8, "patches": 40,
+        "sheer": { "texture": "cliff.png", "normal": "cliff-n.png", "tile": 8, "from": 40 }
+      }
+    }
+  },
+  "post": {
+    "grade": {
+      "sunrise": { "saturation": 1.08, "vibrance": 0.4, "contrast": 0.22, "blacks": 0.45, "exposure": 1.08, "warmth": 0.15, "bloom": 0.9 },
+      "day": { "saturation": 1.12, "vibrance": 0.75, "contrast": 0.27, "blacks": 0.25, "exposure": 1.05, "warmth": 0, "bloom": 0.7 },
+      "sunset": { "saturation": 1.08, "vibrance": 0.4, "contrast": 0.24, "blacks": 0.45, "exposure": 1.1, "warmth": 0.3, "bloom": 0.9 },
+      "night": { "saturation": 1.08, "vibrance": 0.4, "contrast": 0.2, "blacks": 0.6, "exposure": 1.15, "warmth": -0.25, "bloom": 1.4 },
+      "rain": { "saturation": 1.04, "vibrance": 0.3, "contrast": 0.16, "blacks": 0.65, "exposure": 1.18, "warmth": -0.12, "bloom": 1 },
+      "grid": { "saturation": 1.115, "vibrance": 0.2, "contrast": 0.14, "blacks": 0.7, "exposure": 1, "warmth": 0, "bloom": 1.0 },
+      "shoulder": 0.7, "hue": 0.5, "basic": 1
+    },
+    "vignette": 0.2
+  }
+}

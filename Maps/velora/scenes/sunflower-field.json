@@ -1,0 +1,7 @@
+{ "pieces": [
+    {"model": "base:sunflowers", "at": [-3.0, -3.0]},
+    {"model": "base:sunflowers", "at": [-2.9, 3.0]},
+    {"model": "base:sunflowers", "at": [0.6, -3.0], "yaw": 180},
+    {"model": "base:sunflowers", "at": [0.7, 3.0], "yaw": 180},
+    {"model": "base:sunflowers", "at": [4.0, 0], "from": "spectacular"}
+] }

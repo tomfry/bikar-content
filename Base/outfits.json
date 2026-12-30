@@ -1,0 +1,1320 @@
+{
+ "about": "Outfits and complexions for the pedestrian models (man, woman, child), and the crowd's hair. Colours are sRGB hex by part name; \"skin\" means the person's own skin (bare legs under shorts, bare forearms). The crowd takes a top (shirt, shirt_b, arm_shirt, arm_skin) from one outfit and, as often as not, trousers and shoes from another; a complexion, its hair now and then one of \"hair\" instead, and on some grown-ups one of \"grey\". \"crowd\" lists the crowd's models: which of the three each is, how often it's drawn among them on a fair day, in the cool (night, sunrise, mountains), in the cold (snow) and in the wet, whether it wears a coat (\"warm\": an outfit with long sleeves) and how many of them are grey; \"hats\" and \"umbrellas\" are those things' colours, and \"held\" how many of those with a hand free are filming on a phone, how many in the rain are under an umbrella, how many hold up a hand-painted sign (\"signs\"), and how many on the island have a cassette player on their shoulder (\"stereos\"). \"open\" is a jacket worn open, over a top in one of \"unders\"; \"carries\" someone with a child on their shoulders (its top in one of \"neons\"), who only watches, waves and cheers; \"seated\" someone who has brought a folding chair, at the front where there's no barrier. An outfit with a \"model\" is that kind's alone, worn whole. Kinds and outfits marked \"retro\" are the eighties', worn on Bikar's own island and nowhere else; \"neons\" are their headbands' and visors' colours. \"prints\" is how many on the island, in a top of one colour that isn't a coat, have a print on it (textures/crowd-prints.png).",
+ "outfits": [
+  {
+   "name": "Blue tee, dark jeans",
+   "colours": {
+    "shirt": "#2B6CB0",
+    "shirt_b": "#2B6CB0",
+    "arm_shirt": "#2B6CB0",
+    "trousers": "#2A2F3A",
+    "trousers_b": "#2A2F3A",
+    "shoes": "#18181B"
+   }
+  },
+  {
+   "name": "Breton stripes",
+   "colours": {
+    "shirt": "#F4F1EA",
+    "shirt_b": "#1F2A44",
+    "arm_shirt": "#F4F1EA",
+    "trousers": "#1F2A44",
+    "trousers_b": "#1F2A44",
+    "shoes": "#E9E6DF",
+    "arm_skin": "#F4F1EA"
+   }
+  },
+  {
+   "name": "Red and white hoops",
+   "colours": {
+    "shirt": "#C8102E",
+    "shirt_b": "#F4F4F4",
+    "arm_shirt": "#C8102E",
+    "trousers": "#111318",
+    "trousers_b": "#111318",
+    "shoes": "#18181B"
+   }
+  },
+  {
+   "name": "Green tee, khaki shorts",
+   "colours": {
+    "shirt": "#2F855A",
+    "shirt_b": "#2F855A",
+    "arm_shirt": "#2F855A",
+    "trousers": "#B8A37A",
+    "trousers_b": "skin",
+    "shoes": "#2A1E16"
+   }
+  },
+  {
+   "name": "Yellow raincoat",
+   "colours": {
+    "shirt": "#F2B90F",
+    "shirt_b": "#F2B90F",
+    "arm_shirt": "#F2B90F",
+    "trousers": "#4A5568",
+    "trousers_b": "#4A5568",
+    "shoes": "#18181B",
+    "arm_skin": "#F2B90F"
+   }
+  },
+  {
+   "name": "Charcoal stripes, light jeans",
+   "colours": {
+    "shirt": "#2D3748",
+    "shirt_b": "#4A5568",
+    "arm_shirt": "#2D3748",
+    "trousers": "#7A9CC6",
+    "trousers_b": "#7A9CC6",
+    "shoes": "#F2F2F2",
+    "arm_skin": "#2D3748"
+   }
+  },
+  {
+   "name": "Pink stripes, denim shorts",
+   "colours": {
+    "shirt": "#F687B3",
+    "shirt_b": "#FFF5F7",
+    "arm_shirt": "#F687B3",
+    "trousers": "#3B5B92",
+    "trousers_b": "skin",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Hi-vis orange",
+   "colours": {
+    "shirt": "#FF6B1A",
+    "shirt_b": "#D9DDE2",
+    "arm_shirt": "#FF6B1A",
+    "trousers": "#1A202C",
+    "trousers_b": "#1A202C",
+    "shoes": "#18181B",
+    "arm_skin": "#FF6B1A"
+   }
+  },
+  {
+   "name": "White shirt, chinos",
+   "colours": {
+    "shirt": "#F7F7F5",
+    "shirt_b": "#F7F7F5",
+    "arm_shirt": "#F7F7F5",
+    "trousers": "#C2A878",
+    "trousers_b": "#C2A878",
+    "shoes": "#2A1E16",
+    "arm_skin": "#F7F7F5"
+   }
+  },
+  {
+   "name": "Claret and sky blue",
+   "colours": {
+    "shirt": "#7B1E3A",
+    "shirt_b": "#7B1E3A",
+    "arm_shirt": "#8EC5E8",
+    "trousers": "#F4F4F4",
+    "trousers_b": "skin",
+    "shoes": "#18181B"
+   }
+  },
+  {
+   "name": "Purple hoodie",
+   "colours": {
+    "shirt": "#6B46C1",
+    "shirt_b": "#6B46C1",
+    "arm_shirt": "#6B46C1",
+    "trousers": "#111318",
+    "trousers_b": "#111318",
+    "shoes": "#F2F2F2",
+    "arm_skin": "#6B46C1"
+   }
+  },
+  {
+   "name": "Teal hoops, white shorts",
+   "colours": {
+    "shirt": "#0F9D94",
+    "shirt_b": "#F4F4F4",
+    "arm_shirt": "#0F9D94",
+    "trousers": "#F4F4F4",
+    "trousers_b": "skin",
+    "shoes": "#0F9D94"
+   }
+  },
+  {
+   "name": "Black tee, grey joggers",
+   "colours": {
+    "shirt": "#17181B",
+    "shirt_b": "#17181B",
+    "arm_shirt": "#17181B",
+    "trousers": "#8A8F98",
+    "trousers_b": "#8A8F98",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Union Jack day",
+   "colours": {
+    "shirt": "#C8102E",
+    "shirt_b": "#F4F4F4",
+    "arm_shirt": "#012169",
+    "trousers": "#012169",
+    "trousers_b": "#012169",
+    "shoes": "#18181B"
+   }
+  },
+  {
+   "name": "Navy polo, stone chinos",
+   "colours": {
+    "shirt": "#1F3A5F",
+    "shirt_b": "#1F3A5F",
+    "arm_shirt": "#1F3A5F",
+    "trousers": "#C8B898",
+    "trousers_b": "#C8B898",
+    "shoes": "#2A1E16"
+   }
+  },
+  {
+   "name": "Burgundy jumper, dark jeans",
+   "colours": {
+    "shirt": "#7A1F2E",
+    "shirt_b": "#7A1F2E",
+    "arm_shirt": "#7A1F2E",
+    "arm_skin": "#7A1F2E",
+    "trousers": "#2A2F3A",
+    "trousers_b": "#2A2F3A",
+    "shoes": "#18181B"
+   }
+  },
+  {
+   "name": "Olive jacket, black jeans",
+   "colours": {
+    "shirt": "#5A6A3A",
+    "shirt_b": "#5A6A3A",
+    "arm_shirt": "#5A6A3A",
+    "arm_skin": "#5A6A3A",
+    "trousers": "#16161A",
+    "trousers_b": "#16161A",
+    "shoes": "#3A2A20"
+   }
+  },
+  {
+   "name": "Sky-blue shirt, navy shorts",
+   "colours": {
+    "shirt": "#8EC5E8",
+    "shirt_b": "#8EC5E8",
+    "arm_shirt": "#8EC5E8",
+    "trousers": "#1F2A44",
+    "trousers_b": "skin",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Orange tee, denim",
+   "colours": {
+    "shirt": "#E8742A",
+    "shirt_b": "#E8742A",
+    "arm_shirt": "#E8742A",
+    "trousers": "#3B5B92",
+    "trousers_b": "#3B5B92",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Lilac top, white jeans",
+   "colours": {
+    "shirt": "#B49AD8",
+    "shirt_b": "#B49AD8",
+    "arm_shirt": "#B49AD8",
+    "trousers": "#EDEBE6",
+    "trousers_b": "#EDEBE6",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Grey hoodie, black leggings",
+   "colours": {
+    "shirt": "#8A8E96",
+    "shirt_b": "#8A8E96",
+    "arm_shirt": "#8A8E96",
+    "arm_skin": "#8A8E96",
+    "trousers": "#141418",
+    "trousers_b": "#141418",
+    "shoes": "#E9E6DF"
+   }
+  },
+  {
+   "name": "Mustard knit, brown cords",
+   "colours": {
+    "shirt": "#D8A02A",
+    "shirt_b": "#D8A02A",
+    "arm_shirt": "#D8A02A",
+    "arm_skin": "#D8A02A",
+    "trousers": "#5A3A26",
+    "trousers_b": "#5A3A26",
+    "shoes": "#2A1E16"
+   }
+  },
+  {
+   "name": "Club top, bib shorts",
+   "colours": {
+    "shirt": "#0F8A8A",
+    "shirt_b": "#F2C80F",
+    "arm_shirt": "#0F8A8A",
+    "trousers": "#18181B",
+    "trousers_b": "skin",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Red rain jacket, walking trousers",
+   "colours": {
+    "shirt": "#B8322A",
+    "shirt_b": "#B8322A",
+    "arm_shirt": "#B8322A",
+    "arm_skin": "#B8322A",
+    "trousers": "#4A4A40",
+    "trousers_b": "#4A4A40",
+    "shoes": "#3A2A20"
+   }
+  },
+  {
+   "name": "Pink tee, black shorts",
+   "colours": {
+    "shirt": "#E86A9A",
+    "shirt_b": "#E86A9A",
+    "arm_shirt": "#E86A9A",
+    "trousers": "#18181B",
+    "trousers_b": "skin",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Green and white hoops",
+   "colours": {
+    "shirt": "#2E7A3A",
+    "shirt_b": "#F4F4F4",
+    "arm_shirt": "#2E7A3A",
+    "trousers": "#2A2F3A",
+    "trousers_b": "#2A2F3A",
+    "shoes": "#18181B"
+   }
+  },
+  {
+   "name": "Black jacket, dark jeans",
+   "colours": {
+    "shirt": "#1C1D21",
+    "shirt_b": "#1C1D21",
+    "arm_shirt": "#1C1D21",
+    "arm_skin": "#1C1D21",
+    "trousers": "#2A2F3A",
+    "trousers_b": "#2A2F3A",
+    "shoes": "#18181B"
+   }
+  },
+  {
+   "name": "Navy coat, grey trousers",
+   "colours": {
+    "shirt": "#1E2A40",
+    "shirt_b": "#1E2A40",
+    "arm_shirt": "#1E2A40",
+    "arm_skin": "#1E2A40",
+    "trousers": "#4B4F57",
+    "trousers_b": "#4B4F57",
+    "shoes": "#2A1E16"
+   }
+  },
+  {
+   "name": "Camel coat, black trousers",
+   "colours": {
+    "shirt": "#B08A5A",
+    "shirt_b": "#B08A5A",
+    "arm_shirt": "#B08A5A",
+    "arm_skin": "#B08A5A",
+    "trousers": "#17181B",
+    "trousers_b": "#17181B",
+    "shoes": "#18181B"
+   }
+  },
+  {
+   "name": "Slate shell, walking trousers",
+   "colours": {
+    "shirt": "#4C6478",
+    "shirt_b": "#4C6478",
+    "arm_shirt": "#4C6478",
+    "arm_skin": "#4C6478",
+    "trousers": "#3A3A34",
+    "trousers_b": "#3A3A34",
+    "shoes": "#3A2A20"
+   }
+  },
+  {
+   "name": "Bottle-green jacket, stone chinos",
+   "colours": {
+    "shirt": "#24483A",
+    "shirt_b": "#24483A",
+    "arm_shirt": "#24483A",
+    "arm_skin": "#24483A",
+    "trousers": "#B9AA8C",
+    "trousers_b": "#B9AA8C",
+    "shoes": "#2A1E16"
+   }
+  },
+  {
+   "name": "Charcoal coat, dark jeans",
+   "colours": {
+    "shirt": "#3A3D44",
+    "shirt_b": "#3A3D44",
+    "arm_shirt": "#3A3D44",
+    "arm_skin": "#3A3D44",
+    "trousers": "#232935",
+    "trousers_b": "#232935",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Cream jumper, light jeans",
+   "colours": {
+    "shirt": "#E4DCCB",
+    "shirt_b": "#E4DCCB",
+    "arm_shirt": "#E4DCCB",
+    "arm_skin": "#E4DCCB",
+    "trousers": "#6C88AC",
+    "trousers_b": "#6C88AC",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Red polo, white shorts",
+   "colours": {
+    "shirt": "#D21F2B",
+    "shirt_b": "#D21F2B",
+    "arm_shirt": "#D21F2B",
+    "trousers": "#F4F4F4",
+    "trousers_b": "skin",
+    "shoes": "#F4F4F4"
+   }
+  },
+  {
+   "name": "Royal blue tee, khaki shorts",
+   "colours": {
+    "shirt": "#1F4FD0",
+    "shirt_b": "#1F4FD0",
+    "arm_shirt": "#1F4FD0",
+    "trousers": "#B8A37A",
+    "trousers_b": "skin",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Sunflower tee, denim",
+   "colours": {
+    "shirt": "#F6C21C",
+    "shirt_b": "#F6C21C",
+    "arm_shirt": "#F6C21C",
+    "trousers": "#2F4F8A",
+    "trousers_b": "#2F4F8A",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Emerald top, white jeans",
+   "colours": {
+    "shirt": "#0E9A5A",
+    "shirt_b": "#0E9A5A",
+    "arm_shirt": "#0E9A5A",
+    "trousers": "#F0EEE8",
+    "trousers_b": "#F0EEE8",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Turquoise shirt, navy shorts",
+   "colours": {
+    "shirt": "#17A9BE",
+    "shirt_b": "#17A9BE",
+    "arm_shirt": "#17A9BE",
+    "trousers": "#1F2A44",
+    "trousers_b": "skin",
+    "shoes": "#F4F1EA"
+   }
+  },
+  {
+   "name": "Fuchsia top, dark jeans",
+   "colours": {
+    "shirt": "#D6247E",
+    "shirt_b": "#D6247E",
+    "arm_shirt": "#D6247E",
+    "trousers": "#263250",
+    "trousers_b": "#263250",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Orange and navy hoops",
+   "colours": {
+    "shirt": "#F07A1E",
+    "shirt_b": "#1F2A5A",
+    "arm_shirt": "#F07A1E",
+    "trousers": "#1F2A5A",
+    "trousers_b": "skin",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Cobalt jacket, stone jeans",
+   "colours": {
+    "shirt": "#2450B8",
+    "shirt_b": "#2450B8",
+    "arm_shirt": "#2450B8",
+    "arm_skin": "#2450B8",
+    "trousers": "#C9BFA8",
+    "trousers_b": "#C9BFA8",
+    "shoes": "#3A2A20"
+   }
+  },
+  {
+   "name": "Windbreaker, cream and teal",
+   "retro": true,
+   "colours": {
+    "shirt": "#E8E4DA",
+    "shirt_b": "#0E8FA8",
+    "arm_shirt": "#0E8FA8",
+    "arm_skin": "#E8E4DA",
+    "trousers": "#7F9FC4",
+    "trousers_b": "#7F9FC4",
+    "shoes": "#F4F1EA"
+   }
+  },
+  {
+   "name": "Windbreaker, indigo and coral",
+   "retro": true,
+   "colours": {
+    "shirt": "#2B2A6B",
+    "shirt_b": "#F0644B",
+    "arm_shirt": "#F0644B",
+    "arm_skin": "#2B2A6B",
+    "trousers": "#B9C4D2",
+    "trousers_b": "#B9C4D2",
+    "shoes": "#F4F1EA"
+   }
+  },
+  {
+   "name": "Windbreaker, magenta and navy",
+   "retro": true,
+   "colours": {
+    "shirt": "#C22A72",
+    "shirt_b": "#1E2450",
+    "arm_shirt": "#1E2450",
+    "arm_skin": "#C22A72",
+    "trousers": "#2A2F3A",
+    "trousers_b": "#2A2F3A",
+    "shoes": "#F4F1EA"
+   }
+  },
+  {
+   "name": "Windbreaker, white and amber",
+   "retro": true,
+   "colours": {
+    "shirt": "#F4F1EA",
+    "shirt_b": "#F2A03C",
+    "arm_shirt": "#F2A03C",
+    "arm_skin": "#F4F1EA",
+    "trousers": "#7F9FC4",
+    "trousers_b": "#7F9FC4",
+    "shoes": "#C8102E"
+   }
+  },
+  {
+   "name": "Windbreaker, turquoise and pink",
+   "retro": true,
+   "colours": {
+    "shirt": "#1FA7A8",
+    "shirt_b": "#E8407A",
+    "arm_shirt": "#E8407A",
+    "arm_skin": "#1FA7A8",
+    "trousers": "#F4F1EA",
+    "trousers_b": "#F4F1EA",
+    "shoes": "#F4F1EA"
+   }
+  },
+  {
+   "name": "Coral and cream stripes",
+   "retro": true,
+   "colours": {
+    "shirt": "#F0644B",
+    "shirt_b": "#F4F1EA",
+    "arm_shirt": "#F0644B",
+    "arm_skin": "skin",
+    "trousers": "#7F9FC4",
+    "trousers_b": "#7F9FC4",
+    "shoes": "#F4F1EA"
+   }
+  },
+  {
+   "name": "Cyan and white stripes",
+   "retro": true,
+   "colours": {
+    "shirt": "#2AA9C9",
+    "shirt_b": "#F4F1EA",
+    "arm_shirt": "#2AA9C9",
+    "arm_skin": "skin",
+    "trousers": "#F4F1EA",
+    "trousers_b": "#F4F1EA",
+    "shoes": "#F4F1EA"
+   }
+  },
+  {
+   "name": "Magenta tee, stonewashed jeans",
+   "retro": true,
+   "colours": {
+    "shirt": "#D0387E",
+    "shirt_b": "#D0387E",
+    "arm_shirt": "#D0387E",
+    "arm_skin": "skin",
+    "trousers": "#7F9FC4",
+    "trousers_b": "#7F9FC4",
+    "shoes": "#F4F1EA"
+   }
+  },
+  {
+   "name": "Amber and indigo stripes",
+   "retro": true,
+   "colours": {
+    "shirt": "#F2A03C",
+    "shirt_b": "#2B2A6B",
+    "arm_shirt": "#F2A03C",
+    "arm_skin": "skin",
+    "trousers": "#7F9FC4",
+    "trousers_b": "#7F9FC4",
+    "shoes": "#18181B"
+   }
+  },
+  {
+   "name": "White tee, coral running shorts",
+   "retro": true,
+   "colours": {
+    "shirt": "#F4F1EA",
+    "shirt_b": "#F0644B",
+    "arm_shirt": "#F4F1EA",
+    "arm_skin": "skin",
+    "trousers": "#F0644B",
+    "trousers_b": "skin",
+    "shoes": "#F4F1EA"
+   }
+  },
+  {
+   "name": "Peach top, pale jeans",
+   "retro": true,
+   "colours": {
+    "shirt": "#F6A98C",
+    "shirt_b": "#F6A98C",
+    "arm_shirt": "#F6A98C",
+    "arm_skin": "skin",
+    "trousers": "#A9BFD8",
+    "trousers_b": "#A9BFD8",
+    "shoes": "#F4F1EA"
+   }
+  },
+  {
+   "name": "Scarlet cagoule, stone jeans",
+   "colours": {
+    "shirt": "#D21F2B",
+    "shirt_b": "#D21F2B",
+    "arm_shirt": "#D21F2B",
+    "arm_skin": "#D21F2B",
+    "trousers": "#C9BFA8",
+    "trousers_b": "#C9BFA8",
+    "shoes": "#F4F1EA"
+   }
+  },
+  {
+   "name": "Sky anorak, navy trousers",
+   "colours": {
+    "shirt": "#3E9BD8",
+    "shirt_b": "#3E9BD8",
+    "arm_shirt": "#3E9BD8",
+    "arm_skin": "#3E9BD8",
+    "trousers": "#1F2A44",
+    "trousers_b": "#1F2A44",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Emerald tracksuit top, dark jeans",
+   "colours": {
+    "shirt": "#0E9A5A",
+    "shirt_b": "#0E9A5A",
+    "arm_shirt": "#0E9A5A",
+    "arm_skin": "#0E9A5A",
+    "trousers": "#263250",
+    "trousers_b": "#263250",
+    "shoes": "#F4F1EA"
+   }
+  },
+  {
+   "name": "Fuchsia jacket, light jeans",
+   "colours": {
+    "shirt": "#C92A78",
+    "shirt_b": "#C92A78",
+    "arm_shirt": "#C92A78",
+    "arm_skin": "#C92A78",
+    "trousers": "#7A9CC6",
+    "trousers_b": "#7A9CC6",
+    "shoes": "#F4F1EA"
+   }
+  },
+  {
+   "name": "Tangerine anorak, denim",
+   "colours": {
+    "shirt": "#F07A1E",
+    "shirt_b": "#F07A1E",
+    "arm_shirt": "#F07A1E",
+    "arm_skin": "#F07A1E",
+    "trousers": "#3B5B92",
+    "trousers_b": "#3B5B92",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Violet jacket, stone chinos",
+   "colours": {
+    "shirt": "#6A4BC0",
+    "shirt_b": "#6A4BC0",
+    "arm_shirt": "#6A4BC0",
+    "arm_skin": "#6A4BC0",
+    "trousers": "#C8B898",
+    "trousers_b": "#C8B898",
+    "shoes": "#F4F1EA"
+   }
+  },
+  {
+   "name": "White raglan, red sleeves",
+   "colours": {
+    "shirt": "#F7F7F5",
+    "shirt_b": "#F7F7F5",
+    "arm_shirt": "#D21F2B",
+    "arm_skin": "skin",
+    "trousers": "#3B5B92",
+    "trousers_b": "#3B5B92",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Cream raglan, royal sleeves",
+   "colours": {
+    "shirt": "#F1E9D6",
+    "shirt_b": "#F1E9D6",
+    "arm_shirt": "#1F4FD0",
+    "arm_skin": "skin",
+    "trousers": "#B8A37A",
+    "trousers_b": "skin",
+    "shoes": "#F4F1EA"
+   }
+  },
+  {
+   "name": "Yellow and cobalt hoops",
+   "colours": {
+    "shirt": "#F6C21C",
+    "shirt_b": "#2450B8",
+    "arm_shirt": "#F6C21C",
+    "arm_skin": "skin",
+    "trousers": "#F4F4F4",
+    "trousers_b": "skin",
+    "shoes": "#F2F2F2"
+   }
+  },
+  {
+   "name": "Windbreaker, cobalt and lemon",
+   "colours": {
+    "shirt": "#2450B8",
+    "shirt_b": "#F6D21C",
+    "arm_shirt": "#F6D21C",
+    "arm_skin": "#2450B8",
+    "trousers": "#B9C4D2",
+    "trousers_b": "#B9C4D2",
+    "shoes": "#F4F1EA"
+   },
+   "retro": true
+  },
+  {
+   "name": "Windbreaker, scarlet and white",
+   "colours": {
+    "shirt": "#D21F2B",
+    "shirt_b": "#F4F1EA",
+    "arm_shirt": "#F4F1EA",
+    "arm_skin": "#D21F2B",
+    "trousers": "#7F9FC4",
+    "trousers_b": "#7F9FC4",
+    "shoes": "#F4F1EA"
+   },
+   "retro": true
+  },
+  {
+   "name": "Windbreaker, violet and mint",
+   "colours": {
+    "shirt": "#6A4BC0",
+    "shirt_b": "#5AD0B0",
+    "arm_shirt": "#5AD0B0",
+    "arm_skin": "#6A4BC0",
+    "trousers": "#F4F1EA",
+    "trousers_b": "#F4F1EA",
+    "shoes": "#F4F1EA"
+   },
+   "retro": true
+  },
+  {
+   "name": "Violet and lemon raglan",
+   "colours": {
+    "shirt": "#F6D23C",
+    "shirt_b": "#F6D23C",
+    "arm_shirt": "#6A4BC0",
+    "arm_skin": "skin",
+    "trousers": "#7F9FC4",
+    "trousers_b": "#7F9FC4",
+    "shoes": "#F4F1EA"
+   },
+   "retro": true
+  },
+  {
+   "name": "Turquoise tee, stonewashed jeans",
+   "colours": {
+    "shirt": "#1FB3B8",
+    "shirt_b": "#1FB3B8",
+    "arm_shirt": "#1FB3B8",
+    "arm_skin": "skin",
+    "trousers": "#7F9FC4",
+    "trousers_b": "#7F9FC4",
+    "shoes": "#F4F1EA"
+   },
+   "retro": true
+  },
+  {
+   "name": "Shell suit, turquoise and pink",
+   "colours": {
+    "shirt": "#1FA7A8",
+    "shirt_b": "#E8407A",
+    "arm_shirt": "#E8407A",
+    "arm_skin": "#1FA7A8",
+    "trousers": "#1FA7A8",
+    "trousers_b": "#E8407A",
+    "shoes": "#F4F1EA"
+   },
+   "retro": true,
+   "model": "man-racing"
+  },
+  {
+   "name": "Shell suit, violet and lemon",
+   "colours": {
+    "shirt": "#5B45B0",
+    "shirt_b": "#F6D23C",
+    "arm_shirt": "#F6D23C",
+    "arm_skin": "#5B45B0",
+    "trousers": "#5B45B0",
+    "trousers_b": "#5B45B0",
+    "shoes": "#F4F1EA"
+   },
+   "retro": true,
+   "model": "man-racing"
+  },
+  {
+   "name": "Shell suit, cobalt and coral",
+   "colours": {
+    "shirt": "#2450B8",
+    "shirt_b": "#F0644B",
+    "arm_shirt": "#F0644B",
+    "arm_skin": "#2450B8",
+    "trousers": "#2450B8",
+    "trousers_b": "#F0644B",
+    "shoes": "#F4F1EA"
+   },
+   "retro": true,
+   "model": "man-racing"
+  },
+  {
+   "name": "Leotard, hot pink, lemon leg warmers",
+   "colours": {
+    "shirt": "#FF2E88",
+    "shirt_b": "#FF2E88",
+    "arm_shirt": "skin",
+    "arm_skin": "skin",
+    "trousers": "#22306A",
+    "trousers_b": "#F6D23C",
+    "shoes": "#F4F1EA"
+   },
+   "retro": true,
+   "model": "woman-aerobics"
+  },
+  {
+   "name": "Leotard, turquoise, coral leg warmers",
+   "colours": {
+    "shirt": "#17B5C4",
+    "shirt_b": "#17B5C4",
+    "arm_shirt": "skin",
+    "arm_skin": "skin",
+    "trousers": "#D0387E",
+    "trousers_b": "#F0644B",
+    "shoes": "#F4F1EA"
+   },
+   "retro": true,
+   "model": "woman-aerobics"
+  },
+  {
+   "name": "Leotard, violet and white, pink leg warmers",
+   "colours": {
+    "shirt": "#6A4BC0",
+    "shirt_b": "#F4F1EA",
+    "arm_shirt": "skin",
+    "arm_skin": "skin",
+    "trousers": "#17181B",
+    "trousers_b": "#FF6FA8",
+    "shoes": "#F4F1EA"
+   },
+   "retro": true,
+   "model": "woman-aerobics"
+  }
+ ],
+ "people": [
+  {
+   "skin": "#DEAA84",
+   "hair": "#B88A4A"
+  },
+  {
+   "skin": "#D09266",
+   "hair": "#3A2A1E"
+  },
+  {
+   "skin": "#C47F58",
+   "hair": "#1E1612"
+  },
+  {
+   "skin": "#A26241",
+   "hair": "#17110E"
+  },
+  {
+   "skin": "#74412B",
+   "hair": "#0E0B0A"
+  },
+  {
+   "skin": "#DDA58A",
+   "hair": "#B5532A"
+  },
+  {
+   "skin": "#D89C78",
+   "hair": "#5A4636"
+  },
+  {
+   "skin": "#D48F69",
+   "hair": "#2A1E16"
+  },
+  {
+   "skin": "#573324",
+   "hair": "#0E0B0A"
+  },
+  {
+   "skin": "#DFAE94",
+   "hair": "#B8935A"
+  },
+  {
+   "skin": "#B26E4A",
+   "hair": "#2A1E16"
+  },
+  {
+   "skin": "#874E33",
+   "hair": "#17110E"
+  }
+ ],
+ "hair": [
+  "#0E0B0A",
+  "#2A1E16",
+  "#3B2116",
+  "#4A3222",
+  "#6B4A2E",
+  "#80613C",
+  "#9A7444",
+  "#B8935A",
+  "#8C3A1E",
+  "#B5532A"
+ ],
+ "grey": [
+  "#6E6E6C",
+  "#8E8D8A",
+  "#A3A19C",
+  "#B2AFA8"
+ ],
+ "crowd": [
+  {
+   "model": "man",
+   "of": "man",
+   "share": {
+    "fair": 0.34,
+    "cool": 0.18,
+    "cold": 0,
+    "wet": 0.04
+   }
+  },
+  {
+   "model": "man-cap",
+   "of": "man",
+   "share": {
+    "fair": 0.22,
+    "cool": 0.08,
+    "cold": 0,
+    "wet": 0.06
+   }
+  },
+  {
+   "model": "man-tall",
+   "of": "man",
+   "share": {
+    "fair": 0.16,
+    "cool": 0.12,
+    "cold": 0,
+    "wet": 0.03
+   }
+  },
+  {
+   "model": "man-older",
+   "of": "man",
+   "share": {
+    "fair": 0.13,
+    "cool": 0.16,
+    "cold": 0.1,
+    "wet": 0.08
+   },
+   "warm": true,
+   "open": true,
+   "grey": 0.75
+  },
+  {
+   "model": "man-jacket",
+   "of": "man",
+   "share": {
+    "fair": 0.1,
+    "cool": 0.38,
+    "cold": 0.3,
+    "wet": 0.32
+   },
+   "warm": true,
+   "open": true
+  },
+  {
+   "model": "man-parka",
+   "of": "man",
+   "share": {
+    "fair": 0,
+    "cool": 0.14,
+    "cold": 0.6,
+    "wet": 0.16
+   },
+   "warm": true,
+   "grey": 0.1
+  },
+  {
+   "model": "man-hood",
+   "of": "man",
+   "share": {
+    "fair": 0,
+    "cool": 0,
+    "cold": 0,
+    "wet": 0.34
+   },
+   "warm": true,
+   "grey": 0.1
+  },
+  {
+   "model": "man-child",
+   "of": "man",
+   "share": {
+    "fair": 0.05,
+    "cool": 0.02,
+    "cold": 0,
+    "wet": 0
+   },
+   "carries": true
+  },
+  {
+   "model": "man-chair",
+   "of": "man",
+   "share": {
+    "fair": 0.05,
+    "cool": 0.01,
+    "cold": 0,
+    "wet": 0
+   },
+   "seated": true,
+   "grey": 0.4
+  },
+  {
+   "model": "woman",
+   "of": "woman",
+   "share": {
+    "fair": 0.3,
+    "cool": 0.24,
+    "cold": 0,
+    "wet": 0.04
+   }
+  },
+  {
+   "model": "woman-dress",
+   "of": "woman",
+   "share": {
+    "fair": 0.22,
+    "cool": 0.06,
+    "cold": 0,
+    "wet": 0
+   }
+  },
+  {
+   "model": "woman-sunhat",
+   "of": "woman",
+   "share": {
+    "fair": 0.15,
+    "cool": 0,
+    "cold": 0,
+    "wet": 0
+   },
+   "grey": 0.35
+  },
+  {
+   "model": "woman-older",
+   "of": "woman",
+   "share": {
+    "fair": 0.12,
+    "cool": 0.14,
+    "cold": 0.08,
+    "wet": 0.08
+   },
+   "warm": true,
+   "open": true,
+   "grey": 0.8
+  },
+  {
+   "model": "woman-jacket",
+   "of": "woman",
+   "share": {
+    "fair": 0.14,
+    "cool": 0.46,
+    "cold": 0.32,
+    "wet": 0.36
+   },
+   "warm": true,
+   "open": true
+  },
+  {
+   "model": "woman-parka",
+   "of": "woman",
+   "share": {
+    "fair": 0,
+    "cool": 0.2,
+    "cold": 0.68,
+    "wet": 0.24
+   },
+   "warm": true,
+   "grey": 0.2
+  },
+  {
+   "model": "woman-hood",
+   "of": "woman",
+   "share": {
+    "fair": 0,
+    "cool": 0,
+    "cold": 0,
+    "wet": 0.36
+   },
+   "warm": true,
+   "grey": 0.15
+  },
+  {
+   "model": "woman-chair",
+   "of": "woman",
+   "share": {
+    "fair": 0.05,
+    "cool": 0.01,
+    "cold": 0,
+    "wet": 0
+   },
+   "seated": true,
+   "grey": 0.3
+  },
+  {
+   "model": "child",
+   "of": "child",
+   "share": {
+    "fair": 0.55,
+    "cool": 0.45,
+    "cold": 0,
+    "wet": 0.15
+   }
+  },
+  {
+   "model": "child-cap",
+   "of": "child",
+   "share": {
+    "fair": 0.45,
+    "cool": 0.25,
+    "cold": 0,
+    "wet": 0.1
+   }
+  },
+  {
+   "model": "child-coat",
+   "of": "child",
+   "share": {
+    "fair": 0,
+    "cool": 0.3,
+    "cold": 1,
+    "wet": 0.75
+   },
+   "warm": true
+  },
+  {
+   "model": "man-windbreaker",
+   "of": "man",
+   "share": {
+    "fair": 0.15,
+    "cool": 0.26,
+    "cold": 0,
+    "wet": 0
+   },
+   "retro": true,
+   "warm": true
+  },
+  {
+   "model": "man-headband",
+   "of": "man",
+   "share": {
+    "fair": 0.16,
+    "cool": 0.06,
+    "cold": 0,
+    "wet": 0
+   },
+   "retro": true
+  },
+  {
+   "model": "man-bucket",
+   "of": "man",
+   "share": {
+    "fair": 0.12,
+    "cool": 0.02,
+    "cold": 0,
+    "wet": 0
+   },
+   "retro": true
+  },
+  {
+   "model": "man-racing",
+   "of": "man",
+   "share": {
+    "fair": 0.09,
+    "cool": 0.16,
+    "cold": 0,
+    "wet": 0
+   },
+   "retro": true,
+   "warm": true
+  },
+  {
+   "model": "woman-bighair",
+   "of": "woman",
+   "share": {
+    "fair": 0.22,
+    "cool": 0.14,
+    "cold": 0,
+    "wet": 0
+   },
+   "retro": true
+  },
+  {
+   "model": "woman-perm",
+   "of": "woman",
+   "share": {
+    "fair": 0.14,
+    "cool": 0.1,
+    "cold": 0,
+    "wet": 0
+   },
+   "retro": true
+  },
+  {
+   "model": "woman-windbreaker",
+   "of": "woman",
+   "share": {
+    "fair": 0.1,
+    "cool": 0.24,
+    "cold": 0,
+    "wet": 0
+   },
+   "retro": true,
+   "warm": true
+  },
+  {
+   "model": "woman-visor",
+   "of": "woman",
+   "share": {
+    "fair": 0.12,
+    "cool": 0.04,
+    "cold": 0,
+    "wet": 0
+   },
+   "retro": true
+  },
+  {
+   "model": "woman-aerobics",
+   "of": "woman",
+   "share": {
+    "fair": 0.07,
+    "cool": 0,
+    "cold": 0,
+    "wet": 0
+   },
+   "retro": true
+  }
+ ],
+ "unders": [
+  "#F4F1EA",
+  "#F4F1EA",
+  "#8EC5E8",
+  "#F6C21C",
+  "#D21F2B",
+  "#1F2A44",
+  "#F0A08A",
+  "#2AA9C9"
+ ],
+ "hats": [
+  "#1F2A44",
+  "#C8102E",
+  "#17181B",
+  "#F2F2EE",
+  "#5A6A3A",
+  "#D8B878",
+  "#7A1F2E",
+  "#4C6478",
+  "#E8742A",
+  "#2F855A"
+ ],
+ "umbrellas": [
+  "#17181B",
+  "#17181B",
+  "#1F2A44",
+  "#7A1F2E",
+  "#24483A",
+  "#C8102E",
+  "#E4E2DC",
+  "#2B6CB0",
+  "#D8A02A"
+ ],
+ "prints": 0.75,
+ "eighties": 0.35,
+ "held": {
+  "phones": 0.16,
+  "umbrellas": 0.32,
+  "signs": 0.08,
+  "stereos": 0.08
+ },
+ "neons": [
+  "#FF2E88",
+  "#22C4E0",
+  "#F2C80F",
+  "#F4F1EA",
+  "#FF6B3D"
+ ]
+}

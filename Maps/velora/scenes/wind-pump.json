@@ -1,0 +1,5 @@
+{ "pieces": [
+    { "model": "base:scene-wind-pump", "at": [0, 0] },
+    { "model": "base:cow-chestnut-and-white-grazing", "at": [-4.6, -1], "yaw": 90 },
+    { "model": "base:cow-chestnut-and-white", "at": [-2.3, -2.6], "yaw": -107.189 }
+] }

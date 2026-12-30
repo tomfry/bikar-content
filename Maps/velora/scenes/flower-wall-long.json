@@ -1,0 +1,4 @@
+{ "pieces": [
+    {"model": "base:bougainvillea-wall", "at": [0.4, -4.5]},
+    {"model": "base:bougainvillea-wall", "at": [0.4, 4.5]}
+] }

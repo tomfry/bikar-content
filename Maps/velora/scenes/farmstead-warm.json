@@ -1,0 +1,11 @@
+{ "pieces": [
+    { "model": "base:scene-farmstead-warm", "at": [0, 0] },
+    { "model": "base:tractor", "from": "spectacular", "at": [-10.5, -7], "yaw": -51.322, "tint": { "paint": "#2e5a9a" } },
+    { "model": "base:man", "at": [-9.5, -4.2], "yaw": -126.051, "tint": { "clothes": "#c8402e", "clothes-legs": "#2e3440" } },
+    { "model": "base:dog", "at": [-13.6, 3.2], "yaw": -107.189 },
+    { "model": "base:hen", "at": [-5.7978, -0.6207], "yaw": -173.984, "tint": { "paint": "#e8e0d0" } },
+    { "model": "base:hen", "at": [-6.3424, 2.022], "yaw": 23.589, "tint": { "paint": "#4a3a30" } },
+    { "model": "base:hen", "at": [-6.6197, 0.255], "yaw": 143.998, "tint": { "paint": "#e8e0d0" } },
+    { "model": "base:hen", "at": [-10.2385, 3.0752], "yaw": -11.001, "tint": { "paint": "#e8e0d0" } },
+    { "model": "base:hen", "at": [-10.6591, -0.6676], "yaw": -129.335, "tint": { "paint": "#e8e0d0" } }
+] }

@@ -1,0 +1,6 @@
+{ "pieces": [
+    {"model": "base:picnic-rug", "at": [0, 0.2]},
+    {"model": "base:woman-sitting", "at": [-0.3, 1.2], "yaw": 20, "tint": {"clothes": "#1fb0b4", "clothes-legs": "#33507a", "clothes-sleeve": "#1fb0b4", "skin": "#8a5a3c", "skin-face": "#8a5a3c", "skin-hand": "#8a5a3c", "skin-forearm": "#8a5a3c", "hair": "#1f1a18"}},
+    {"model": "base:child", "at": [-0.9, -1.0], "yaw": 250, "tint": {"clothes": "#f0b52a", "clothes-legs": "#d8453a", "clothes-sleeve": "#f0b52a", "skin": "#8a5a3c", "skin-face": "#8a5a3c", "skin-hand": "#8a5a3c", "skin-forearm": "#8a5a3c", "hair": "#1f1a18"}},
+    {"model": "base:dog", "at": [-1.2, 0.2], "yaw": 260}
+] }

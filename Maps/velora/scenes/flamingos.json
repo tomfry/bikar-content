@@ -1,0 +1,11 @@
+{ "pieces": [
+    {"model": "base:flamingo", "at": [-3.495, 1.641], "yaw": 168.1, "lift": -0.3, "flat": true, "scale": 0.91},
+    {"model": "base:flamingo", "at": [4.874, 4.073], "yaw": 165.1, "lift": -0.3, "flat": true, "scale": 1.02},
+    {"model": "base:flamingo", "at": [-2.425, -5.166], "yaw": 222.8, "lift": -0.3, "flat": true, "scale": 0.97},
+    {"model": "base:flamingo", "from": "spectacular", "at": [3.251, -2.961], "yaw": 215.2, "lift": -0.3, "flat": true, "scale": 0.99},
+    {"model": "base:flamingo", "at": [-3.304, 3.131], "yaw": 199.8, "lift": -0.3, "flat": true, "scale": 1.06},
+    {"model": "base:flamingo", "from": "spectacular", "at": [-4.726, 3.231], "yaw": 181.1, "lift": -0.3, "flat": true, "scale": 1.06},
+    {"model": "base:flamingo", "at": [4.765, 0.195], "yaw": 219.1, "lift": -0.3, "flat": true, "scale": 1.02},
+    {"model": "base:flamingo", "from": "spectacular", "at": [-4.015, -0.9], "yaw": 150.6, "lift": -0.3, "flat": true, "scale": 0.92},
+    {"model": "base:flamingo", "from": "spectacular", "at": [0.743, 1.069], "yaw": 153.2, "lift": -0.3, "flat": true, "scale": 0.96}
+] }

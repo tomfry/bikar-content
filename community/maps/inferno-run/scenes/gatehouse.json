@@ -1,0 +1,104 @@
+{
+  "pieces": [
+    {
+      "model": "gate-tower",
+      "at": [
+        -11.6,
+        0
+      ]
+    },
+    {
+      "model": "gate-tower",
+      "at": [
+        11.6,
+        0
+      ]
+    },
+    {
+      "model": "gate-arch",
+      "at": [
+        0,
+        0
+      ],
+      "flat": true
+    },
+    {
+      "model": "wall-banner",
+      "at": [
+        -11.6,
+        -3.62
+      ],
+      "lift": 9.5
+    },
+    {
+      "model": "wall-banner",
+      "at": [
+        11.6,
+        -3.62
+      ],
+      "lift": 9.5
+    },
+    {
+      "model": "wall-banner",
+      "at": [
+        -11.6,
+        3.62
+      ],
+      "lift": 9.5,
+      "yaw": 180
+    },
+    {
+      "model": "wall-banner",
+      "at": [
+        11.6,
+        3.62
+      ],
+      "lift": 9.5,
+      "yaw": 180
+    },
+    {
+      "model": "brazier",
+      "at": [
+        -7.2,
+        -7
+      ]
+    },
+    {
+      "model": "brazier",
+      "at": [
+        7.2,
+        -7
+      ]
+    },
+    {
+      "model": "fire-cage",
+      "at": [
+        -17.5,
+        -6
+      ]
+    },
+    {
+      "model": "fire-cage",
+      "at": [
+        17.5,
+        -6
+      ]
+    },
+    {
+      "model": "rampart",
+      "at": [
+        -15.2,
+        -6
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "rampart",
+      "at": [
+        27.2,
+        -6
+      ],
+      "yaw": 90
+    }
+  ]
+}

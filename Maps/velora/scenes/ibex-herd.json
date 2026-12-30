@@ -1,0 +1,10 @@
+{ "pieces": [
+    {"model": "base:ibex", "at": [-6.293, -5.701], "yaw": 374.8, "scale": 1.14},
+    {"model": "base:ibex", "at": [-7.309, 2.05], "yaw": 348.4, "scale": 0.97},
+    {"model": "base:ibex", "at": [5.991, -2.504], "yaw": 256.0, "scale": 0.99},
+    {"model": "base:ibex", "from": "spectacular", "at": [-0.778, -7.64], "yaw": 260.7, "scale": 0.93},
+    {"model": "base:boulder", "at": [3.175, -1.915], "yaw": 20.2, "scale": 1.39},
+    {"model": "base:boulder", "at": [-6.523, -2.398], "yaw": 197.6, "scale": 1.08},
+    {"model": "base:boulder", "at": [-7.173, 2.506], "yaw": 195.2, "scale": 1.01},
+    {"model": "base:boulder", "at": [6.148, -5.88], "yaw": 335.1, "scale": 0.82}
+] }

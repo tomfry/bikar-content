@@ -1,0 +1,66 @@
+{
+  "crowds": {
+    "mars": {
+      "models": [
+        "base:spectator-mars-1",
+        "base:spectator-mars-2",
+        "base:spectator-mars-3",
+        "base:spectator-mars-4",
+        "base:spectator-mars-5",
+        "base:spectator-mars-6"
+      ],
+      "flags": 0.22,
+      "vary": {
+        "scale": [
+          0.97,
+          1.03
+        ],
+        "tint": {
+          "clothes": [
+            "#edeae4"
+          ],
+          "clothes-legs": [
+            "#dad6ce"
+          ],
+          "skin": [
+            "#e8b030"
+          ]
+        }
+      },
+      "gather": {
+        "at": [
+          "marsbase"
+        ],
+        "within": 600,
+        "watch": 180,
+        "turnout": 0.35,
+        "parked": [
+          "mars-buggy"
+        ],
+        "groups": 2,
+        "tints": [
+          {
+            "paint": "#d8d4cc",
+            "accent": "#2a2c32"
+          },
+          {
+            "paint": "#c8322e",
+            "accent": "#3a3c42"
+          },
+          {
+            "paint": "#e8b820",
+            "accent": "#2a2c32"
+          },
+          {
+            "paint": "#2e6fb8",
+            "accent": "#d8d4cc"
+          },
+          {
+            "paint": "#f08a24",
+            "accent": "#2a2c32"
+          }
+        ]
+      }
+    }
+  }
+}

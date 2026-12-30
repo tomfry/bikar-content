@@ -1,0 +1,274 @@
+{
+  "flocks": [
+    {
+      "at": [
+        -915,
+        -23
+      ],
+      "flock": "pigeons",
+      "height": {
+        "surface": 13
+      },
+      "name": "pigeons",
+      "phase": 0.0,
+      "radius": 15,
+      "seed": 100,
+      "slower": 0
+    },
+    {
+      "at": [
+        -33,
+        1348
+      ],
+      "flock": "pigeons",
+      "height": {
+        "surface": 13
+      },
+      "name": "pigeons",
+      "phase": 0.37,
+      "radius": 15,
+      "seed": 101,
+      "slower": 1
+    },
+    {
+      "at": [
+        1140,
+        -755
+      ],
+      "flock": "pigeons",
+      "height": {
+        "surface": 13
+      },
+      "name": "pigeons",
+      "phase": 0.74,
+      "radius": 15,
+      "seed": 102,
+      "slower": 2
+    },
+    {
+      "at": [
+        413,
+        -1174
+      ],
+      "flock": "pigeons",
+      "height": {
+        "surface": 13
+      },
+      "name": "pigeons",
+      "phase": 0.11,
+      "radius": 15,
+      "seed": 103,
+      "slower": 0
+    },
+    {
+      "at": [
+        3383,
+        -2058
+      ],
+      "flock": "pigeons",
+      "height": {
+        "surface": 13
+      },
+      "name": "pigeons",
+      "phase": 0.48,
+      "radius": 15,
+      "seed": 104,
+      "slower": 1
+    },
+    {
+      "at": [
+        3022,
+        -1795
+      ],
+      "flock": "pigeons",
+      "height": {
+        "surface": 13
+      },
+      "name": "pigeons",
+      "phase": 0.85,
+      "radius": 15,
+      "seed": 105,
+      "slower": 2
+    },
+    {
+      "at": [
+        -1149,
+        3621
+      ],
+      "flock": "pigeons",
+      "height": {
+        "surface": 13
+      },
+      "name": "pigeons",
+      "phase": 0.22,
+      "radius": 15,
+      "seed": 106,
+      "slower": 0
+    },
+    {
+      "at": [
+        -1307,
+        4595
+      ],
+      "flock": "pigeons",
+      "height": {
+        "surface": 13
+      },
+      "name": "pigeons",
+      "phase": 0.59,
+      "radius": 15,
+      "seed": 107,
+      "slower": 1
+    },
+    {
+      "at": [
+        -1180,
+        1157
+      ],
+      "flock": "gulls",
+      "height": {
+        "surface": 20
+      },
+      "name": "gulls",
+      "phase": 0.4,
+      "radius": 24,
+      "seed": 120,
+      "slower": 2
+    },
+    {
+      "at": [
+        10,
+        1141
+      ],
+      "flock": "gulls",
+      "height": {
+        "surface": 20
+      },
+      "name": "gulls",
+      "phase": 0.77,
+      "radius": 24,
+      "seed": 121,
+      "slower": 0
+    },
+    {
+      "at": [
+        585,
+        504
+      ],
+      "flock": "gulls",
+      "height": {
+        "surface": 20
+      },
+      "name": "gulls",
+      "phase": 0.14,
+      "radius": 24,
+      "seed": 122,
+      "slower": 1
+    },
+    {
+      "at": [
+        722,
+        -59
+      ],
+      "flock": "gulls",
+      "height": {
+        "surface": 20
+      },
+      "name": "gulls",
+      "phase": 0.51,
+      "radius": 24,
+      "seed": 123,
+      "slower": 2
+    },
+    {
+      "at": [
+        3984,
+        -1169
+      ],
+      "flock": "gulls",
+      "height": {
+        "surface": 20
+      },
+      "name": "gulls",
+      "phase": 0.88,
+      "radius": 24,
+      "seed": 124,
+      "slower": 0
+    },
+    {
+      "at": [
+        3144,
+        -1433
+      ],
+      "flock": "gulls",
+      "height": {
+        "surface": 20
+      },
+      "name": "gulls",
+      "phase": 0.25,
+      "radius": 24,
+      "seed": 125,
+      "slower": 1
+    },
+    {
+      "at": [
+        -3149,
+        -628
+      ],
+      "flock": "parakeets",
+      "height": {
+        "surface": 14
+      },
+      "name": "parakeets",
+      "phase": 0.8,
+      "radius": 16,
+      "seed": 140,
+      "slower": 1
+    },
+    {
+      "at": [
+        -2731,
+        -1784
+      ],
+      "flock": "parakeets",
+      "height": {
+        "surface": 14
+      },
+      "name": "parakeets",
+      "phase": 0.17,
+      "radius": 16,
+      "seed": 141,
+      "slower": 2
+    },
+    {
+      "at": [
+        -1948,
+        -3584
+      ],
+      "flock": "parakeets",
+      "height": {
+        "surface": 14
+      },
+      "name": "parakeets",
+      "phase": 0.54,
+      "radius": 16,
+      "seed": 142,
+      "slower": 0
+    },
+    {
+      "at": [
+        -1077,
+        -4468
+      ],
+      "flock": "parakeets",
+      "height": {
+        "surface": 14
+      },
+      "name": "parakeets",
+      "phase": 0.91,
+      "radius": 16,
+      "seed": 143,
+      "slower": 1
+    }
+  ]
+}

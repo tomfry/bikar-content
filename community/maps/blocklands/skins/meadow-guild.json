@@ -1,0 +1,32 @@
+{
+ "name": "Meadow Guild",
+ "pattern": "checker",
+ "color": "#4ca03c",
+ "accent": "#e8d45c",
+ "helmet": "#2f6e2a",
+ "shorts": "#24401f",
+ "socks": "#e8d45c",
+ "shoes": "#24401f",
+ "bike": "#3a6a30",
+ "skin": "#e0b48c",
+ "jerseyTexture": "jersey-meadow.png",
+ "attach": {
+  "helmet": "rider-head",
+  "torso": "rider-torso",
+  "shoulder-left": "rider-shoulder-left",
+  "shoulder-right": "rider-shoulder-right",
+  "forearm-left": "rider-forearm-left",
+  "forearm-right": "rider-forearm-right",
+  "thigh-left": "rider-thigh-left",
+  "thigh-right": "rider-thigh-right",
+  "shin-left": "rider-shin-left",
+  "shin-right": "rider-shin-right"
+ },
+ "hides": "rider",
+ "gear": {
+  "bike": "block-bike",
+  "wheel": "block-wheel",
+  "crank": "block-crank",
+  "shoe": "block-shoe"
+ }
+}

@@ -1,0 +1,337 @@
+{
+ "styles": {
+  "lake-brick": {
+   "walls": [
+    {
+     "material": "brick",
+     "colours": [
+      "#9a4e38",
+      "#8c4634",
+      "#a65a40",
+      "#7e4232"
+     ]
+    }
+   ],
+   "odd": [
+    {
+     "material": "flint",
+     "colours": [
+      "#6e6e6c",
+      "#7a7a76"
+     ]
+    },
+    {
+     "material": "weatherboard",
+     "colours": [
+      "#f2efe6",
+      "#dce4e0"
+     ]
+    }
+   ],
+   "oddChance": 0.18,
+   "roofs": [
+    {
+     "material": "slate",
+     "colours": [
+      "#4e535c",
+      "#585e68",
+      "#4a4e56"
+     ]
+    },
+    {
+     "material": "slate",
+     "colours": [
+      "#50555e"
+     ]
+    },
+    {
+     "material": "plain-tile",
+     "colours": [
+      "#8e4a36",
+      "#9a5440"
+     ]
+    }
+   ],
+   "flat": {
+    "material": "screed",
+    "colours": [
+     "#8a8a86"
+    ]
+   },
+   "trim": [
+    "#f2f0ea"
+   ],
+   "surrounds": true,
+   "forms": [
+    "gable",
+    "gable",
+    "hip"
+   ],
+   "pitch": [
+    0.75,
+    0.95
+   ],
+   "eaves": 0.35,
+   "chimney": {
+    "material": "brick",
+    "colours": [
+     "#8c4634"
+    ]
+   },
+   "roof": "steep"
+  },
+  "alpine": {
+   "walls": [
+    {
+     "material": "logs",
+     "colours": [
+      "#7a5232",
+      "#6e4a2e",
+      "#8a5c36",
+      "#5e4029"
+     ]
+    }
+   ],
+   "odd": [
+    {
+     "material": "render",
+     "colours": [
+      "#efeae0",
+      "#e8e0cc"
+     ]
+    }
+   ],
+   "oddChance": 0.15,
+   "roofs": [
+    {
+     "material": "stone-slab",
+     "colours": [
+      "#8e8c88",
+      "#7e7c78",
+      "#9a968e"
+     ]
+    },
+    {
+     "material": "stone-slab",
+     "colours": [
+      "#86847e"
+     ]
+    },
+    {
+     "material": "shingle",
+     "colours": [
+      "#6a5a4c",
+      "#5c4e42",
+      "#7a6a5a"
+     ]
+    }
+   ],
+   "flat": {
+    "material": "stone-slab",
+    "colours": [
+     "#8e8c88"
+    ]
+   },
+   "socle": {
+    "material": "rubble",
+    "colours": [
+     "#a8a49c",
+     "#9c9890",
+     "#b2aca0"
+    ]
+   },
+   "socleChance": 1,
+   "shutters": [
+    "#4a6a3a",
+    "#8a2e2a",
+    "#5a4030"
+   ],
+   "trim": [
+    "#e8e2d6"
+   ],
+   "forms": [
+    "gable"
+   ],
+   "pitch": [
+    0.45,
+    0.6
+   ],
+   "eaves": 1.2,
+   "chimney": {
+    "material": "rubble",
+    "colours": [
+     "#a8a49c"
+    ]
+   },
+   "roof": "wide"
+  }
+ },
+ "styleOf": {
+  "otherwise": "lake-brick"
+ },
+ "chalets": "alpine",
+ "backstreets": {
+  "city": {
+   "block": 96,
+   "street": 12,
+   "turn": 17,
+   "parks": 0.09,
+   "parkTrees": 0.4,
+   "ground": {
+    "street": [
+     "#4a4c52",
+     "#54565c"
+    ],
+    "pavement": [
+     "#a8a49b",
+     "#b4b0a6"
+    ],
+    "yard": [
+     "#86837c",
+     "#a09b91"
+    ],
+    "park": [
+     "#5a8646",
+     "#7aa355"
+    ],
+    "walk": 3.5
+   },
+   "blocks": {
+    "share": [
+     0.55,
+     0.95
+    ],
+    "clumps": 420,
+    "clear": 42,
+    "height": [
+     9,
+     27
+    ],
+    "tall": 0.03,
+    "tallest": 46,
+    "fall": 4,
+    "depth": [
+     13,
+     19
+    ],
+    "width": [
+     16,
+     34
+    ],
+    "colours": [
+     "#d9cbb2",
+     "#cbb096",
+     "#c6bfb2",
+     "#b98f74",
+     "#d6c8a4",
+     "#a9a9a6"
+    ],
+    "pitched": 0.5,
+    "pitchedBelow": 20
+   },
+   "trees": {
+    "model": "base:broadleaf-tree",
+    "every": 26,
+    "size": [
+     1,
+     1.6
+    ]
+   }
+  },
+  "grid": {
+   "block": 84,
+   "street": 14,
+   "parks": 0,
+   "blocks": {
+    "share": [
+     0.04,
+     0.5
+    ],
+    "clumps": 360,
+    "centre": 420,
+    "clear": 16,
+    "height": [
+     12,
+     48
+    ],
+    "tall": 0.22,
+    "tallest": 96,
+    "fall": 3.5,
+    "depth": [
+     14,
+     22
+    ],
+    "width": [
+     14,
+     28
+    ],
+    "colours": [
+     "#3a2c58",
+     "#2c3560",
+     "#4a2a56"
+    ],
+    "edges": [
+     "#22e4ff",
+     "#ff2e88",
+     "#8b5cff"
+    ],
+    "line": 0.45,
+    "glow": 1.5,
+    "heroes": 0.25,
+    "dim": 0.3
+   }
+  }
+ },
+ "snow": {"material": "screed", "colours": ["#f2f6fa", "#e9eff6", "#f6f8fa"]},
+ "alike": {
+  "alpine-house": ["alpine-house-2", "chalet", "cottage-b", "cottage"],
+  "alpine-house-2": ["alpine-house", "chalet", "cottage-b", "cottage"],
+  "chalet": ["alpine-house-2", "cottage-b", "cottage", "alpine-house"]
+ },
+ "seats": {
+  "adobe": {"door": [0, -4.5], "steps": [-0.65, -5.53, 2.81, -4.5], "sill": 1.05, "footing": 4.5},
+  "adobe-2": {"door": [-3.0, -4.5], "steps": [-3.65, -5.53, -0.19, -4.5], "sill": 1.05, "footing": 4.5},
+  "adobe-s": {"door": [0, -4.0], "steps": [-0.65, -5.03, 2.81, -4.0], "sill": 1.05, "footing": 4.5},
+  "alpine-house": {"door": [-3.15, -5.0], "steps": [-3.8, -6.03, -0.34, -5.0], "sill": 1, "footing": 4.5},
+  "alpine-house-2": {"door": [0, -5.0], "steps": [-0.65, -6.03, 2.81, -5.0], "sill": 1, "footing": 4.5},
+  "alpine-house-shop": {"door": [-3.15, -5.0], "steps": [-3.8, -6.03, -0.34, -5.0], "sill": 1, "footing": 4.5},
+  "barn-timber": {"door": [0, -5.579], "steps": [-1.75, -6.509, 3.75, -5.579], "sill": 1.7, "footing": 4.5},
+  "boat-shed": {"door": [0, -3.0], "steps": [-0.65, -3.98, 2.81, -3.0], "sill": 1.0, "footing": 4.5},
+  "cabin": {"door": [1.0, -3.0], "steps": [-1.81, -3.98, 1.65, -3.0], "sill": 1.0, "footing": 4.5},
+  "chalet": {"front": "+x", "door": [5.457, -2.7], "steps": [5.457, -3.4, 6.407, 4.138], "sill": 1, "footing": 4.5},
+  "chalet-snow": {"front": "+x", "door": [4.882, -2.7], "steps": [4.882, -3.4, 5.832, 4.089], "sill": 1, "footing": 4.5},
+  "cottage": {"front": "+x", "door": [3.397, -1.925], "steps": [3.397, -2.575, 4.377, 0.885], "sill": 1.0, "footing": 4.5},
+  "cottage-b": {"front": "+x", "door": [3.906, -1.846], "steps": [3.906, -2.496, 4.886, 0.964], "sill": 1.0, "footing": 4.5},
+  "farmhouse": {"door": [3.5, -3.424], "steps": [2.85, -4.454, 6.31, -3.424], "sill": 1, "footing": 4.5},
+  "forest-cabin": {"front": "+x", "door": [3.35, 1.2]},
+  "forest-cabin-right": {"front": "-x", "door": [-3.35, 1.2]},
+  "scene-alp-hut/footing-1": {"front": "-x", "door": [0.17, 0.9], "steps": [-0.86, 0.22, 0.17, 3.58], "reach": 1.44, "floor": 0.4, "sill": 1.52, "footing": 3.2},
+  "scene-alp-hut-snow/footing-1": {"front": "-x", "door": [0.17, 0.9], "steps": [-0.86, 0.22, 0.17, 3.58], "reach": 1.44, "floor": 0.4, "sill": 1.52, "footing": 3.2},
+  "scene-farmstead/footing-1": {"front": "-x", "door": [0, 1.14], "steps": [-1.07, 0.42, -0.04, 4.61], "reach": 1.98, "floor": 0.45, "sill": 1.32, "footing": 3.2},
+  "scene-farmstead/footing-2": {"front": "-x", "door": [0, 0], "steps": [-2.5, -2.05, -0.05, 2.05], "reach": 0.82, "floor": 0.3, "sill": 1.7, "footing": 3.2},
+  "scene-farmstead-alpine/footing-1": {"front": "-x", "door": [0, 1.14], "steps": [-1.07, 0.42, -0.04, 4.61], "reach": 1.98, "floor": 0.45, "sill": 1.32, "footing": 3.2},
+  "scene-farmstead-alpine/footing-2": {"front": "-x", "door": [0, 0], "steps": [-2.5, -2.05, -0.05, 2.05], "reach": 0.82, "floor": 0.3, "sill": 1.7, "footing": 3.2},
+  "scene-farmstead-warm/footing-1": {"front": "-x", "door": [0, 1.14], "steps": [-1.07, 0.42, -0.04, 4.61], "reach": 1.98, "floor": 0.45, "sill": 1.32, "footing": 3.2},
+  "scene-farmstead-warm/footing-2": {"front": "-x", "door": [0, 0], "steps": [-2.5, -2.05, -0.05, 2.05], "reach": 0.82, "floor": 0.3, "sill": 1.7, "footing": 3.2},
+  "scene-fuel-stop/footing-3": {"front": "-x", "door": [0, 0], "steps": [-2.4, -5.5, 0, 5.5], "reach": 0.61, "floor": 0.16, "sill": 0.75, "footing": 2.4},
+  "scene-greenhouse/stand-1": {"front": "-x", "door": [-9.02, 0], "steps": [-11.6, -0.7, -9.5, 0.7], "reach": 1.26, "floor": 0.03, "sill": 0.14, "footing": 2.4},
+  "scene-greenhouse/stand-2": {"front": "-x", "door": [-9.02, 0], "steps": [-11.6, -0.7, -9.5, 0.7], "reach": 1.26, "floor": 0.03, "sill": 0.14, "footing": 2.4},
+  "scene-hay-barn/stand-1": {"front": "-x", "reach": 2, "floor": 0.9, "sill": 1.05, "footing": 1.8},
+  "scene-hay-barn/footing-2": {"with": "stand-1"},
+  "scene-hay-barn-snow/stand-1": {"front": "-x", "reach": 2, "floor": 0.9, "sill": 1.05, "footing": 1.8},
+  "scene-hay-barn-snow/footing-2": {"with": "stand-1"},
+  "stone-cottage": {"door": [0, -3.41], "steps": [-0.65, -4.44, 2.81, -3.41], "sill": 1, "footing": 4.5},
+  "timber-house": {"door": [0, -3.5], "steps": [-0.95, -7.03, 3.11, -6.05], "sill": 1.05, "footing": 4.5},
+  "timber-house-l": {"door": [0, -4.0], "steps": [-0.95, -7.53, 3.11, -6.55], "sill": 1.05, "footing": 4.5},
+  "timber-house-shop": {"door": [0, -4.0], "steps": [-0.95, -7.53, 3.11, -6.55], "sill": 1.05, "footing": 4.5},
+  "townhouse-2": {"door": [0, -4.0], "steps": [-0.65, -5.03, 2.81, -4.0], "sill": 1.0, "footing": 4.5},
+  "deco-2-shop": {"door": [2.7, -4.5], "steps": [-0.11, -5.53, 3.35, -4.5], "sill": 1.05, "footing": 4.5},
+  "townhouse-2-shop": {"door": [2.16, -4.0], "steps": [-0.65, -5.03, 2.81, -4.0], "sill": 1.0, "footing": 4.5},
+  "townhouse-3": {"door": [0.0, -4.5], "steps": [-0.65, -5.53, 2.81, -4.5], "sill": 1.0, "footing": 4.5},
+  "townhouse-3-shop": {"door": [2.34, -4.5], "steps": [-0.47, -5.53, 2.99, -4.5], "sill": 1.0, "footing": 4.5},
+  "townhouse-3w": {"door": [3.333, -5.25], "steps": [0.523, -6.28, 3.983, -5.25], "sill": 1.0, "footing": 4.5},
+  "townhouse-3w-shop": {"door": [3.0, -5.25], "steps": [0.19, -6.28, 3.65, -5.25], "sill": 1.0, "footing": 4.5},
+  "townhouse-4w": {"door": [3.333, -5.25], "steps": [0.523, -6.28, 3.983, -5.25], "sill": 1.0, "footing": 4.5},
+  "villa": {"door": [-2.45, -0.92], "steps": [-3.81, -4.85, -0.15, -3.87], "sill": 1, "footing": 4.5}
+ }
+}

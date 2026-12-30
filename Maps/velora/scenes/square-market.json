@@ -1,0 +1,223 @@
+{
+ "pieces": [
+  {
+   "model": "base:square-paving-28x34",
+   "at": [
+    0,
+    0
+   ],
+   "flat": true
+  },
+  {
+   "model": "base:street-lamp-ornate",
+   "at": [
+    -10.64,
+    -12.24
+   ],
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:street-lamp-ornate",
+   "at": [
+    10.64,
+    -12.24
+   ],
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:village-bench",
+   "at": [
+    -2.8,
+    -12.24
+   ],
+   "yaw": 90,
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:village-bench",
+   "at": [
+    2.8,
+    -12.24
+   ],
+   "yaw": 90,
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:street-lamp-ornate",
+   "at": [
+    -10.64,
+    12.24
+   ],
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:street-lamp-ornate",
+   "at": [
+    10.64,
+    12.24
+   ],
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:village-bench",
+   "at": [
+    -2.8,
+    12.24
+   ],
+   "yaw": -90,
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:village-bench",
+   "at": [
+    2.8,
+    12.24
+   ],
+   "yaw": -90,
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:broadleaf-tree",
+   "at": [
+    11.76,
+    -13.6
+   ],
+   "yaw": 162.86,
+   "scale": 1.3,
+   "lift": 0.1,
+   "flat": true
+  },
+  {
+   "model": "base:broadleaf-tree",
+   "at": [
+    11.76,
+    13.6
+   ],
+   "yaw": 201.52,
+   "scale": 1.3,
+   "lift": 0.1,
+   "flat": true
+  },
+  {
+   "model": "base:fountain-tiered",
+   "at": [
+    0,
+    0
+   ],
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "town-hall",
+   "at": [
+    23.6,
+    0
+   ],
+   "yaw": -90
+  },
+  {
+   "model": "base:market-stall",
+   "at": [
+    -7.0,
+    -8.5
+   ],
+   "lift": 0.15,
+   "flat": true,
+   "tint": {
+    "paint": "#f08a3a",
+    "paint-stripe": "#2e6fb8"
+   }
+  },
+  {
+   "model": "base:market-stall",
+   "at": [
+    -7.0,
+    0
+   ],
+   "lift": 0.15,
+   "flat": true,
+   "tint": {
+    "paint": "#f4f0e0",
+    "paint-stripe": "#3a8a5a"
+   }
+  },
+  {
+   "model": "base:market-stall",
+   "at": [
+    -7.0,
+    8.5
+   ],
+   "lift": 0.15,
+   "flat": true,
+   "tint": {
+    "paint": "#f4d03a",
+    "paint-stripe": "#d93a3a"
+   }
+  },
+  {
+   "model": "base:cafe-table",
+   "at": [
+    -1.44,
+    -8.5
+   ],
+   "lift": 0.15,
+   "flat": true,
+   "tint": {
+    "paint": "#f4d03a"
+   }
+  },
+  {
+   "model": "base:cafe-table",
+   "at": [
+    -4.64,
+    -8.5
+   ],
+   "lift": 0.15,
+   "flat": true,
+   "tint": {
+    "paint": "#2e6fb8"
+   }
+  },
+  {
+   "model": "base:cafe-table",
+   "at": [
+    -7.84,
+    -5.3
+   ],
+   "lift": 0.15,
+   "flat": true,
+   "tint": {
+    "paint": "#f4d03a"
+   }
+  },
+  {
+   "model": "base:cafe-table",
+   "at": [
+    -4.64,
+    -5.3
+   ],
+   "lift": 0.15,
+   "flat": true,
+   "tint": {
+    "paint": "#f4efe6"
+   }
+  },
+  {
+   "model": "base:festoon-square-market",
+   "at": [
+    0,
+    0
+   ],
+   "lift": 0.15,
+   "flat": true
+  }
+ ]
+}

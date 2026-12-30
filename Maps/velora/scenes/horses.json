@@ -1,0 +1,7 @@
+{ "pieces": [
+    {"model": "base:horse", "at": [10.925, 5.549], "yaw": 8.9, "scale": 0.95},
+    {"model": "base:horse-grazing", "at": [8.884, -1.574], "yaw": -1.1, "scale": 0.97},
+    {"model": "base:horse-grazing", "at": [-9.692, -9.288], "yaw": 103.3, "scale": 1.01},
+    {"model": "base:horse-grazing", "from": "spectacular", "at": [0.8, 2.674], "yaw": 87.6, "scale": 1.07},
+    {"model": "base:trough", "at": [9, -6], "yaw": 70}
+] }

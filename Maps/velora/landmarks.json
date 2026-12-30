@@ -1,0 +1,32 @@
+{
+  "landmarks": {
+    "arch": { "model": "arco-rosso" },
+    "cablecar": { "model": "funivia-del-geant" },
+    "castle": { "model": "rocca-di-trefoglio" },
+    "chapel": { "model": "cappella-del-colle" },
+    "harbour": { "model": "molo-nuovo" },
+    "lighthouse": { "model": "capo-bianco-light", "turn": { "beam": { "period": 12, "axis": "y", "facing": 93.179818 } } },
+    "marsbase": { "model": "olympus-base" },
+    "observatory": { "model": "osservatorio-geant" },
+    "spire": { "model": "pulse-tower" },
+    "telescope": { "model": "fuego-array" },
+    "waterfall": { "model": "cascata-del-lago" },
+    "windfarm": { "model": "secca-wind-farm", "turn": { "rotor": { "period": [6.5, 7.1, 7.7, 6.5, 7.1], "phase": [0, 0.37, 0.74, 0.11, 0.48], "facing": 86.235947 } } },
+    "windmill": { "model": "mulino-otto", "turn": { "sails": { "period": 15, "phase": 0.1 } } }
+  },
+  "sites": [
+    { "kind": "lighthouse", "at": [6519.9998, 1385], "lift": 0, "yaw": -93.179818, "height": 55 },
+    { "kind": "castle", "at": [519.999, -1156.6655], "lift": 0, "yaw": -74.999999, "height": 34 },
+    { "kind": "chapel", "at": [-959.9988, -500], "lift": -0.5, "yaw": 179.999991, "height": 30 },
+    { "kind": "windmill", "at": [2330.0011, 676.6655], "lift": -0.5, "yaw": 105, "height": 38 },
+    { "kind": "observatory", "at": [-5178.889, -1614.4446], "lift": -1, "yaw": 59.999988, "height": 32 },
+    { "kind": "cablecar", "at": [-4705.6875, -1178.1371], "lift": 0, "yaw": 0, "height": 141.721, "paths": { "up": [[2.7163, 7.5, -2.6573], [-200.9268, 139.7207, -210.826], [-404.5698, 396.1868, -418.9947]], "down": [[-410.0024, 396.1868, -413.6801], [-206.3594, 139.7207, -205.5114], [-2.7163, 7.5, 2.6573]] } },
+    { "kind": "waterfall", "at": [-2568.3728, -2752.2005], "y": 121.9496, "yaw": 95.73941, "height": 84 },
+    { "kind": "harbour", "at": [260, 4660.0001], "y": 0, "yaw": 0, "height": 60 },
+    { "kind": "telescope", "at": [4766.6672, -3000.0014], "lift": -0.5, "yaw": 23.122412, "height": 52 },
+    { "kind": "arch", "at": [4102.8846, -991.0537], "lift": -0.5, "yaw": 18.072443, "height": 31 },
+    { "kind": "spire", "at": [3500, 6300.0001], "lift": -0.5, "yaw": 0, "height": 198 },
+    { "kind": "marsbase", "at": [3800, -6380], "lift": 0, "yaw": 250, "height": 50 },
+    { "kind": "windfarm", "at": [-4310.0001, 4650.0001], "y": 0, "yaw": 0, "height": 140 }
+  ]
+}

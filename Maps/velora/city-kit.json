@@ -1,0 +1,1180 @@
+{
+ "styles": [
+  {
+   "name": "town",
+   "colors": [
+    "#d9cbb2"
+   ],
+   "ground": [
+    "shopfront",
+    "lobby"
+   ],
+   "facade": "windows-town",
+   "house": "windows-town",
+   "fronts": ["shutters", "siesta", "blinds", "washing", "deco", "lido", "loggia"]
+  },
+  {
+   "name": "tower-glass",
+   "colors": [
+    "#f4f8fa",
+    "#cfe8f0",
+    "#f0e2d8"
+   ],
+   "facade": "curtain",
+   "ground": [
+    "lobby"
+   ]
+  },
+  {
+   "name": "tower-concrete",
+   "colors": [
+    "#ead6b8",
+    "#d8c4ae",
+    "#f0e4d0"
+   ],
+   "facade": "ribbon",
+   "ground": [
+    "lobby"
+   ]
+  }
+ ],
+ "fronts": {
+  "shutters": {"facade": "windows-town", "storey": 3.1, "accent": "#fbf3e0", "first": ["balcony"], "middle": ["green"], "top": ["attic"], "between": ["balcony"], "every": 3, "parts": {"course": "town.course", "balcony": "town.balcony", "cornice": "town.cornice", "crown": "town.gable", "top": "town.tank"}, "crown-width": 9},
+  "siesta": {"facade": "windows-town", "storey": 3.1, "accent": "#f7f2e6", "first": ["wide"], "middle": ["blue"], "top": ["loggia"], "between": ["balcony"], "every": 4, "parts": {"course": "town.course", "balcony": "town.balcony", "cornice": "town.cornice", "top": "town.stair"}},
+  "blinds": {"facade": "windows-town", "storey": 3.1, "accent": "#fbf3e0", "first": ["blinds"], "middle": ["blinds"], "top": ["attic"], "between": ["green"], "every": 3, "parts": {"course": "town.course", "cornice": "town.cornice", "top": "town.tank"}},
+  "washing": {"facade": "windows-town", "storey": 3.1, "accent": "#f1e4c8", "first": ["green"], "middle": ["washing"], "top": ["attic"], "between": ["balcony"], "every": 3, "parts": {"course": "town.course", "balcony": "town.balcony", "cornice": "town.cornice", "top": "town.stair"}},
+  "deco": {"facade": "windows-town", "storey": 3.1, "accent": "#fdf8ee", "first": ["wide"], "middle": ["wide"], "top": ["attic"], "between": ["balcony"], "every": 3, "parts": {"course": "town.course", "balcony": "town.balcony", "cornice": "town.cornice", "crown": "town.deco"}, "crown-width": 12},
+  "lido": {"facade": "windows-town", "storey": 3.1, "accent": "#fdf8ee", "first": ["loggia"], "middle": ["blinds", "wide"], "top": ["loggia"], "between": ["balcony"], "every": 4, "parts": {"course": "town.course", "balcony": "town.balcony", "cornice": "town.cornice", "top": "town.hotel"}},
+  "loggia": {"facade": "windows-town", "storey": 3.1, "accent": "#f7ead0", "first": ["loggia"], "middle": ["blue"], "top": ["loggia"], "between": ["washing"], "every": 3, "parts": {"course": "town.course", "cornice": "town.cornice", "top": "town.lido"}}
+ },
+ "facades": {
+  "windows-town": {
+   "bay": 2.8,
+   "storey": 3.1,
+   "cells": 8,
+   "pixels": 512,
+   "fine": 1024,
+   "depth": 0.2,
+   "wall": ["#f2f2f2"],
+   "parts": [
+    {"at": [0.3607, 0.2065, 0.6393, 0.7548], "colors": ["#4c80a8"], "rows": [0], "own": true, "glass": true},
+    {"at": [0.3607, 0.2065, 0.6393, 0.7548], "colors": ["#4c80a8"], "rows": [1], "own": true, "glass": true},
+    {"at": [0.25, 0.4387, 0.75, 0.7613], "colors": ["#4c80a8"], "rows": [2], "own": true, "glass": true},
+    {"at": [0.3357, 0.1548, 0.6643, 0.529], "colors": ["#4c80a8"], "rows": [3], "own": true, "glass": true},
+    {"at": [0.2357, 0.1613, 0.7643, 0.6387], "colors": ["#4c80a8"], "rows": [4], "own": true, "glass": true},
+    {"at": [0.1857, 0.1548, 0.8143, 0.6452], "colors": ["#4c80a8"], "rows": [5], "own": true, "glass": true, "arch": 0.5395},
+    {"at": [0.1071, 0.2258, 0.8929, 0.5419], "colors": ["#4c80a8"], "rows": [6], "own": true, "glass": true},
+    {"at": [0.3786, 0.3226, 0.6214, 0.5419], "colors": ["#4c80a8"], "rows": [7], "own": true, "glass": true, "arch": 0.5588}
+   ],
+   "kinds": [
+    {"name": "green", "rows": [0], "at": [0.3321, 0.1806, 0.6679, 0.7806]},
+    {"name": "blue", "rows": [1], "at": [0.3321, 0.1806, 0.6679, 0.7806]},
+    {"name": "blinds", "rows": [2], "at": [0.2214, 0.3419, 0.7786, 0.7871]},
+    {"name": "washing", "rows": [3], "at": [0.3071, 0.129, 0.6929, 0.5548]},
+    {"name": "balcony", "rows": [4], "at": [0.2071, 0.1355, 0.7929, 0.9548]},
+    {"name": "loggia", "rows": [5], "at": [0.1571, 0.129, 0.8429, 0.8452]},
+    {"name": "wide", "rows": [6], "at": [0.0786, 0.2, 0.9214, 0.6323]},
+    {"name": "attic", "rows": [7], "at": [0.35, 0.2968, 0.65, 0.5677]}
+   ],
+   "reflect": 0.2,
+   "picture": "windows-town.png",
+   "night": "windows-town-lit.png",
+   "greys": true
+  },
+  "curtain": {
+   "bay": 1.5,
+   "storey": 3.8,
+   "cells": 16,
+   "pixels": 512,
+   "wall": [
+    "#aab4ba"
+   ],
+   "parts": [
+    {
+     "at": [
+      0,
+      0,
+      1,
+      0.18
+     ],
+     "colors": [
+      "#5f8aa2",
+      "#54809a",
+      "#6a93a8"
+     ]
+    },
+    {
+     "at": [
+      0,
+      0.165,
+      1,
+      0.19
+     ],
+     "colors": [
+      "#d2dadd"
+     ]
+    },
+    {
+     "at": [
+      0.05,
+      0.19,
+      0.95,
+      1
+     ],
+     "colors": [
+      "#62a0c6",
+      "#4f8fba",
+      "#7cb4cc",
+      "#3f7ea8",
+      "#86bcc0",
+      "#5a96bc"
+     ],
+     "foot": "#23506e",
+     "glass": true
+    },
+    {
+     "at": [
+      0.05,
+      0.19,
+      0.95,
+      0.42
+     ],
+     "colors": [
+      "#d8dcd4",
+      "#c4d0d2"
+     ],
+     "inside": true,
+     "share": 0.16
+    },
+    {
+     "at": [
+      0.2,
+      0.24,
+      0.8,
+      0.27
+     ],
+     "colors": [
+      "#fff4d8"
+     ],
+     "inside": true,
+     "share": 0.45
+    }
+   ],
+   "reflect": 0.42,
+   "lights": [
+    "#ffe0a0",
+    "#fff0d0",
+    "#ffd080",
+    "#dfeaf5",
+    "#ffc468",
+    "#ffc46a",
+    "#8fe0ff",
+    "#ffb0d8"
+   ],
+   "lit": 0.4,
+   "depth": 0.05
+  },
+  "ribbon": {
+   "bay": 3,
+   "storey": 3.2,
+   "cells": 16,
+   "pixels": 512,
+   "wall": [
+    "#f4f2ec",
+    "#ebe8e0"
+   ],
+   "parts": [
+    {
+     "at": [
+      0,
+      0.19,
+      1,
+      0.24
+     ],
+     "colors": [
+      "#8a8478"
+     ]
+    },
+    {
+     "at": [
+      0,
+      0.24,
+      1,
+      0.78
+     ],
+     "colors": [
+      "#5b8fb4",
+      "#4a7da3",
+      "#6d9fbd",
+      "#3f6d90",
+      "#7aa5b4"
+     ],
+     "foot": "#16283a",
+     "glass": true,
+     "own": true,
+     "bars": [
+      2,
+      0
+     ],
+     "bar": "#f2f0ea"
+    },
+    {
+     "at": [
+      0,
+      0.24,
+      0.33,
+      0.78
+     ],
+     "colors": [
+      "#efe4cb",
+      "#d8c08e",
+      "#b86a54",
+      "#8fa6b0",
+      "#f4efe2",
+      "#7d8f6a"
+     ],
+     "inside": true,
+     "own": true,
+     "share": 0.25
+    },
+    {
+     "at": [
+      0.34,
+      0.24,
+      1,
+      0.42
+     ],
+     "colors": [
+      "#f2e8d2",
+      "#d9d6cc"
+     ],
+     "inside": true,
+     "own": true,
+     "share": 0.25
+    },
+    {
+     "at": [
+      0,
+      0.78,
+      1,
+      0.815
+     ],
+     "colors": [
+      "#ffffff"
+     ]
+    },
+    {
+     "at": [
+      0,
+      0.815,
+      1,
+      0.835
+     ],
+     "colors": [
+      "#8e887c"
+     ]
+    }
+   ],
+   "reflect": 0.24,
+   "lights": [
+    "#ffd08a",
+    "#ffb860",
+    "#ffe2ac",
+    "#ffac5c",
+    "#fff0d0",
+    "#ffc670",
+    "#ffe6b8",
+    "#ff9a5a",
+    "#ffb0a0",
+    "#7fd8e8"
+   ],
+   "lit": 0.42,
+   "depth": 0.18
+  },
+  "shopfront": {
+   "bay": 5.5,
+   "storey": 4.2,
+   "cells": 4,
+   "pixels": 512,
+   "own": true,
+   "wall": [
+    "#e6d9bb",
+    "#dccda9",
+    "#efe4cb"
+   ],
+   "parts": [
+    {
+     "at": [
+      0.08,
+      0.375,
+      0.92,
+      0.885
+     ],
+     "colors": [
+      "#8c8c80"
+     ],
+     "foot": "#2c2320",
+     "glass": true
+    }
+   ],
+   "reflect": 0.2,
+   "fine": 1024,
+   "depth": 0.14,
+   "day": 0.3,
+   "sign": [
+    0.205,
+    0.365
+   ],
+   "picture": "shopfronts.png",
+   "night": "shopfronts-lit.png",
+   "shops": [
+    {
+     "door": 0.809,
+     "awning": [
+      "#e8503f",
+      "#f4ead2"
+     ],
+     "outside": "shop.cafe",
+     "trade": "cafe"
+    },
+    {
+     "door": 0.191,
+     "trade": "shoes"
+    },
+    {
+     "door": 0.809,
+     "awning": [
+      "#d9862e",
+      "#f4ead2"
+     ],
+     "outside": "shop.bread",
+     "trade": "baker"
+    },
+    {
+     "door": 0.191,
+     "awning": [
+      "#3f8a44",
+      "#ffffff"
+     ],
+     "trade": "greengrocer"
+    },
+    {
+     "door": 0.809,
+     "awning": [
+      "#234d3c",
+      "#d9c08a"
+     ],
+     "outside": "shop.books",
+     "trade": "books"
+    },
+    {
+     "door": 0.809,
+     "awning": [
+      "#3f7fb8",
+      "#ffffff"
+     ],
+     "outside": "shop.cafe",
+     "trade": "tea"
+    },
+    {
+     "door": 0.5,
+     "trade": "clothes"
+    },
+    {
+     "door": 0.809,
+     "awning": [
+      "#2f7a54",
+      "#f4ead2"
+     ],
+     "outside": "shop.flowers",
+     "trade": "florist"
+    },
+    {
+     "door": 0.191,
+     "trade": "chemist"
+    },
+    {
+     "door": 0.191,
+     "awning": [
+      "#ff8fae",
+      "#ffffff"
+     ],
+     "outside": "shop.gelato",
+     "trade": "gelato"
+    },
+    {
+     "door": 0.809,
+     "trade": "watches"
+    },
+    {
+     "door": 0.809,
+     "awning": [
+      "#b8402c",
+      "#f4ead2"
+     ],
+     "trade": "deli"
+    },
+    {
+     "door": 0.809,
+     "awning": [
+      "#c8322e",
+      "#ffcf3a"
+     ],
+     "trade": "toys"
+    },
+    {
+     "door": 0.191,
+     "awning": [
+      "#22304e",
+      "#ffffff"
+     ],
+     "trade": "cycles"
+    },
+    {
+     "door": 0.5,
+     "trade": "bank"
+    },
+    {
+     "door": 0.191,
+     "awning": [
+      "#d84a72",
+      "#ffffff"
+     ],
+     "trade": "sweets"
+    }
+   ]
+  },
+  "shopfront-night": {
+   "bay": 5.5,
+   "storey": 4.2,
+   "cells": 4,
+   "pixels": 512,
+   "own": true,
+   "wall": [
+    "#e6d9bb",
+    "#dccda9",
+    "#efe4cb"
+   ],
+   "parts": [
+    {
+     "at": [
+      0.08,
+      0.375,
+      0.92,
+      0.885
+     ],
+     "colors": [
+      "#8c8c80"
+     ],
+     "foot": "#2c2320",
+     "glass": true
+    }
+   ],
+   "reflect": 0.2,
+   "fine": 1024,
+   "depth": 0.14,
+   "day": 0.3,
+   "sign": [
+    0.205,
+    0.365
+   ],
+   "picture": "shopfronts-night.png",
+   "night": "shopfronts-night-lit.png",
+   "shops": [
+    {
+     "door": 0.191,
+     "trade": "club",
+     "neon": 6
+    },
+    {
+     "door": 0.809,
+     "awning": [
+      "#8a2430",
+      "#f4ead2"
+     ],
+     "outside": "shop.cafe",
+     "trade": "restaurant"
+    },
+    {
+     "door": 0.809,
+     "trade": "arcade",
+     "neon": 0
+    },
+    {
+     "door": 0.809,
+     "awning": [
+      "#7a1c34",
+      "#f2c9a0"
+     ],
+     "outside": "shop.cafe",
+     "trade": "bar"
+    },
+    {
+     "door": 0.191,
+     "awning": [
+      "#d8342e",
+      "#ffffff"
+     ],
+     "outside": "shop.cafe",
+     "trade": "restaurant",
+     "neon": 7
+    },
+    {
+     "door": 0.809,
+     "trade": "records"
+    },
+    {
+     "door": 0.5,
+     "trade": "club",
+     "neon": 6
+    },
+    {
+     "door": 0.191,
+     "awning": [
+      "#a82a28",
+      "#f2c9a0"
+     ],
+     "trade": "late-food",
+     "neon": 4
+    },
+    {
+     "door": 0.809,
+     "trade": "pub"
+    },
+    {
+     "door": 0.191,
+     "trade": "video",
+     "neon": 5
+    },
+    {
+     "door": 0.809,
+     "awning": [
+      "#22305c",
+      "#f0d48a"
+     ],
+     "outside": "shop.cafe",
+     "trade": "restaurant"
+    },
+    {
+     "door": 0.191,
+     "trade": "bar"
+    },
+    {
+     "door": 0.809,
+     "awning": [
+      "#c8502a",
+      "#ffe2a0"
+     ],
+     "trade": "late-food",
+     "neon": 3
+    },
+    {
+     "door": 0.5,
+     "trade": "arcade",
+     "neon": 0
+    },
+    {
+     "door": 0.191,
+     "awning": [
+      "#8a4a24",
+      "#f4ead2"
+     ],
+     "outside": "shop.cafe",
+     "trade": "pub"
+    },
+    {
+     "door": 0.809,
+     "trade": "late-food",
+     "neon": 1
+    }
+   ]
+  },
+  "shopfront-quay": {
+   "bay": 5.5,
+   "storey": 4.2,
+   "cells": 4,
+   "pixels": 512,
+   "own": true,
+   "wall": [
+    "#e6d9bb",
+    "#dccda9",
+    "#efe4cb"
+   ],
+   "parts": [
+    {
+     "at": [
+      0.08,
+      0.375,
+      0.92,
+      0.885
+     ],
+     "colors": [
+      "#8c8c80"
+     ],
+     "foot": "#2c2320",
+     "glass": true
+    }
+   ],
+   "reflect": 0.2,
+   "fine": 1024,
+   "depth": 0.14,
+   "day": 0.3,
+   "sign": [
+    0.205,
+    0.365
+   ],
+   "picture": "shopfronts-quay.png",
+   "night": "shopfronts-quay-lit.png",
+   "shops": [
+    {
+     "door": 0.191,
+     "awning": [
+      "#1f6fa8",
+      "#ffffff"
+     ],
+     "outside": "shop.fish",
+     "trade": "fishmonger"
+    },
+    {
+     "door": 0.809,
+     "awning": [
+      "#a82a38",
+      "#f4ead2"
+     ],
+     "trade": "hotel"
+    },
+    {
+     "door": 0.809,
+     "outside": "shop.surf",
+     "trade": "surf"
+    },
+    {
+     "door": 0.191,
+     "awning": [
+      "#1f6fa8",
+      "#ffffff"
+     ],
+     "outside": "shop.cafe",
+     "trade": "seafood"
+    },
+    {
+     "door": 0.809,
+     "trade": "boat-hire"
+    },
+    {
+     "door": 0.191,
+     "awning": [
+      "#5ab8c8",
+      "#ffffff"
+     ],
+     "outside": "shop.gelato",
+     "trade": "gelato"
+    },
+    {
+     "door": 0.809,
+     "trade": "chandler"
+    },
+    {
+     "door": 0.809,
+     "awning": [
+      "#148a86",
+      "#f4ead2"
+     ],
+     "outside": "shop.cafe",
+     "trade": "seafood"
+    },
+    {
+     "door": 0.191,
+     "awning": [
+      "#2f7fb8",
+      "#ffffff"
+     ],
+     "trade": "hotel"
+    },
+    {
+     "door": 0.809,
+     "awning": [
+      "#d8402c",
+      "#ffffff"
+     ],
+     "outside": "shop.fish",
+     "trade": "fishmonger"
+    },
+    {
+     "door": 0.191,
+     "awning": [
+      "#d8842c",
+      "#f4ead2"
+     ],
+     "outside": "shop.cafe",
+     "trade": "cafe"
+    },
+    {
+     "door": 0.809,
+     "trade": "boat-hire"
+    },
+    {
+     "door": 0.809,
+     "awning": [
+      "#f07a9a",
+      "#ffffff"
+     ],
+     "outside": "shop.gelato",
+     "trade": "gelato"
+    },
+    {
+     "door": 0.5,
+     "trade": "hotel"
+    },
+    {
+     "door": 0.191,
+     "awning": [
+      "#1f6fa8",
+      "#ffe14a"
+     ],
+     "trade": "seafood"
+    },
+    {
+     "door": 0.191,
+     "awning": [
+      "#1f8fc0",
+      "#ffe14a"
+     ],
+     "outside": "shop.surf",
+     "trade": "surf"
+    }
+   ]
+  },
+  "shopfront-works": {
+   "bay": 5.5,
+   "storey": 4.2,
+   "cells": 4,
+   "pixels": 512,
+   "own": true,
+   "wall": [
+    "#e6d9bb",
+    "#dccda9",
+    "#efe4cb"
+   ],
+   "parts": [
+    {
+     "at": [
+      0.08,
+      0.375,
+      0.92,
+      0.885
+     ],
+     "colors": [
+      "#8c8c80"
+     ],
+     "foot": "#2c2320",
+     "glass": true
+    }
+   ],
+   "reflect": 0.2,
+   "fine": 1024,
+   "depth": 0.14,
+   "day": 0.3,
+   "sign": [
+    0.205,
+    0.365
+   ],
+   "picture": "shopfronts-works.png",
+   "night": "shopfronts-works-lit.png",
+   "shops": [
+    {
+     "door": 0.191,
+     "trade": "garage"
+    },
+    {
+     "door": 0.809,
+     "trade": "hardware"
+    },
+    {
+     "door": 0.809,
+     "trade": "tyres"
+    },
+    {
+     "door": 0.191,
+     "trade": "builder"
+    },
+    {
+     "door": 0.809,
+     "trade": "printer"
+    },
+    {
+     "door": 0.809,
+     "trade": "joiner"
+    },
+    {
+     "door": 0.191,
+     "trade": "car-parts"
+    },
+    {
+     "door": 0.191,
+     "trade": "paint"
+    },
+    {
+     "door": 0.191,
+     "trade": "car-parts"
+    },
+    {
+     "door": 0.809,
+     "trade": "plumber"
+    },
+    {
+     "door": 0.5,
+     "trade": "builder"
+    },
+    {
+     "door": 0.809,
+     "trade": "tyres"
+    },
+    {
+     "door": 0.191,
+     "trade": "electrician"
+    },
+    {
+     "door": 0.809,
+     "trade": "car-parts"
+    },
+    {
+     "door": 0.191,
+     "trade": "glazier"
+    },
+    {
+     "door": 0.809,
+     "trade": "garage"
+    }
+   ]
+  },
+  "lobby": {
+   "bay": 3,
+   "storey": 4.2,
+   "cells": 8,
+   "pixels": 512,
+   "wall": [
+    "#f0f0f0",
+    "#e6e6e6",
+    "#fafafa"
+   ],
+   "courses": [
+    4,
+    7
+   ],
+   "parts": [
+    {
+     "at": [
+      0,
+      0.055,
+      1,
+      0.1
+     ],
+     "colors": [
+      "#f6ead0"
+     ],
+     "own": true
+    },
+    {
+     "at": [
+      0,
+      0.1,
+      1,
+      0.117
+     ],
+     "colors": [
+      "#8a7c64"
+     ],
+     "own": true
+    },
+    {
+     "at": [
+      0.12,
+      0.14,
+      0.88,
+      1
+     ],
+     "colors": [
+      "#f6ead0"
+     ],
+     "own": true
+    },
+    {
+     "at": [
+      0.15,
+      0.17,
+      0.85,
+      1
+     ],
+     "colors": [
+      "#2b2d2f"
+     ],
+     "own": true
+    },
+    {
+     "at": [
+      0.18,
+      0.2,
+      0.82,
+      0.98
+     ],
+     "colors": [
+      "#8c6e48",
+      "#6c7476",
+      "#a07c4c",
+      "#547484"
+     ],
+     "foot": "#2a2422",
+     "glass": true,
+     "own": true,
+     "bars": [
+      1,
+      1
+     ],
+     "bar": "#26282a"
+    },
+    {
+     "at": [
+      0.24,
+      0.24,
+      0.76,
+      0.262
+     ],
+     "colors": [
+      "#fff0c8"
+     ],
+     "own": true,
+     "inside": true,
+     "grid": [
+      3,
+      1
+     ],
+     "gap": 0.4
+    },
+    {
+     "at": [
+      0.22,
+      0.7,
+      0.62,
+      0.9
+     ],
+     "colors": [
+      "#c08a4c",
+      "#e8dcc2",
+      "#6c4028"
+     ],
+     "own": true,
+     "inside": true,
+     "share": 0.5
+    },
+    {
+     "at": [
+      0.36,
+      0.5,
+      0.46,
+      0.92
+     ],
+     "colors": [
+      "#33302e",
+      "#27486e",
+      "#6a5a4a"
+     ],
+     "own": true,
+     "inside": true,
+     "share": 0.18,
+     "key": 5
+    },
+    {
+     "at": [
+      0.38,
+      0.42,
+      0.44,
+      0.51
+     ],
+     "colors": [
+      "#8a5a3c",
+      "#d9a27c",
+      "#f0c4a0",
+      "#5a3826"
+     ],
+     "own": true,
+     "inside": true,
+     "round": true,
+     "share": 0.18,
+     "key": 5
+    }
+   ],
+   "reflect": 0.24,
+   "lights": [
+    "#ffe2a8",
+    "#fff0cc",
+    "#ffd48a",
+    "#ffc070",
+    "#ff9fb0"
+   ],
+   "lit": 0.7,
+   "depth": 0.25,
+   "day": 0.4
+  }
+ },
+ "colours": {
+  "town.sign": "#1c1e22",
+  "town.parapet": "#5a5c64",
+  "town.roof": "#c9a58c",
+  "quay.wall": "#8a8880",
+  "quay.cap": "#9a968e",
+  "quay.paving": "#a8a49e"
+ },
+ "numbers": {
+  "town.drop": 9,
+  "town.drop.reach": 2200,
+  "front.least": 13,
+  "front.width": 11,
+  "front.reach": 110,
+  "front.near": 70,
+  "front.block": 0,
+  "front.oriel.out": 0.7,
+  "front.oriel.cant": 0.27,
+  "front.oriel.light": 0.342,
+  "town.shops": 1,
+  "town.people": 0.3,
+  "shop.awning.reach": 1.2,
+  "town.heart": 0.4,
+  "town.tower": 60,
+  "town.mast": 0.25,
+  "town.signs": 0.36,
+  "town.podium": 3,
+  "town.step": 2,
+  "town.fascia.top": 0.205,
+  "town.fascia.foot": 0.365,
+  "town.sign.width": 2.6,
+  "town.sign.glow": 0.8,
+  "town.cars": 0.72,
+  "town.scooters": 0.6,
+  "town.tree": 0.88
+ },
+ "parts": {
+  "town.course": "town-course",
+  "town.cornice": "town-cornice",
+  "town.balcony": "town-balcony",
+  "town.deco": "town-deco",
+  "town.gable": "town-gable",
+  "town.tank": "town-tank",
+  "town.stair": "town-stair",
+  "town.hotel": "town-hotel",
+  "town.lido": "town-lido",
+  "town.bench": "base:village-bench",
+  "town.planter": "base:planter",
+  "town.scooter": "base:scooter",
+  "shop.awning": "base:shop-awning",
+  "shop.cafe": "base:shop-cafe",
+  "shop.gelato": "base:shop-gelato",
+  "shop.surf": "base:shop-surf",
+  "shop.flowers": "base:shop-flowers",
+  "shop.bread": "base:shop-bread",
+  "shop.fish": "base:shop-fish",
+  "shop.books": "base:shop-books"
+ },
+ "trees": [
+  {
+   "model": "broadleaf-tree"
+  }
+ ],
+ "traffic": {
+  "car": "velora-car",
+  "car-convertible": "base:convertible-80s",
+  "car-coupe": "base:coupe-80s",
+  "car-saloon": "base:saloon-80s"
+ },
+ "palettes": {
+  "traffic.car": [
+   [
+    "#e4e5e6"
+   ],
+   [
+    "#efe4cc"
+   ],
+   [
+    "#c23a30"
+   ],
+   [
+    "#2f7f92"
+   ],
+   [
+    "#e0a63a"
+   ],
+   [
+    "#26364e"
+   ],
+   [
+    "#6e2226"
+   ],
+   [
+    "#c9c4b4"
+   ]
+  ],
+  "quay.hulls": [
+   [
+    "#2e6fb8"
+   ],
+   [
+    "#d94a3a"
+   ],
+   [
+    "#2a7a5a"
+   ],
+   [
+    "#f0e8d8"
+   ]
+  ],
+  "build": [
+   [
+    "quay.wall",
+    "ashlar"
+   ],
+   [
+    "quay.paving",
+    "stone-slab"
+   ],
+   [
+    "facade.windows-town",
+    "render"
+   ]
+  ],
+  "town.sign.light": [
+   [
+    "#ff2e88"
+   ],
+   [
+    "#22d4f0"
+   ],
+   [
+    "#ff6b5a"
+   ],
+   [
+    "#ffb52e"
+   ],
+   [
+    "#ffa040"
+   ],
+   [
+    "#a86bff"
+   ],
+   [
+    "#ff4fd8"
+   ],
+   [
+    "#3dffb0"
+   ]
+  ]
+ },
+ "zones": [
+  {"name": "parade", "ground": "shopfront", "trades": ["cafe", "shoes", "baker", "greengrocer", "books", "tea", "clothes", "florist", "chemist", "gelato", "watches", "deli", "toys", "cycles", "bank", "sweets"], "share": 0.95},
+  {"name": "market", "ground": "shopfront", "trades": ["cafe", "shoes", "baker", "greengrocer", "books", "tea", "clothes", "florist", "chemist", "gelato", "watches", "deli", "toys", "cycles", "bank", "sweets"], "share": 1, "people": 0.9},
+  {"name": "nightlife", "ground": "shopfront-night", "trades": ["club", "restaurant", "arcade", "bar", "records", "late-food", "pub", "video"], "share": 1, "people": 0.9},
+  {"name": "waterfront", "ground": "shopfront-quay", "trades": ["fishmonger", "hotel", "surf", "seafood", "boat-hire", "gelato", "chandler", "cafe"], "share": 0.8},
+  {"name": "works", "ground": "shopfront-works", "trades": ["garage", "hardware", "tyres", "builder", "joiner", "car-parts", "paint", "plumber", "electrician", "glazier", "printer"], "share": 0.5, "people": 0.15},
+  {"name": "homes", "ground": "shopfront", "trades": ["cafe", "baker", "greengrocer", "books", "tea", "florist", "chemist", "gelato", "deli", "cycles", "sweets"], "share": 0.3, "people": 0.25},
+  {"name": "out-of-town", "ground": "shopfront-works", "trades": ["garage", "tyres", "car-parts", "builder", "hardware", "paint"], "share": 0.1, "people": 0.05}
+ ]
+}

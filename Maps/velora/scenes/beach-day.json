@@ -1,0 +1,5 @@
+{ "pieces": [
+    { "model": "base:scene-beach-day", "at": [0, 0] },
+    { "model": "base:woman", "at": [-1.2, 4.6], "yaw": -68.755, "tint": { "clothes": "#2a2a30", "clothes-legs": "#2e3440" } },
+    { "model": "base:child", "at": [0.6, 2.4], "yaw": 114.592, "tint": { "clothes": "#d86a8a", "clothes-legs": "#3a4a6a" } }
+] }

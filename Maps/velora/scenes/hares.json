@@ -1,0 +1,4 @@
+{ "pieces": [
+    {"model": "base:hare", "at": [1.533, 4.219], "yaw": 295.9, "scale": 0.93},
+    {"model": "base:hare", "at": [-3.184, 3.304], "yaw": 265.6, "scale": 0.93}
+] }

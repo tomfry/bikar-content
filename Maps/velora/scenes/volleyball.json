@@ -1,0 +1,11 @@
+{ "pieces": [
+    {"model": "base:volley-net", "at": [0, 0], "yaw": 90},
+    {"model": "base:man-headband", "at": [-1.6, -2.4], "yaw": 170, "tint": {"clothes": "#2f6fd0", "clothes-legs": "#f0ece0", "clothes-sleeve": "#2f6fd0", "skin": "#f0c2a0", "skin-face": "#f0c2a0", "skin-hand": "#f0c2a0", "skin-forearm": "#f0c2a0", "hair": "#1f1a18"}},
+    {"model": "base:woman-visor", "at": [1.7, -2.0], "yaw": 190, "tint": {"clothes": "#ee5a45", "clothes-legs": "#f0ece0", "clothes-sleeve": "#ee5a45", "skin": "#8a5a3c", "skin-face": "#8a5a3c", "skin-hand": "#8a5a3c", "skin-forearm": "#8a5a3c", "hair": "#c79a4c"}},
+    {"model": "base:man", "at": [1.4, 2.2], "yaw": 10, "tint": {"clothes": "#8a5bd0", "clothes-legs": "#1f8f96", "clothes-sleeve": "#8a5bd0", "skin": "#f0c2a0", "skin-face": "#f0c2a0", "skin-hand": "#f0c2a0", "skin-forearm": "#f0c2a0", "hair": "#6b4526"}},
+    {"model": "base:woman", "at": [-1.8, 2.6], "yaw": -10, "tint": {"clothes": "#8a5bd0", "clothes-legs": "#33507a", "clothes-sleeve": "#8a5bd0", "skin": "#c98a62", "skin-face": "#c98a62", "skin-hand": "#c98a62", "skin-forearm": "#c98a62", "hair": "#3a2418"}},
+    {"model": "base:towels", "at": [-5.2, 0.4], "yaw": 70},
+    {"model": "base:parasol-80s", "at": [-5.6, -2.2], "yaw": 30, "tint": {"paint": "#f6bd2c", "accent": "#1fb0b4"}},
+    {"model": "base:beach-flag", "at": [-4.4, 4.6]},
+    {"model": "base:woman-bighair", "at": [-5.6, 2.4], "yaw": 60, "tint": {"clothes": "#f6f4ee", "clothes-legs": "#33507a", "clothes-sleeve": "#f6f4ee", "skin": "#e0a884", "skin-face": "#e0a884", "skin-hand": "#e0a884", "skin-forearm": "#e0a884", "hair": "#c79a4c"}, "from": "spectacular"}
+] }

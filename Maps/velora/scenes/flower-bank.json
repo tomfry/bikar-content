@@ -1,0 +1,11 @@
+{ "pieces": [
+    {"model": "base:oleander-pink", "at": [0.52, -6.6], "yaw": 130, "scale": 0.96},
+    {"model": "base:oleander-pink", "at": [0.53, -4.95], "yaw": 237, "scale": 0.98},
+    {"model": "base:oleander-coral", "at": [0.27, -3.3], "yaw": 222, "scale": 1.06},
+    {"model": "base:oleander-pink", "at": [0.59, -1.65], "yaw": 20, "scale": 1.25, "from": "spectacular"},
+    {"model": "base:oleander-white", "at": [0.21, 0.0], "yaw": 37, "scale": 1.28},
+    {"model": "base:oleander-coral", "at": [0.32, 1.65], "yaw": 142, "scale": 1.18},
+    {"model": "base:oleander-coral", "at": [0.33, 3.3], "yaw": 325, "scale": 1.04},
+    {"model": "base:oleander-pink", "at": [0.64, 4.95], "yaw": 128, "scale": 1.26, "from": "spectacular"},
+    {"model": "base:oleander-pink", "at": [0.46, 6.6], "yaw": 303, "scale": 0.97}
+] }

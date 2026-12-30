@@ -1,0 +1,5 @@
+{ "pieces": [
+    { "model": "base:scene-rusty-truck", "at": [0, 0] },
+    { "model": "base:pickup-rusty", "at": [-1, 0.5], "yaw": 27.851, "tint": { "paint": "#7a5a3a" } },
+    { "model": "base:cactus", "at": [1.6, -4], "yaw": -79.045, "scale": 0.973 }
+] }

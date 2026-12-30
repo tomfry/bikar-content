@@ -1,0 +1,12 @@
+{ "pieces": [
+    {"model": "harbour-lawn", "at": [0, 0]},
+    {"model": "base:broadleaf-tree", "at": [-14, -5], "yaw": 202, "scale": 1},
+    {"model": "base:broadleaf-tree", "at": [-5, -5], "yaw": 175, "scale": 1.1},
+    {"model": "base:broadleaf-tree", "at": [4, -5], "yaw": 148, "scale": 0.95},
+    {"model": "base:broadleaf-tree", "at": [13, -5], "yaw": 121, "scale": 1.05},
+    {"model": "base:broadleaf-tree", "at": [-10, 5], "yaw": 350, "scale": 0.9},
+    {"model": "base:broadleaf-tree", "at": [0, 5], "yaw": 0, "scale": 1},
+    {"model": "base:broadleaf-tree", "at": [10, 5], "yaw": 10, "scale": 1.1},
+    {"model": "base:village-bench", "at": [-7, 2], "yaw": 270},
+    {"model": "base:village-bench", "at": [5, 2], "yaw": 270}
+] }

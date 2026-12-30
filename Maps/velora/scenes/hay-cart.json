@@ -1,0 +1,4 @@
+{ "pieces": [
+    { "model": "base:scene-hay-cart", "at": [0, 0] },
+    { "model": "base:man", "at": [-3.8, 2.2], "yaw": -57.296, "tint": { "clothes": "#e8e0c8", "clothes-legs": "#2e3440" } }
+] }

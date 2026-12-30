@@ -1,0 +1,4 @@
+{ "pieces": [
+    { "model": "base:scene-jetty", "at": [0, 0], "flat": true },
+    { "model": "base:man", "at": [8.8, -1.2], "yaw": 90, "lift": 0.55, "flat": true, "tint": { "clothes": "#4e6a4a" } }
+] }

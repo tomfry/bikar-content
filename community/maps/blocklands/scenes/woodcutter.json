@@ -1,0 +1,39 @@
+{
+ "pieces": [
+  {
+   "model": "cottage-tall",
+   "at": [
+    0,
+    0
+   ]
+  },
+  {
+   "model": "cube-spruce",
+   "at": [
+    -7,
+    4
+   ]
+  },
+  {
+   "model": "cube-spruce",
+   "at": [
+    7,
+    5
+   ]
+  },
+  {
+   "model": "cube-mossy-rock",
+   "at": [
+    5,
+    -4
+   ]
+  },
+  {
+   "model": "lantern",
+   "at": [
+    -1.6,
+    -5.5
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{ "pieces": [
+    {"model": "base:heron", "at": [0, 2.2], "yaw": 178.0, "lift": -0.18, "flat": true},
+    {"model": "base:heron", "at": [4.5, 3.4], "yaw": 200.4, "lift": -0.22, "flat": true, "scale": 0.92}
+] }

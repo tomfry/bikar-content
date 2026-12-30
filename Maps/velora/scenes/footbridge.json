@@ -1,0 +1,4 @@
+{ "pieces": [
+    { "model": "base:scene-footbridge", "at": [0, 0] },
+    { "model": "base:heron", "at": [-3.4, -0.5993], "yaw": 70.047, "lift": 0.05 }
+] }

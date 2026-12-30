@@ -1,0 +1,12 @@
+{ "pieces": [
+    {"model": "base:kiosk", "at": [3.2, 0], "yaw": -90},
+    {"model": "base:cafe-table", "at": [-1.6, -2.9]},
+    {"model": "base:cafe-table", "at": [-1.4, 2.8], "yaw": 40},
+    {"model": "base:cafe-table", "at": [0.6, -4.6], "yaw": 70, "from": "spectacular"},
+    {"model": "base:bunting-line", "at": [-3.9, 0], "scale": 0.8},
+    {"model": "base:oleander-pink", "at": [4.4, -3.6]},
+    {"model": "base:oleander-coral", "at": [4.4, 3.6]},
+    {"model": "base:woman-dress", "at": [0.6, -1.0], "yaw": 260, "tint": {"clothes": "#ef6f9f", "clothes-legs": "#ef6f9f", "clothes-sleeve": "#ef6f9f", "skin": "#c98a62", "skin-face": "#c98a62", "skin-hand": "#c98a62", "skin-forearm": "#c98a62", "hair": "#6b4526"}},
+    {"model": "base:man", "at": [0.4, 1.0], "yaw": 280, "tint": {"clothes": "#2f6fd0", "clothes-legs": "#f0ece0", "clothes-sleeve": "#2f6fd0", "skin": "#8a5a3c", "skin-face": "#8a5a3c", "skin-hand": "#8a5a3c", "skin-forearm": "#8a5a3c", "hair": "#3a2418"}},
+    {"model": "base:woman-bighair", "at": [-2.9, -3.6], "yaw": 130, "tint": {"clothes": "#58b85a", "clothes-legs": "#2f5f9f", "clothes-sleeve": "#58b85a", "skin": "#8a5a3c", "skin-face": "#8a5a3c", "skin-hand": "#8a5a3c", "skin-forearm": "#8a5a3c", "hair": "#1f1a18"}, "from": "spectacular"}
+] }

@@ -1,0 +1,200 @@
+{
+ "pieces": [
+  {
+   "model": "base:square-paving-22x28",
+   "at": [
+    0,
+    0
+   ],
+   "flat": true
+  },
+  {
+   "model": "base:street-lamp-ornate",
+   "at": [
+    -8.36,
+    -10.08
+   ],
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:street-lamp-ornate",
+   "at": [
+    8.36,
+    -10.08
+   ],
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:village-bench",
+   "at": [
+    -2.2,
+    -10.08
+   ],
+   "yaw": 90,
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:village-bench",
+   "at": [
+    2.2,
+    -10.08
+   ],
+   "yaw": 90,
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:street-lamp-ornate",
+   "at": [
+    -8.36,
+    10.08
+   ],
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:street-lamp-ornate",
+   "at": [
+    8.36,
+    10.08
+   ],
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:village-bench",
+   "at": [
+    -2.2,
+    10.08
+   ],
+   "yaw": -90,
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:village-bench",
+   "at": [
+    2.2,
+    10.08
+   ],
+   "yaw": -90,
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:palm",
+   "at": [
+    9.24,
+    -11.2
+   ],
+   "yaw": 299.41,
+   "lift": 0.1,
+   "flat": true
+  },
+  {
+   "model": "base:palm",
+   "at": [
+    9.24,
+    11.2
+   ],
+   "yaw": 22.74,
+   "lift": 0.1,
+   "flat": true
+  },
+  {
+   "model": "base:fountain",
+   "at": [
+    0,
+    0
+   ],
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "faro-lighthouse",
+   "at": [
+    18.5,
+    0
+   ]
+  },
+  {
+   "model": "base:cottage-hip-low-plain",
+   "at": [
+    16.5,
+    8.4
+   ],
+   "tint": {
+    "paint-wall": "#f6f4ee",
+    "paint-wall-flat": "#f6f4ee",
+    "paint-roof": "#b8684a",
+    "paint-roof-only": "#b8684a",
+    "paint-shutter": "#2a6cc0",
+    "paint-trim": "#fafaf6",
+    "paint-chimney": "#e2e0db",
+    "paint-socle": "#f6f4ee",
+    "paint-flat": "#f0eee8"
+   },
+   "yaw": 180
+  },
+  {
+   "model": "base:cafe-table",
+   "at": [
+    -6.16,
+    -7.0
+   ],
+   "lift": 0.15,
+   "flat": true,
+   "tint": {
+    "paint": "#e05a4a"
+   }
+  },
+  {
+   "model": "base:cafe-table",
+   "at": [
+    -2.96,
+    -7.0
+   ],
+   "lift": 0.15,
+   "flat": true,
+   "tint": {
+    "paint": "#f4efe6"
+   }
+  },
+  {
+   "model": "base:cafe-table",
+   "at": [
+    -6.16,
+    -3.8
+   ],
+   "lift": 0.15,
+   "flat": true,
+   "tint": {
+    "paint": "#f4efe6"
+   }
+  },
+  {
+   "model": "base:cafe-table",
+   "at": [
+    -2.96,
+    -3.8
+   ],
+   "lift": 0.15,
+   "flat": true,
+   "tint": {
+    "paint": "#f4d03a"
+   }
+  },
+  {
+   "model": "base:festoon-square-mixed",
+   "at": [
+    0,
+    0
+   ],
+   "lift": 0.15,
+   "flat": true
+  }
+ ]
+}

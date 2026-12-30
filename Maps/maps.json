@@ -1,0 +1,63 @@
+{
+  "calendar": {
+    "home": [
+      "london",
+      "lakeside"
+    ],
+    "tour": [
+      "lakeside",
+      "eight",
+      "trefoil",
+      "corniche",
+      "geant",
+      "harbour",
+      "highway",
+      "grandtour",
+      "neon",
+      "jezero",
+      "islands",
+      "corona",
+      "bianca",
+      "saddle",
+      "orchard",
+      "terrace",
+      "summits",
+      "london",
+      "clapham",
+      "hydepark",
+      "richmond",
+      "regents",
+      "city"
+    ]
+  },
+  "format": 1,
+  "packs": [
+    "velora",
+    "london",
+    "richmond"
+  ],
+  "worlds": [
+    {
+      "auto": true,
+      "blurb": "The islands: Alps, lake, vineyards, desert, the Corniche, the harbour, the Neon Quarter, Mars and the Three Islands.",
+      "id": "velora",
+      "name": "Velora",
+      "packs": [
+        "velora"
+      ],
+      "symbol": "map.fill",
+      "thumbnail": "all"
+    },
+    {
+      "blurb": "The real city, true to the map: the Palace, Chelsea Bridge, Battersea, Clapham Common, Hyde Park, Regent's Park, Richmond Park, Waterloo Bridge, Whitehall.",
+      "id": "london",
+      "name": "London",
+      "packs": [
+        "london",
+        "richmond"
+      ],
+      "symbol": "building.columns.fill",
+      "thumbnail": "first"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "viewpoints": {
+    "coast": { "model": "viewpoint", "names": ["The Corniche", "Harbour City"] },
+    "forest": { "model": "viewpoint", "names": ["Lake Velora", "Vineyard Hills"] },
+    "alpine": { "model": "viewpoint", "names": ["Col du Géant", "Alpine Valley"] }
+  },
+  "picnics": {
+    "forest": { "model": "picnic-spot", "names": ["Lakeside Trail", "The Boathouse"] }
+  }
+}

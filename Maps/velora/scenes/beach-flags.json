@@ -1,0 +1,6 @@
+{ "pieces": [
+    {"model": "base:beach-flag", "at": [0, -4.2]},
+    {"model": "base:beach-flag", "at": [0, -1.4]},
+    {"model": "base:beach-flag", "at": [0, 1.4]},
+    {"model": "base:beach-flag", "at": [0, 4.2]}
+] }

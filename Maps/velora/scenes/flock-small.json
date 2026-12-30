@@ -1,0 +1,9 @@
+{ "pieces": [
+    {"model": "base:sheep-grazing", "at": [-1.129, -2.479], "yaw": 329.4, "scale": 1.07},
+    {"model": "base:sheep", "at": [-6.097, -5.57], "yaw": 207.8, "scale": 0.91},
+    {"model": "base:sheep-grazing", "at": [3.272, -5.569], "yaw": 245.6, "scale": 1.03},
+    {"model": "base:sheep", "from": "spectacular", "at": [-3.718, -4.011], "yaw": 273.8, "scale": 1.02},
+    {"model": "base:sheep-grazing", "at": [-2.91, -0.518], "yaw": 199.8, "scale": 0.99},
+    {"model": "base:sheep-black-grazing", "from": "spectacular", "at": [-2.852, -6.365], "yaw": 253.4, "scale": 0.9},
+    {"model": "base:sheep-black", "at": [-1.103, 5.427], "yaw": 322.4, "scale": 0.91}
+] }

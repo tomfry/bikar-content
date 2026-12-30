@@ -1,0 +1,8 @@
+{ "pieces": [
+    {"model": "base:cow-friesian", "at": [-5.284, 4.898], "yaw": 221.5, "scale": 1.03},
+    {"model": "base:cow-black", "at": [7.219, 12.39], "yaw": 199.5, "scale": 1.01},
+    {"model": "base:cow-chestnut-and-white", "at": [-10.997, -5.861], "yaw": 319.0, "scale": 1.05},
+    {"model": "base:cow-friesian-grazing", "from": "spectacular", "at": [-1.312, -11.313], "yaw": 192.0, "scale": 0.98},
+    {"model": "base:cow-chestnut-and-white-grazing", "at": [5.291, -8.419], "yaw": 200.3, "scale": 1.03},
+    {"model": "base:cow-black-grazing", "from": "spectacular", "at": [3.262, 4.803], "yaw": 196.1, "scale": 0.94}
+] }

@@ -1,0 +1,75 @@
+{
+  "pieces": [
+    {
+      "model": "base:scene-farmstead",
+      "at": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "base:tractor",
+      "at": [
+        -10.5,
+        -7
+      ],
+      "yaw": -42.471,
+      "tint": {
+        "paint": "#2e5a9a"
+      }
+    },
+    {
+      "model": "base:man",
+      "at": [
+        -9.5,
+        -4.2
+      ],
+      "yaw": -126.051,
+      "tint": {
+        "clothes": "#2a2a30",
+        "clothes-legs": "#8a8a80"
+      }
+    },
+    {
+      "model": "base:dog",
+      "at": [
+        -13.6,
+        3.2
+      ],
+      "yaw": -107.189
+    },
+    {
+      "model": "base:hen",
+      "at": [
+        -6.7542,
+        2.0795
+      ],
+      "yaw": 48.53,
+      "tint": {
+        "paint": "#e8e0d0"
+      }
+    },
+    {
+      "model": "base:hen",
+      "at": [
+        -8.6691,
+        2.5488
+      ],
+      "yaw": -51.128,
+      "tint": {
+        "paint": "#e8e0d0"
+      }
+    },
+    {
+      "model": "base:hen",
+      "at": [
+        -9.1336,
+        -1.373
+      ],
+      "yaw": 122.735,
+      "tint": {
+        "paint": "#4a3a30"
+      }
+    }
+  ]
+}

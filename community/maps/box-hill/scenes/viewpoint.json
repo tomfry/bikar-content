@@ -1,0 +1,80 @@
+{
+  "pieces": [
+    {
+      "model": "base:cairn",
+      "at": [
+        0,
+        -2
+      ],
+      "scale": 1.6
+    },
+    {
+      "model": "base:village-bench",
+      "at": [
+        -4,
+        -0.5
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "base:village-bench",
+      "at": [
+        4,
+        -0.5
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "base:village-bench",
+      "at": [
+        0,
+        2.5
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "base:man",
+      "at": [
+        -1.4,
+        -3.2
+      ],
+      "yaw": 10,
+      "tint": {
+        "clothes": "#2e5a9a",
+        "clothes-legs": "#2a2a30"
+      }
+    },
+    {
+      "model": "base:woman",
+      "at": [
+        -0.6,
+        -3.4
+      ],
+      "yaw": -8,
+      "tint": {
+        "clothes": "#c8322e",
+        "clothes-legs": "#3a4a6a"
+      }
+    },
+    {
+      "model": "base:child",
+      "at": [
+        1.8,
+        -3.0
+      ],
+      "yaw": 20,
+      "tint": {
+        "clothes": "#e8b820",
+        "clothes-legs": "#2a2a30"
+      }
+    },
+    {
+      "model": "base:dog",
+      "at": [
+        2.6,
+        -2.2
+      ],
+      "yaw": 70
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{ "pieces": [
+    { "model": "base:scene-promenade", "at": [0, 0] },
+    { "model": "base:woman", "at": [-1.3, 4.4], "yaw": -90, "tint": { "clothes": "#e8e0c8", "clothes-legs": "#2e3440" } }
+] }

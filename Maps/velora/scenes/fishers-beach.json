@@ -1,0 +1,4 @@
+{ "pieces": [
+    { "model": "base:scene-fishers-beach", "at": [0, 0] },
+    { "model": "base:man", "at": [-2.5, 5.2], "yaw": -137.51, "tint": { "clothes": "#6a4e8a", "clothes-legs": "#6a5a48" } }
+] }

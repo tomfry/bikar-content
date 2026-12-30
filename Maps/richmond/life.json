@@ -1,0 +1,109 @@
+{
+  "flocks": [
+    {
+      "at": [
+        368,
+        -893
+      ],
+      "flock": "parakeets",
+      "height": {
+        "surface": 13
+      },
+      "name": "parakeets",
+      "phase": 0.0,
+      "radius": 17,
+      "seed": 100,
+      "slower": 0
+    },
+    {
+      "at": [
+        -868,
+        -545
+      ],
+      "flock": "parakeets",
+      "height": {
+        "surface": 13
+      },
+      "name": "parakeets",
+      "phase": 0.37,
+      "radius": 17,
+      "seed": 101,
+      "slower": 1
+    },
+    {
+      "at": [
+        -1399,
+        -500
+      ],
+      "flock": "parakeets",
+      "height": {
+        "surface": 13
+      },
+      "name": "parakeets",
+      "phase": 0.74,
+      "radius": 17,
+      "seed": 102,
+      "slower": 2
+    },
+    {
+      "at": [
+        -1045,
+        893
+      ],
+      "flock": "parakeets",
+      "height": {
+        "surface": 13
+      },
+      "name": "parakeets",
+      "phase": 0.11,
+      "radius": 17,
+      "seed": 103,
+      "slower": 0
+    },
+    {
+      "at": [
+        -700,
+        1950
+      ],
+      "flock": "parakeets",
+      "height": {
+        "surface": 13
+      },
+      "name": "parakeets",
+      "phase": 0.48,
+      "radius": 17,
+      "seed": 104,
+      "slower": 1
+    },
+    {
+      "at": [
+        36,
+        1729
+      ],
+      "flock": "parakeets",
+      "height": {
+        "surface": 13
+      },
+      "name": "parakeets",
+      "phase": 0.85,
+      "radius": 17,
+      "seed": 105,
+      "slower": 2
+    },
+    {
+      "at": [
+        1325,
+        143
+      ],
+      "flock": "parakeets",
+      "height": {
+        "surface": 13
+      },
+      "name": "parakeets",
+      "phase": 0.22,
+      "radius": 17,
+      "seed": 106,
+      "slower": 0
+    }
+  ]
+}

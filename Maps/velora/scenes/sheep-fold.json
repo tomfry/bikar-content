@@ -1,0 +1,12 @@
+{ "pieces": [
+    { "model": "base:scene-sheep-fold", "at": [0, 0] },
+    { "model": "base:sheep-grazing", "at": [-3.6807, -4.6378], "yaw": 115.03, "scale": 0.9689 },
+    { "model": "base:sheep", "at": [0.8574, -5.7659], "yaw": -83.917, "scale": 0.9515 },
+    { "model": "base:sheep-grazing", "at": [5.5784, 4.8109], "yaw": -9.223, "scale": 1.0245 },
+    { "model": "base:sheep-grazing", "from": "spectacular", "at": [-6.2809, 5.0231], "yaw": -153.163, "scale": 1.07 },
+    { "model": "base:sheep-black", "at": [7.1283, 5.1696], "yaw": -18.798, "scale": 0.9754 },
+    { "model": "base:sheep-black", "from": "spectacular", "at": [1.5172, -1.6136], "yaw": 72.17, "scale": 0.9847 },
+    { "model": "base:sheep-grazing", "at": [-0.1381, 5.8328], "yaw": 109.888, "scale": 0.6 },
+    { "model": "base:sheep", "from": "spectacular", "at": [-6.2137, 0.7048], "yaw": -53.255, "scale": 0.6 },
+    { "model": "base:sheep-grazing", "from": "spectacular", "at": [7.1774, 0.2506], "yaw": -98.069, "scale": 0.6 }
+] }

@@ -1,0 +1,180 @@
+{
+  "riders": [
+    {
+      "id": "rivet",
+      "name": "Rivet",
+      "emoji": "🛡️",
+      "skin": "trooper-forest",
+      "specialty": "sprinter",
+      "personality": "deadpan",
+      "strength": 1.04,
+      "aggression": 0.6,
+      "chattiness": 0.6,
+      "bio": "Outpost security. Wears forty kilos of armour. Sprints anyway.",
+      "lines": {
+        "start": [
+          "Blast doors opening. Brakes off.",
+          "Run started. Good luck, {user}."
+        ],
+        "attack": [
+          "Going loud.",
+          "Speed bonus acquired."
+        ],
+        "passedYou": [
+          "Passed you. That was not a glitch."
+        ],
+        "leadOut": [
+          "Clearing the hall. Stay on my wheel."
+        ],
+        "idle": [
+          "Corridor clear. Mostly.",
+          "Gate status: still open. Not my department."
+        ],
+        "beatYou": [
+          "Run complete. You were the second-best thing here."
+        ],
+        "lostToYou": [
+          "You win. It goes in the security report."
+        ]
+      }
+    },
+    {
+      "id": "brazen",
+      "name": "Brazen",
+      "emoji": "👹",
+      "skin": "trooper-rust",
+      "specialty": "climber",
+      "personality": "roaster",
+      "strength": 1.06,
+      "aggression": 0.8,
+      "chattiness": 0.7,
+      "bio": "Came through the gate the wrong way and kept the armour. Rust red, and a gear too big for it.",
+      "lines": {
+        "climbAhead": [
+          "Switchbacks ahead. The heat goes up with the road.",
+          "Climb ahead at {grade} percent. I live here."
+        ],
+        "attack": [
+          "The Stair is mine.",
+          "Heat rising, {user}."
+        ],
+        "youPassed": [
+          "Fine. Enjoy the view. It's on fire."
+        ],
+        "cracked": [
+          "Overheated. Venting.",
+          "Plate armour is not ideal for climbing."
+        ],
+        "halfway": [
+          "Halfway. The lava hasn't noticed you yet."
+        ],
+        "beatYou": [
+          "Back through the gate with you."
+        ]
+      }
+    },
+    {
+      "id": "smolder",
+      "name": "Smolder",
+      "emoji": "🔥",
+      "skin": "trooper-ember",
+      "specialty": "puncheur",
+      "personality": "chaotic",
+      "strength": 1.0,
+      "aggression": 0.7,
+      "chattiness": 0.6,
+      "bio": "Small, fast and slightly on fire at all times. The armour is charred to prove it.",
+      "lines": {
+        "start": [
+          "Lit."
+        ],
+        "idle": [
+          "Status: smouldering.",
+          "Searched the wall for a hidden door. Found a wall.",
+          "Licked the slime. Do not lick the slime."
+        ],
+        "powerUp": [
+          "Power-up taken. It tastes of sulphur."
+        ],
+        "trailing": [
+          "{gap} back. Respawning my legs."
+        ]
+      }
+    },
+    {
+      "id": "servo",
+      "name": "Servo",
+      "emoji": "🤖",
+      "skin": "trooper-navy",
+      "specialty": "time-trialist",
+      "personality": "deadpan",
+      "strength": 0.98,
+      "aggression": 0.3,
+      "chattiness": 0.5,
+      "bio": "A maintenance drone from the outpost, in navy plate. Takes the long way round, through Hell, every lap.",
+      "lines": {
+        "warmup": [
+          "Systems nominal. Reactor nominal. Gate: unstable. You: pending."
+        ],
+        "leading": [
+          "Lead held. Efficiency at 97 percent."
+        ],
+        "segmentTaken": [
+          "Segment taken. Record written to disk."
+        ],
+        "finalKm": [
+          "Final kilometre. Exit located."
+        ],
+        "idle": [
+          "Slime levels within tolerance. Barely."
+        ]
+      }
+    },
+    {
+      "id": "vexa",
+      "name": "Vexa",
+      "emoji": "🦇",
+      "skin": "trooper-tan",
+      "specialty": "all-rounder",
+      "personality": "rival",
+      "strength": 1.03,
+      "aggression": 0.6,
+      "chattiness": 0.5,
+      "bio": "Desert patrol. Visor down, elbows in. Hates losing more than daylight.",
+      "lines": {
+        "coverAttack": [
+          "Nice try. I'm on your wheel."
+        ],
+        "segmentLost": [
+          "Enjoy that record while it lasts."
+        ],
+        "beatYou": [
+          "Again? I'll wait at the gate."
+        ]
+      }
+    },
+    {
+      "id": "grim-tally",
+      "name": "Grim Tally",
+      "emoji": "⌛",
+      "skin": "trooper-bone",
+      "specialty": "rouleur",
+      "personality": "philosopher",
+      "strength": 1.0,
+      "aggression": 0.4,
+      "chattiness": 0.4,
+      "bio": "Bone-white armour. Counts every lap, every rider, every second. Nobody has seen the face.",
+      "lines": {
+        "climbAhead": [
+          "The road climbs. So does the count."
+        ],
+        "halfway": [
+          "Halfway. Everything ends. The lap too."
+        ],
+        "lostToYou": [
+          "Logged. You are one of the few."
+        ]
+      }
+    }
+  ]
+}

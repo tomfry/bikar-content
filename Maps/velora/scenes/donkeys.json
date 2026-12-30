@@ -1,0 +1,4 @@
+{ "pieces": [
+    {"model": "base:donkey", "at": [-1.408, 2.817], "yaw": 258.1, "scale": 0.95},
+    {"model": "base:donkey", "at": [3.96, 0.211], "yaw": 311.1, "scale": 1.0}
+] }

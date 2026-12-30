@@ -1,0 +1,32 @@
+{
+ "name": "Lantern Club",
+ "pattern": "checker",
+ "color": "#2f5cc4",
+ "accent": "#f6c83c",
+ "helmet": "#f6c83c",
+ "shorts": "#1c2c5c",
+ "socks": "#f6c83c",
+ "shoes": "#1c2c5c",
+ "bike": "#2f5cc4",
+ "skin": "#8a5a3c",
+ "jerseyTexture": "jersey-lantern.png",
+ "attach": {
+  "helmet": "rider-head",
+  "torso": "rider-torso",
+  "shoulder-left": "rider-shoulder-left",
+  "shoulder-right": "rider-shoulder-right",
+  "forearm-left": "rider-forearm-left",
+  "forearm-right": "rider-forearm-right",
+  "thigh-left": "rider-thigh-left",
+  "thigh-right": "rider-thigh-right",
+  "shin-left": "rider-shin-left",
+  "shin-right": "rider-shin-right"
+ },
+ "hides": "rider",
+ "gear": {
+  "bike": "block-bike",
+  "wheel": "block-wheel",
+  "crank": "block-crank",
+  "shoe": "block-shoe"
+ }
+}

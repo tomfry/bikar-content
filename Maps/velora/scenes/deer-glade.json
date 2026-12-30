@@ -1,0 +1,7 @@
+{ "pieces": [
+    {"model": "base:deer", "at": [-3.525, 4.735], "yaw": 240.1, "scale": 1.12},
+    {"model": "base:deer", "at": [-5.053, 1.514], "yaw": 130.2, "scale": 1.02},
+    {"model": "base:deer", "at": [5.631, 1.48], "yaw": 164.1, "scale": 0.95},
+    {"model": "base:deer", "from": "spectacular", "at": [2.849, 0.427], "yaw": 208.0, "scale": 0.98},
+    {"model": "base:deer", "at": [-0.766, 8.81], "yaw": 182.6, "scale": 1.09}
+] }

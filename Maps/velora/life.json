@@ -1,0 +1,2386 @@
+{
+  "flocks": [
+    {
+      "at": [
+        200,
+        4455
+      ],
+      "flock": "gulls",
+      "height": {
+        "surface": 26
+      },
+      "name": "gulls",
+      "phase": 0,
+      "radius": 30,
+      "seed": 0,
+      "slower": 0
+    },
+    {
+      "at": [
+        -520,
+        4430
+      ],
+      "flock": "gulls",
+      "height": {
+        "surface": 24
+      },
+      "name": "gulls",
+      "phase": 0.19,
+      "radius": 26,
+      "seed": 2,
+      "slower": 1
+    },
+    {
+      "at": [
+        700,
+        4440
+      ],
+      "flock": "gulls",
+      "height": {
+        "surface": 30
+      },
+      "name": "gulls",
+      "phase": 0.38,
+      "radius": 28,
+      "seed": 4,
+      "slower": 2
+    },
+    {
+      "at": [
+        5000,
+        3250
+      ],
+      "flock": "gulls",
+      "height": {
+        "surface": 30
+      },
+      "name": "gulls",
+      "phase": 0.57,
+      "radius": 30,
+      "seed": 6,
+      "slower": 3
+    },
+    {
+      "at": [
+        -1700,
+        3450
+      ],
+      "flock": "gulls",
+      "height": {
+        "surface": 26
+      },
+      "name": "gulls",
+      "phase": 0.76,
+      "radius": 28,
+      "seed": 8,
+      "slower": 0
+    },
+    {
+      "at": [
+        -2350,
+        4100
+      ],
+      "flock": "gulls",
+      "height": {
+        "surface": 26
+      },
+      "name": "gulls",
+      "phase": 0.95,
+      "radius": 26,
+      "seed": 10,
+      "slower": 1
+    },
+    {
+      "at": [
+        -1000,
+        5500
+      ],
+      "flock": "gulls",
+      "height": {
+        "surface": 26
+      },
+      "name": "gulls",
+      "phase": 1.14,
+      "radius": 26,
+      "seed": 12,
+      "slower": 2
+    },
+    {
+      "at": [
+        -4000,
+        5560
+      ],
+      "flock": "gulls",
+      "height": {
+        "surface": 26
+      },
+      "name": "gulls",
+      "phase": 1.33,
+      "radius": 26,
+      "seed": 14,
+      "slower": 3
+    },
+    {
+      "at": [
+        3920,
+        3850
+      ],
+      "flock": "gulls",
+      "height": {
+        "surface": 28
+      },
+      "name": "gulls",
+      "phase": 1.52,
+      "radius": 28,
+      "seed": 16,
+      "slower": 0
+    },
+    {
+      "at": [
+        -3550,
+        4600
+      ],
+      "flock": "gulls",
+      "height": {
+        "surface": 26
+      },
+      "name": "gulls",
+      "phase": 1.71,
+      "radius": 26,
+      "seed": 18,
+      "slower": 1
+    },
+    {
+      "at": [
+        239.99,
+        4649.995
+      ],
+      "flock": "gulls",
+      "height": 52,
+      "name": "gulls",
+      "phase": 1.9,
+      "radius": 36,
+      "routes": [
+        "eight"
+      ],
+      "seed": 20,
+      "slower": 2
+    },
+    {
+      "at": [
+        239.992,
+        4649.996
+      ],
+      "flock": "gulls",
+      "height": 52,
+      "name": "gulls",
+      "phase": 1.9,
+      "radius": 36,
+      "routes": [
+        "corniche"
+      ],
+      "seed": 20,
+      "slower": 2
+    },
+    {
+      "at": [
+        239.995,
+        4649.997
+      ],
+      "flock": "gulls",
+      "height": 52,
+      "name": "gulls",
+      "phase": 1.9,
+      "radius": 36,
+      "routes": [
+        "islands"
+      ],
+      "seed": 20,
+      "slower": 2
+    },
+    {
+      "at": [
+        239.997,
+        4649.999
+      ],
+      "flock": "gulls",
+      "height": 52,
+      "name": "gulls",
+      "phase": 1.9,
+      "radius": 36,
+      "routes": [
+        "lakeside",
+        "orchard"
+      ],
+      "seed": 20,
+      "slower": 2
+    },
+    {
+      "at": [
+        239.999,
+        4649.999
+      ],
+      "flock": "gulls",
+      "height": 52,
+      "name": "gulls",
+      "phase": 1.9,
+      "radius": 36,
+      "routes": [
+        "grandtour",
+        "bianca"
+      ],
+      "seed": 20,
+      "slower": 2
+    },
+    {
+      "at": [
+        240,
+        4650
+      ],
+      "flock": "gulls",
+      "height": 52,
+      "name": "gulls",
+      "phase": 1.9,
+      "radius": 36,
+      "routes": [
+        "geant",
+        "tour"
+      ],
+      "seed": 20,
+      "slower": 2
+    },
+    {
+      "at": [
+        240.001,
+        4650
+      ],
+      "flock": "gulls",
+      "height": 52,
+      "name": "gulls",
+      "phase": 1.9,
+      "radius": 36,
+      "routes": [
+        "trefoil",
+        "harbour"
+      ],
+      "seed": 20,
+      "slower": 2
+    },
+    {
+      "at": [
+        240.002,
+        4650.001
+      ],
+      "flock": "gulls",
+      "height": 52,
+      "name": "gulls",
+      "phase": 1.9,
+      "radius": 36,
+      "routes": [
+        "terrace"
+      ],
+      "seed": 20,
+      "slower": 2
+    },
+    {
+      "at": [
+        240.003,
+        4650.001
+      ],
+      "flock": "gulls",
+      "height": 52,
+      "name": "gulls",
+      "phase": 1.9,
+      "radius": 36,
+      "routes": [
+        "saddle"
+      ],
+      "seed": 20,
+      "slower": 2
+    },
+    {
+      "at": [
+        240.003,
+        4650.002
+      ],
+      "flock": "gulls",
+      "height": 52,
+      "name": "gulls",
+      "phase": 1.9,
+      "radius": 36,
+      "routes": [
+        "summits"
+      ],
+      "seed": 20,
+      "slower": 2
+    },
+    {
+      "at": [
+        240.004,
+        4650.002
+      ],
+      "flock": "gulls",
+      "height": 52,
+      "name": "gulls",
+      "phase": 1.9,
+      "radius": 36,
+      "routes": [
+        "corona"
+      ],
+      "seed": 20,
+      "slower": 2
+    },
+    {
+      "at": [
+        240.008,
+        4650.004
+      ],
+      "flock": "gulls",
+      "height": 52,
+      "name": "gulls",
+      "phase": 1.9,
+      "radius": 36,
+      "routes": [
+        "highway"
+      ],
+      "seed": 20,
+      "slower": 2
+    },
+    {
+      "at": [
+        240.011,
+        4650.005
+      ],
+      "flock": "gulls",
+      "height": 52,
+      "name": "gulls",
+      "phase": 1.9,
+      "radius": 36,
+      "routes": [
+        "neon"
+      ],
+      "seed": 20,
+      "slower": 2
+    },
+    {
+      "at": [
+        6520,
+        1385
+      ],
+      "flock": "gulls",
+      "height": 67.983,
+      "name": "gulls",
+      "phase": 2.09,
+      "radius": 30,
+      "routes": [
+        "lakeside"
+      ],
+      "seed": 22,
+      "slower": 3
+    },
+    {
+      "at": [
+        6520,
+        1385
+      ],
+      "flock": "gulls",
+      "height": 69.821,
+      "name": "gulls",
+      "phase": 2.09,
+      "radius": 30,
+      "routes": [
+        "eight",
+        "trefoil",
+        "orchard"
+      ],
+      "seed": 22,
+      "slower": 3
+    },
+    {
+      "at": [
+        6520,
+        1385
+      ],
+      "flock": "gulls",
+      "height": 72.3,
+      "name": "gulls",
+      "phase": 2.09,
+      "radius": 30,
+      "routes": [
+        "corniche"
+      ],
+      "seed": 22,
+      "slower": 3
+    },
+    {
+      "at": [
+        6520,
+        1385
+      ],
+      "flock": "gulls",
+      "height": 64.54,
+      "name": "gulls",
+      "phase": 2.09,
+      "radius": 30,
+      "routes": [
+        "geant"
+      ],
+      "seed": 22,
+      "slower": 3
+    },
+    {
+      "at": [
+        6520,
+        1385
+      ],
+      "flock": "gulls",
+      "height": 72.562,
+      "name": "gulls",
+      "phase": 2.09,
+      "radius": 30,
+      "routes": [
+        "harbour"
+      ],
+      "seed": 22,
+      "slower": 3
+    },
+    {
+      "at": [
+        6520,
+        1385
+      ],
+      "flock": "gulls",
+      "height": 68.822,
+      "name": "gulls",
+      "phase": 2.09,
+      "radius": 30,
+      "routes": [
+        "highway"
+      ],
+      "seed": 22,
+      "slower": 3
+    },
+    {
+      "at": [
+        6520,
+        1385
+      ],
+      "flock": "gulls",
+      "height": 74.257,
+      "name": "gulls",
+      "phase": 2.09,
+      "radius": 30,
+      "routes": [
+        "grandtour"
+      ],
+      "seed": 22,
+      "slower": 3
+    },
+    {
+      "at": [
+        6520,
+        1385
+      ],
+      "flock": "gulls",
+      "height": 70.455,
+      "name": "gulls",
+      "phase": 2.09,
+      "radius": 30,
+      "routes": [
+        "neon"
+      ],
+      "seed": 22,
+      "slower": 3
+    },
+    {
+      "at": [
+        6520,
+        1385
+      ],
+      "flock": "gulls",
+      "height": 71.582,
+      "name": "gulls",
+      "phase": 2.09,
+      "radius": 30,
+      "routes": [
+        "islands",
+        "summits"
+      ],
+      "seed": 22,
+      "slower": 3
+    },
+    {
+      "at": [
+        6520,
+        1385
+      ],
+      "flock": "gulls",
+      "height": 70.856,
+      "name": "gulls",
+      "phase": 2.09,
+      "radius": 30,
+      "routes": [
+        "tour"
+      ],
+      "seed": 22,
+      "slower": 3
+    },
+    {
+      "at": [
+        6520,
+        1385
+      ],
+      "flock": "gulls",
+      "height": 73.327,
+      "name": "gulls",
+      "phase": 2.09,
+      "radius": 30,
+      "routes": [
+        "corona"
+      ],
+      "seed": 22,
+      "slower": 3
+    },
+    {
+      "at": [
+        6520,
+        1385
+      ],
+      "flock": "gulls",
+      "height": 65.339,
+      "name": "gulls",
+      "phase": 2.09,
+      "radius": 30,
+      "routes": [
+        "bianca"
+      ],
+      "seed": 22,
+      "slower": 3
+    },
+    {
+      "at": [
+        6520,
+        1385
+      ],
+      "flock": "gulls",
+      "height": 67.15,
+      "name": "gulls",
+      "phase": 2.09,
+      "radius": 30,
+      "routes": [
+        "saddle"
+      ],
+      "seed": 22,
+      "slower": 3
+    },
+    {
+      "at": [
+        6520,
+        1385
+      ],
+      "flock": "gulls",
+      "height": 71.998,
+      "name": "gulls",
+      "phase": 2.09,
+      "radius": 30,
+      "routes": [
+        "terrace"
+      ],
+      "seed": 22,
+      "slower": 3
+    },
+    {
+      "at": [
+        4330,
+        3034
+      ],
+      "flock": "swallows",
+      "height": {
+        "surface": 11
+      },
+      "name": "swallows",
+      "phase": 0.0,
+      "radius": 15,
+      "seed": 100,
+      "slower": 0
+    },
+    {
+      "at": [
+        6197,
+        -634
+      ],
+      "flock": "swallows",
+      "height": {
+        "surface": 11
+      },
+      "name": "swallows",
+      "phase": 0.37,
+      "radius": 15,
+      "seed": 101,
+      "slower": 1
+    },
+    {
+      "at": [
+        4302,
+        -14
+      ],
+      "flock": "swallows",
+      "height": {
+        "surface": 11
+      },
+      "name": "swallows",
+      "phase": 0.74,
+      "radius": 15,
+      "seed": 102,
+      "slower": 2
+    },
+    {
+      "at": [
+        2437,
+        773
+      ],
+      "flock": "swallows",
+      "height": {
+        "surface": 11
+      },
+      "name": "swallows",
+      "phase": 0.11,
+      "radius": 15,
+      "seed": 103,
+      "slower": 0
+    },
+    {
+      "at": [
+        3252,
+        1444
+      ],
+      "flock": "swallows",
+      "height": {
+        "surface": 11
+      },
+      "name": "swallows",
+      "phase": 0.48,
+      "radius": 15,
+      "seed": 104,
+      "slower": 1
+    },
+    {
+      "at": [
+        4062,
+        756
+      ],
+      "flock": "swallows",
+      "height": {
+        "surface": 11
+      },
+      "name": "swallows",
+      "phase": 0.85,
+      "radius": 15,
+      "seed": 105,
+      "slower": 2
+    },
+    {
+      "at": [
+        658,
+        -1243
+      ],
+      "flock": "swallows",
+      "height": {
+        "surface": 11
+      },
+      "name": "swallows",
+      "phase": 0.22,
+      "radius": 15,
+      "seed": 106,
+      "slower": 0
+    },
+    {
+      "at": [
+        1509,
+        279
+      ],
+      "flock": "swallows",
+      "height": {
+        "surface": 11
+      },
+      "name": "swallows",
+      "phase": 0.59,
+      "radius": 15,
+      "seed": 107,
+      "slower": 1
+    },
+    {
+      "at": [
+        -1944,
+        4858
+      ],
+      "flock": "swallows",
+      "height": {
+        "surface": 11
+      },
+      "name": "swallows",
+      "phase": 0.96,
+      "radius": 15,
+      "seed": 108,
+      "slower": 2
+    },
+    {
+      "at": [
+        -1464,
+        6031
+      ],
+      "flock": "swallows",
+      "height": {
+        "surface": 11
+      },
+      "name": "swallows",
+      "phase": 0.33,
+      "radius": 15,
+      "seed": 109,
+      "slower": 0
+    },
+    {
+      "at": [
+        -3987,
+        5744
+      ],
+      "flock": "swallows",
+      "height": {
+        "surface": 11
+      },
+      "name": "swallows",
+      "phase": 0.7,
+      "radius": 15,
+      "seed": 110,
+      "slower": 1
+    },
+    {
+      "at": [
+        -4116,
+        1624
+      ],
+      "flock": "swallows",
+      "height": {
+        "surface": 11
+      },
+      "name": "swallows",
+      "phase": 0.07,
+      "radius": 15,
+      "seed": 111,
+      "slower": 2
+    },
+    {
+      "at": [
+        -1881,
+        -3490
+      ],
+      "flock": "swallows",
+      "height": {
+        "surface": 11
+      },
+      "name": "swallows",
+      "phase": 0.44,
+      "radius": 15,
+      "seed": 112,
+      "slower": 0
+    },
+    {
+      "at": [
+        -1392,
+        -1829
+      ],
+      "flock": "swallows",
+      "height": {
+        "surface": 11
+      },
+      "name": "swallows",
+      "phase": 0.81,
+      "radius": 15,
+      "seed": 113,
+      "slower": 1
+    }
+  ],
+  "movers": [
+    {
+      "count": 8,
+      "model": "cable-car-cabin",
+      "name": "cabin",
+      "path": {
+        "closed": false,
+        "follow": [
+          "up",
+          "down"
+        ],
+        "speed": 6
+      },
+      "tints": [
+        {
+          "paint": "#c8322e"
+        },
+        {
+          "paint": "#e8b820"
+        },
+        {
+          "paint": "#c8322e"
+        },
+        {
+          "paint": "#2e6fb0"
+        }
+      ]
+    },
+    {
+      "drift": {
+        "centre": [
+          -1625.045,
+          -2755.027
+        ],
+        "periods": [
+          760,
+          190,
+          910
+        ],
+        "phases": [
+          0,
+          0,
+          0.3
+        ],
+        "reach": [
+          300,
+          330
+        ],
+        "rise": 22
+      },
+      "height": 133,
+      "model": "base:balloon-1",
+      "name": "balloon",
+      "spin": 240,
+      "tint": {
+        "accent": "#f4e9d0",
+        "paint": "#d8342e",
+        "paint-band": "#e8b820"
+      }
+    },
+    {
+      "drift": {
+        "centre": [
+          -1475.022,
+          -2484.987
+        ],
+        "periods": [
+          843,
+          221,
+          843
+        ],
+        "phases": [
+          0.23,
+          0.41,
+          0.47
+        ],
+        "reach": [
+          410,
+          420
+        ],
+        "rise": 22
+      },
+      "height": 185,
+      "model": "base:balloon-2",
+      "name": "balloon",
+      "spin": 280,
+      "tint": {
+        "accent": "#f4e9d0",
+        "paint": "#2e6fb0",
+        "paint-band": "#1b8a8c"
+      }
+    },
+    {
+      "drift": {
+        "centre": [
+          -1325,
+          -2665.013
+        ],
+        "periods": [
+          926,
+          252,
+          776
+        ],
+        "phases": [
+          0.46,
+          0.82,
+          0.64
+        ],
+        "reach": [
+          520,
+          240
+        ],
+        "rise": 22
+      },
+      "height": 237,
+      "model": "base:balloon-3",
+      "name": "balloon",
+      "spin": 320,
+      "tint": {
+        "accent": "#7a3f8c",
+        "paint": "#e8862a",
+        "paint-band": "#f4e9d0"
+      }
+    },
+    {
+      "drift": {
+        "centre": [
+          -1174.978,
+          -2394.973
+        ],
+        "periods": [
+          1009,
+          283,
+          709
+        ],
+        "phases": [
+          0.69,
+          1.23,
+          0.81
+        ],
+        "reach": [
+          300,
+          330
+        ],
+        "rise": 22
+      },
+      "height": 159,
+      "model": "base:balloon-4",
+      "name": "balloon",
+      "spin": 360,
+      "tint": {
+        "accent": "#e8c44a",
+        "paint": "#2f8f5b",
+        "paint-band": "#f4e9d0"
+      }
+    },
+    {
+      "drift": {
+        "centre": [
+          -1024.955,
+          -2575
+        ],
+        "periods": [
+          1092,
+          314,
+          642
+        ],
+        "phases": [
+          0.92,
+          1.64,
+          0.98
+        ],
+        "reach": [
+          410,
+          420
+        ],
+        "rise": 22
+      },
+      "height": 211,
+      "model": "base:balloon-5",
+      "name": "balloon",
+      "spin": 400,
+      "tint": {
+        "accent": "#d8342e",
+        "paint": "#f4e9d0",
+        "paint-band": "#1f3a5f"
+      }
+    },
+    {
+      "bob": {
+        "height": 6,
+        "period": 295.3097094374406
+      },
+      "circuit": {
+        "centre": [
+          500,
+          700
+        ],
+        "clockwise": true,
+        "period": 1620,
+        "phase": 0.12,
+        "radii": [
+          4300,
+          2600
+        ]
+      },
+      "height": {
+        "clear": 150,
+        "least": 400
+      },
+      "model": "base:airship",
+      "name": "airship"
+    },
+    {
+      "bob": {
+        "height": 0.2,
+        "period": 6.981317007977318,
+        "phase": 0
+      },
+      "circuit": {
+        "centre": [
+          1000,
+          4850
+        ],
+        "clockwise": true,
+        "period": 340,
+        "phase": 0,
+        "radii": [
+          260,
+          120
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "lean": {
+        "angle": 9.167324517187497,
+        "sway": 0.15
+      },
+      "model": "base:yacht-sailing",
+      "name": "yacht",
+      "scale": 1.5,
+      "tint": {
+        "paint": "#f4f1ea",
+        "paint-sail": "#f6f3ea"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.2,
+        "period": 6.981317007977318,
+        "phase": 2.9284509528908744
+      },
+      "circuit": {
+        "centre": [
+          1000,
+          4850
+        ],
+        "clockwise": true,
+        "period": 340,
+        "phase": 0.46,
+        "radii": [
+          260,
+          120
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "lean": {
+        "angle": 9.167324517187497,
+        "sway": 0.15
+      },
+      "model": "base:yacht-sailing",
+      "name": "yacht",
+      "scale": 1.5,
+      "tint": {
+        "paint": "#1f3a5f",
+        "paint-sail": "#f6f3ea"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.2,
+        "period": 6.981317007977318,
+        "phase": 1.909859317102744
+      },
+      "circuit": {
+        "centre": [
+          -1150,
+          4520
+        ],
+        "clockwise": false,
+        "period": 250,
+        "phase": 0.3,
+        "radii": [
+          150,
+          110
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "lean": {
+        "angle": -9.167324517187497,
+        "sway": 0.15
+      },
+      "model": "base:yacht-sailing",
+      "name": "yacht",
+      "scale": 1.5,
+      "tint": {
+        "paint": "#f4f1ea",
+        "paint-sail": "#e8452e"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.2,
+        "period": 6.981317007977318,
+        "phase": 0.6366197723675814
+      },
+      "circuit": {
+        "centre": [
+          6500,
+          2700
+        ],
+        "clockwise": true,
+        "period": 300,
+        "phase": 0.1,
+        "radii": [
+          200,
+          120
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "lean": {
+        "angle": 9.167324517187497,
+        "sway": 0.15
+      },
+      "model": "base:yacht-sailing",
+      "name": "yacht",
+      "scale": 1.5,
+      "tint": {
+        "paint": "#1f3a5f",
+        "paint-sail": "#f6f3ea"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.2,
+        "period": 6.981317007977318,
+        "phase": 3.5014087480216975
+      },
+      "circuit": {
+        "centre": [
+          6500,
+          2700
+        ],
+        "clockwise": true,
+        "period": 300,
+        "phase": 0.55,
+        "radii": [
+          200,
+          120
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "lean": {
+        "angle": 9.167324517187497,
+        "sway": 0.15
+      },
+      "model": "base:yacht-sailing",
+      "name": "yacht",
+      "scale": 1.5,
+      "tint": {
+        "paint": "#f4f1ea",
+        "paint-sail": "#2e6fb0"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.2,
+        "period": 6.981317007977318,
+        "phase": 4.45633840657307
+      },
+      "circuit": {
+        "centre": [
+          5300,
+          3770
+        ],
+        "clockwise": false,
+        "period": 350,
+        "phase": 0.7,
+        "radii": [
+          260,
+          130
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "lean": {
+        "angle": -9.167324517187497,
+        "sway": 0.15
+      },
+      "model": "base:yacht-sailing",
+      "name": "yacht",
+      "scale": 1.5,
+      "tint": {
+        "paint": "#1f3a5f",
+        "paint-sail": "#f2c230"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.2,
+        "period": 6.981317007977318,
+        "phase": 1.2732395447351628
+      },
+      "circuit": {
+        "centre": [
+          -1360,
+          7070
+        ],
+        "clockwise": true,
+        "period": 370,
+        "phase": 0.2,
+        "radii": [
+          300,
+          120
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "lean": {
+        "angle": 9.167324517187497,
+        "sway": 0.15
+      },
+      "model": "base:yacht-sailing",
+      "name": "yacht",
+      "scale": 1.5,
+      "tint": {
+        "paint": "#f4f1ea",
+        "paint-sail": "#f6f3ea"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.08,
+        "period": 6.981317007977318,
+        "phase": 0.6366197723675814
+      },
+      "circuit": {
+        "centre": [
+          -1284.994,
+          -2564.999
+        ],
+        "clockwise": true,
+        "period": 420,
+        "phase": 0.1,
+        "radii": [
+          300,
+          170
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "lean": {
+        "angle": 11.459156073371194,
+        "sway": 0.15
+      },
+      "model": "base:yacht-sailing",
+      "name": "dinghy",
+      "scale": 0.9,
+      "tint": {
+        "paint": "#f4f1ea",
+        "paint-sail": "#e8452e"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.08,
+        "period": 6.981317007977318,
+        "phase": 3.819718634205488
+      },
+      "circuit": {
+        "centre": [
+          -1284.994,
+          -2564.999
+        ],
+        "clockwise": false,
+        "period": 420,
+        "phase": 0.6,
+        "radii": [
+          300,
+          170
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "lean": {
+        "angle": -11.459156073371194,
+        "sway": 0.15
+      },
+      "model": "base:yacht-sailing",
+      "name": "dinghy",
+      "scale": 0.9,
+      "tint": {
+        "paint": "#f4f1ea",
+        "paint-sail": "#f6f3ea"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.15,
+        "period": 10.471975511965978
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:ferry",
+      "name": "ferry",
+      "path": {
+        "closed": true,
+        "points": [
+          [
+            -300,
+            4620
+          ],
+          [
+            -480,
+            4840
+          ],
+          [
+            -360,
+            5120
+          ],
+          [
+            -60,
+            5420
+          ],
+          [
+            350,
+            5640
+          ],
+          [
+            1400,
+            5720
+          ],
+          [
+            2200,
+            5480
+          ],
+          [
+            1980,
+            5190
+          ],
+          [
+            1000,
+            5090
+          ],
+          [
+            320,
+            4930
+          ]
+        ],
+        "smooth": true,
+        "speed": 7.5
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 1.3
+      },
+      "circuit": {
+        "centre": [
+          6385,
+          862
+        ],
+        "clockwise": true,
+        "period": 46,
+        "phase": 0.09,
+        "radii": [
+          34,
+          58
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#fff4dc",
+        "paint": "#ee4f3a",
+        "paint-stripe": "#f6bd2c"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 2.6
+      },
+      "circuit": {
+        "centre": [
+          6385,
+          862
+        ],
+        "clockwise": true,
+        "period": 45,
+        "phase": 0.34,
+        "radii": [
+          36,
+          60
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#ffffff",
+        "paint": "#19b0b8",
+        "paint-stripe": "#ef5f97"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 3.9
+      },
+      "circuit": {
+        "centre": [
+          6385,
+          862
+        ],
+        "clockwise": false,
+        "period": 52,
+        "phase": 0.76,
+        "radii": [
+          38,
+          62
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#fff4dc",
+        "paint": "#ff5fa2",
+        "paint-stripe": "#19b0b8"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 5.2
+      },
+      "circuit": {
+        "centre": [
+          6380,
+          742
+        ],
+        "clockwise": true,
+        "period": 48,
+        "phase": 0.06,
+        "radii": [
+          32,
+          42
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#ffffff",
+        "paint": "#f8c522",
+        "paint-stripe": "#ee4f3a"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 0.3
+      },
+      "circuit": {
+        "centre": [
+          6380,
+          742
+        ],
+        "clockwise": true,
+        "period": 46,
+        "phase": 0.6,
+        "radii": [
+          34,
+          44
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#ffffff",
+        "paint": "#7a4fd0",
+        "paint-stripe": "#f8c522"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 1.6
+      },
+      "circuit": {
+        "centre": [
+          4195,
+          3045
+        ],
+        "clockwise": false,
+        "period": 43,
+        "phase": 0.1,
+        "radii": [
+          49,
+          33
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#fff4dc",
+        "paint": "#2f6fe0",
+        "paint-stripe": "#ff7a3a"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 2.9
+      },
+      "circuit": {
+        "centre": [
+          4195,
+          3045
+        ],
+        "clockwise": true,
+        "period": 51,
+        "phase": 0.52,
+        "radii": [
+          57,
+          34
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#fff4dc",
+        "paint": "#ee4f3a",
+        "paint-stripe": "#f6bd2c"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 4.2
+      },
+      "circuit": {
+        "centre": [
+          4915,
+          3385
+        ],
+        "clockwise": true,
+        "period": 66,
+        "phase": 0.1,
+        "radii": [
+          54,
+          34
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#ffffff",
+        "paint": "#19b0b8",
+        "paint-stripe": "#ef5f97"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 5.5
+      },
+      "circuit": {
+        "centre": [
+          4915,
+          3385
+        ],
+        "clockwise": false,
+        "period": 65,
+        "phase": 0.54,
+        "radii": [
+          55,
+          31
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#fff4dc",
+        "paint": "#ff5fa2",
+        "paint-stripe": "#19b0b8"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 0.6
+      },
+      "circuit": {
+        "centre": [
+          5480,
+          3250
+        ],
+        "clockwise": true,
+        "period": 48,
+        "phase": 0.02,
+        "radii": [
+          51,
+          40
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#ffffff",
+        "paint": "#f8c522",
+        "paint-stripe": "#ee4f3a"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 1.9
+      },
+      "circuit": {
+        "centre": [
+          -1655,
+          3962
+        ],
+        "clockwise": true,
+        "period": 45,
+        "phase": 0.11,
+        "radii": [
+          44,
+          20
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#ffffff",
+        "paint": "#7a4fd0",
+        "paint-stripe": "#f8c522"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 3.2
+      },
+      "circuit": {
+        "centre": [
+          -1655,
+          3962
+        ],
+        "clockwise": false,
+        "period": 43,
+        "phase": 0.61,
+        "radii": [
+          46,
+          22
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#fff4dc",
+        "paint": "#2f6fe0",
+        "paint-stripe": "#ff7a3a"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 4.5
+      },
+      "circuit": {
+        "centre": [
+          -1090,
+          4830
+        ],
+        "clockwise": true,
+        "period": 57,
+        "phase": 0.02,
+        "radii": [
+          54,
+          34
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#fff4dc",
+        "paint": "#ee4f3a",
+        "paint-stripe": "#f6bd2c"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 5.8
+      },
+      "circuit": {
+        "centre": [
+          -1090,
+          4830
+        ],
+        "clockwise": true,
+        "period": 54,
+        "phase": 0.55,
+        "radii": [
+          51,
+          34
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#ffffff",
+        "paint": "#19b0b8",
+        "paint-stripe": "#ef5f97"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 0.9
+      },
+      "circuit": {
+        "centre": [
+          -2058,
+          6655
+        ],
+        "clockwise": false,
+        "period": 51,
+        "phase": 0.1,
+        "radii": [
+          40,
+          30
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#fff4dc",
+        "paint": "#ff5fa2",
+        "paint-stripe": "#19b0b8"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 2.2
+      },
+      "circuit": {
+        "centre": [
+          -2058,
+          6655
+        ],
+        "clockwise": true,
+        "period": 44,
+        "phase": 0.56,
+        "radii": [
+          42,
+          32
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#ffffff",
+        "paint": "#f8c522",
+        "paint-stripe": "#ee4f3a"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 3.5
+      },
+      "circuit": {
+        "centre": [
+          -463,
+          4515
+        ],
+        "clockwise": true,
+        "period": 66,
+        "phase": 0.08,
+        "radii": [
+          64,
+          40
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#ffffff",
+        "paint": "#7a4fd0",
+        "paint-stripe": "#f8c522"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 4.8
+      },
+      "circuit": {
+        "centre": [
+          -463,
+          4515
+        ],
+        "clockwise": false,
+        "period": 53,
+        "phase": 0.62,
+        "radii": [
+          71,
+          37
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#fff4dc",
+        "paint": "#2f6fe0",
+        "paint-stripe": "#ff7a3a"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 6.1
+      },
+      "circuit": {
+        "centre": [
+          470,
+          4570
+        ],
+        "clockwise": true,
+        "period": 62,
+        "phase": 0.11,
+        "radii": [
+          63,
+          33
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#fff4dc",
+        "paint": "#ee4f3a",
+        "paint-stripe": "#f6bd2c"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 1.2
+      },
+      "circuit": {
+        "centre": [
+          470,
+          4570
+        ],
+        "clockwise": true,
+        "period": 57,
+        "phase": 0.52,
+        "radii": [
+          70,
+          39
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#ffffff",
+        "paint": "#19b0b8",
+        "paint-stripe": "#ef5f97"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 1.3
+      },
+      "circuit": {
+        "centre": [
+          5952,
+          2752
+        ],
+        "clockwise": false,
+        "period": 50,
+        "phase": 0.15,
+        "radii": [
+          36,
+          30
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#ffffff",
+        "paint": "#f8c522",
+        "paint-stripe": "#ee4f3a"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.14,
+        "period": 3.1,
+        "phase": 2.6
+      },
+      "circuit": {
+        "centre": [
+          5952,
+          2752
+        ],
+        "clockwise": false,
+        "period": 53,
+        "phase": 0.65,
+        "radii": [
+          38,
+          30
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "model": "base:windsurfer",
+      "name": "windsurfer",
+      "scale": 1.5,
+      "tint": {
+        "accent": "#ffffff",
+        "paint": "#7a4fd0",
+        "paint-stripe": "#f8c522"
+      }
+    },
+    {
+      "bob": {
+        "height": 3,
+        "period": 17
+      },
+      "circuit": {
+        "centre": [
+          5650,
+          1500
+        ],
+        "clockwise": false,
+        "period": 330,
+        "phase": 0.2,
+        "radii": [
+          1050,
+          1500
+        ]
+      },
+      "height": {
+        "clear": 55,
+        "least": 100
+      },
+      "lean": {
+        "angle": 6,
+        "sway": 0.2
+      },
+      "model": "base:banner-plane",
+      "name": "banner-plane",
+      "scale": 1.4
+    },
+    {
+      "bob": {
+        "height": 3,
+        "period": 17
+      },
+      "circuit": {
+        "centre": [
+          -700,
+          4350
+        ],
+        "clockwise": false,
+        "period": 330,
+        "phase": 0.6,
+        "radii": [
+          1700,
+          850
+        ]
+      },
+      "height": {
+        "clear": 55,
+        "least": 100
+      },
+      "lean": {
+        "angle": 6,
+        "sway": 0.2
+      },
+      "model": "base:banner-plane",
+      "name": "banner-plane",
+      "scale": 1.4
+    },
+    {
+      "bob": {
+        "height": 0.2,
+        "period": 6.981317007977318,
+        "phase": 0
+      },
+      "circuit": {
+        "centre": [
+          6346,
+          640
+        ],
+        "clockwise": true,
+        "period": 150,
+        "phase": 0.05,
+        "radii": [
+          14,
+          60
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "lean": {
+        "angle": 9.167324517187497,
+        "sway": 0.15
+      },
+      "model": "base:yacht-sailing",
+      "name": "yacht",
+      "scale": 1.2,
+      "tint": {
+        "paint": "#f4f1ea",
+        "paint-sail": "#ff7a4a"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.2,
+        "period": 6.981317007977318,
+        "phase": 0
+      },
+      "circuit": {
+        "centre": [
+          6850,
+          690
+        ],
+        "clockwise": true,
+        "period": 280,
+        "phase": 0.5,
+        "radii": [
+          130,
+          110
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "lean": {
+        "angle": 9.167324517187497,
+        "sway": 0.15
+      },
+      "model": "base:yacht-sailing",
+      "name": "yacht",
+      "scale": 1.5,
+      "tint": {
+        "paint": "#1f3a5f",
+        "paint-sail": "#f6f3ea"
+      }
+    },
+    {
+      "bob": {
+        "height": 0.2,
+        "period": 6.981317007977318,
+        "phase": 0
+      },
+      "circuit": {
+        "centre": [
+          6850,
+          690
+        ],
+        "clockwise": true,
+        "period": 280,
+        "phase": 0.0,
+        "radii": [
+          130,
+          110
+        ]
+      },
+      "height": {
+        "water": 0
+      },
+      "lean": {
+        "angle": 9.167324517187497,
+        "sway": 0.15
+      },
+      "model": "base:yacht-sailing",
+      "name": "yacht",
+      "scale": 1.5,
+      "tint": {
+        "paint": "#f4f1ea",
+        "paint-sail": "#19b0b8"
+      }
+    }
+  ],
+  "moving": [
+    {
+      "model": "base:marmot-upright",
+      "pop": {
+        "depth": 0.6,
+        "hidden": 0.3,
+        "period": 11
+      }
+    },
+    {
+      "model": "base:tumbleweed",
+      "roll": {
+        "distance": 5,
+        "period": 13,
+        "radius": 0.45
+      }
+    },
+    {
+      "graze": {
+        "dip": 40,
+        "pace": 0.55,
+        "pause": [
+          12,
+          45
+        ],
+        "radius": 7
+      },
+      "model": "base:horse"
+    },
+    {
+      "graze": {
+        "dip": 40,
+        "pace": 0.4,
+        "pause": [
+          15,
+          60
+        ],
+        "radius": 4
+      },
+      "model": "base:donkey"
+    },
+    {
+      "graze": {
+        "dip": 40,
+        "pace": 0.45,
+        "pause": [
+          8,
+          30
+        ],
+        "radius": 5
+      },
+      "model": "base:goat"
+    }
+  ],
+  "timelines": [
+    {
+      "at": [
+        4350,
+        -6950
+      ],
+      "effects": [
+        {
+          "below": 300,
+          "color": "#c76b42",
+          "kind": "dust",
+          "life": 5,
+          "opacity": 0.35,
+          "radius": 14,
+          "rate": 260,
+          "size": 6,
+          "speed": 16,
+          "with": "flame"
+        }
+      ],
+      "model": "starship-launch",
+      "moments": {
+        "climb": 446,
+        "ignition": 423,
+        "landing": 578,
+        "liftoff": 429,
+        "pad": 0
+      },
+      "name": "rocket",
+      "parts": [
+        {
+          "hideAbove": 12000,
+          "keys": [
+            [
+              0,
+              0
+            ],
+            [
+              426,
+              0
+            ],
+            [
+              500,
+              15059,
+              "in"
+            ],
+            [
+              500,
+              0
+            ],
+            [
+              520,
+              0
+            ],
+            [
+              520,
+              9000
+            ],
+            [
+              590,
+              0,
+              "out"
+            ],
+            [
+              600,
+              0
+            ]
+          ],
+          "part": "stage-1",
+          "shown": [
+            [
+              0,
+              500
+            ],
+            [
+              520,
+              600
+            ]
+          ]
+        },
+        {
+          "additive": true,
+          "flicker": [
+            0.9,
+            0.12
+          ],
+          "part": "flame",
+          "shown": [
+            [
+              420,
+              500
+            ],
+            [
+              555,
+              590
+            ]
+          ],
+          "stretch": [
+            400,
+            1.6
+          ],
+          "with": "stage-1"
+        }
+      ],
+      "period": 600
+    }
+  ]
+}

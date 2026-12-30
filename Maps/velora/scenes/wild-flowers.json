@@ -1,0 +1,20 @@
+{ "pieces": [
+    {"model": "base:poppies", "at": [-0.92, -6.5], "yaw": 300, "scale": 1.65},
+    {"model": "base:daisies", "at": [-0.66, -5.74], "yaw": 147, "scale": 1.41},
+    {"model": "base:flowers", "at": [0.27, -4.97], "yaw": 65, "scale": 1.41, "from": "spectacular"},
+    {"model": "base:poppies", "at": [0.15, -4.21], "yaw": 78, "scale": 1.44},
+    {"model": "base:poppies", "at": [0.89, -3.44], "yaw": 125, "scale": 1.51},
+    {"model": "base:daisies", "at": [0.62, -2.68], "yaw": 202, "scale": 1.63, "from": "spectacular"},
+    {"model": "base:flower-spikes", "at": [-0.66, -1.91], "yaw": 251, "scale": 1.34},
+    {"model": "base:poppies", "at": [-0.21, -1.15], "yaw": 127, "scale": 1.68},
+    {"model": "base:poppies", "at": [-0.25, -0.38], "yaw": 279, "scale": 1.32, "from": "spectacular"},
+    {"model": "base:flower-spikes", "at": [0.33, 0.38], "yaw": 38, "scale": 1.68},
+    {"model": "base:poppies", "at": [-0.16, 1.15], "yaw": 205, "scale": 1.66},
+    {"model": "base:flower-spikes", "at": [-0.39, 1.91], "yaw": 123, "scale": 1.17, "from": "spectacular"},
+    {"model": "base:flowers", "at": [0.19, 2.68], "yaw": 158, "scale": 1.2},
+    {"model": "base:poppies", "at": [1.06, 3.44], "yaw": 236, "scale": 1.57},
+    {"model": "base:flower-spikes", "at": [0.32, 4.21], "yaw": 193, "scale": 1.58, "from": "spectacular"},
+    {"model": "base:poppies", "at": [-0.68, 4.97], "yaw": 29, "scale": 1.19},
+    {"model": "base:flower-spikes", "at": [1.23, 5.74], "yaw": 278, "scale": 1.3},
+    {"model": "base:daisies", "at": [0.23, 6.5], "yaw": 70, "scale": 1.41, "from": "spectacular"}
+] }

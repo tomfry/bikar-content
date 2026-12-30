@@ -1,0 +1,176 @@
+{
+ "pieces": [
+  {
+   "model": "cottage",
+   "at": [
+    0,
+    0
+   ]
+  },
+  {
+   "model": "well",
+   "at": [
+    7,
+    -2
+   ]
+  },
+  {
+   "model": "cube-hay",
+   "at": [
+    -7,
+    1
+   ],
+   "yaw": 90
+  },
+  {
+   "model": "cube-hay",
+   "at": [
+    -7,
+    3.2
+   ],
+   "yaw": 90
+  },
+  {
+   "model": "cube-hay",
+   "at": [
+    -7,
+    2.1
+   ],
+   "yaw": 90,
+   "lift": 1.5,
+   "flat": true
+  },
+  {
+   "model": "cube-flowers",
+   "at": [
+    2.5,
+    -4.6
+   ]
+  },
+  {
+   "model": "cube-flowers",
+   "at": [
+    -2.5,
+    -4.6
+   ]
+  },
+  {
+   "model": "cube-berry-bush",
+   "at": [
+    5.5,
+    4
+   ]
+  },
+  {
+   "model": "lantern",
+   "at": [
+    1.6,
+    -6.5
+   ]
+  },
+  {
+   "model": "path",
+   "at": [
+    0,
+    -9
+   ],
+   "yaw": 0
+  },
+  {
+   "model": "animal-pig",
+   "at": [
+    -6.8,
+    6.5
+   ],
+   "yaw": 60,
+   "tint": {
+    "accent": "#efb8ab",
+    "paint": "#b8683a"
+   }
+  },
+  {
+   "model": "animal-pig",
+   "at": [
+    -3.9,
+    7.3
+   ],
+   "yaw": 150,
+   "tint": {
+    "accent": "#e8a898",
+    "paint": "#b8683a"
+   }
+  },
+  {
+   "model": "animal-pig",
+   "at": [
+    -0.3,
+    6.9
+   ],
+   "yaw": 300,
+   "tint": {
+    "accent": "#e8a898",
+    "paint": "#efb8ab"
+   }
+  },
+  {
+   "model": "animal-hen",
+   "at": [
+    3.0,
+    7.2
+   ],
+   "yaw": 330,
+   "tint": {
+    "accent": "#2a2a2e",
+    "paint": "#7a3a1e"
+   }
+  },
+  {
+   "model": "animal-hen",
+   "at": [
+    6.1,
+    6.4
+   ],
+   "yaw": 255,
+   "tint": {
+    "accent": "#2a2a2e",
+    "paint": "#7a3a1e"
+   }
+  },
+  {
+   "model": "animal-hen",
+   "at": [
+    -6.8,
+    10.6
+   ],
+   "yaw": 135,
+   "tint": {
+    "accent": "#2a2a2e",
+    "paint": "#c88a3a"
+   }
+  },
+  {
+   "model": "animal-dog",
+   "at": [
+    -4.2,
+    10.1
+   ],
+   "yaw": 300,
+   "tint": {
+    "accent": "#f2eee6",
+    "paint": "#7a4a2a"
+   }
+  },
+  {
+   "model": "animal-dog-small",
+   "at": [
+    -0.3,
+    9.8
+   ],
+   "yaw": 30,
+   "tint": {
+    "accent": "#f0ece4",
+    "paint": "#8a8680"
+   }
+  }
+ ]
+}

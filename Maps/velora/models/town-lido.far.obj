@@ -1,0 +1,9 @@
+# town-lido.far (Velora).
+# Made by Tools/models/gen/velora_town.py: change it there.
+# 2 triangles.
+v -4.45 4 0 0.205 0.483 0.496
+v 4.45 4 0 0.205 0.483 0.496
+v 4.45 1.5 0 0.205 0.483 0.496
+v -4.45 1.5 0 0.205 0.483 0.496
+usemtl glow
+f 1 2 3 4

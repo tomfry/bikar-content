@@ -1,0 +1,11 @@
+{
+  "pieces": [
+    {
+      "model": "base:scene-scarecrow",
+      "at": [
+        0,
+        0
+      ]
+    }
+  ]
+}

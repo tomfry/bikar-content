@@ -1,0 +1,113 @@
+{
+  "styles": {
+    "surrey": {
+      "walls": [
+        {
+          "material": "brick",
+          "colours": [
+            "#9a4e38",
+            "#a65a40",
+            "#8e4833",
+            "#b4603f"
+          ]
+        }
+      ],
+      "odd": [
+        {
+          "material": "flint",
+          "colours": [
+            "#8a8880",
+            "#7e7c76"
+          ]
+        },
+        {
+          "material": "render",
+          "colours": [
+            "#efe9dc",
+            "#e8e0cf"
+          ]
+        },
+        {
+          "material": "plain-tile",
+          "colours": [
+            "#a05640",
+            "#94503c"
+          ]
+        },
+        {
+          "material": "weatherboard",
+          "colours": [
+            "#efece2",
+            "#3c3a38"
+          ]
+        }
+      ],
+      "oddChance": 0.42,
+      "roofs": [
+        {
+          "material": "plain-tile",
+          "colours": [
+            "#8e4a36",
+            "#9a5440",
+            "#a65a3e",
+            "#7e4434"
+          ]
+        },
+        {
+          "material": "plain-tile",
+          "colours": [
+            "#864634",
+            "#925040"
+          ]
+        },
+        {
+          "material": "slate",
+          "colours": [
+            "#565a62",
+            "#4e535c"
+          ]
+        }
+      ],
+      "flat": {
+        "material": "screed",
+        "colours": [
+          "#8a8a86"
+        ]
+      },
+      "socle": {
+        "material": "brick",
+        "colours": [
+          "#7e4232",
+          "#8a4a38"
+        ]
+      },
+      "socleChance": 0.5,
+      "trim": [
+        "#f2f0ea",
+        "#ece8dc"
+      ],
+      "surrounds": true,
+      "forms": [
+        "gable",
+        "gable",
+        "hip"
+      ],
+      "pitch": [
+        0.75,
+        0.95
+      ],
+      "eaves": 0.35,
+      "chimney": {
+        "material": "brick",
+        "colours": [
+          "#8c4634",
+          "#9a4e38"
+        ]
+      },
+      "roof": "steep"
+    }
+  },
+  "styleOf": {
+    "otherwise": "surrey"
+  }
+}

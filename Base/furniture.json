@@ -1,0 +1,28 @@
+{
+  "lamps": {
+    "city": { "model": "street-lamp-city", "foot": 1.12, "light": [0.88, 7.15], "color": "#ffb061", "strength": 3, "banner": "lamp-banner" },
+    "coast": { "model": "street-lamp-coast", "foot": 1.12, "light": [0.88, 6.15], "color": "#cfe6ff", "strength": 2.2 },
+    "village": { "model": "street-lamp-village", "foot": 1.12, "light": [0.88, 5.65], "color": "#ffd49a", "strength": 2.4 }
+  },
+  "arches": {
+    "line": { "model": "arch-line", "words": { "color": "#f6f5f1", "glow": 0.5 } },
+    "effort": { "model": "arch-effort", "words": { "color": "#f6f5f1", "glow": 0.6 } },
+    "roll-out": { "model": "arch-roll-out", "words": { "color": "#22d4f0", "under": "#f4f4f0", "glow": 1 } },
+    "race-start": { "model": "arch-race-start" },
+    "finish": { "model": "arch-finish" },
+    "flamme-rouge": { "model": "arch-flamme-rouge", "words": { "color": "#f6f5f1", "glow": 0.4 } },
+    "king-of-the-hill": { "model": "arch-king-of-the-hill", "words": { "color": "#c81e35", "glow": 0.4 } },
+    "sprint": { "model": "arch-sprint", "words": { "color": "#f6f5f1", "glow": 0.4 } }
+  },
+  "livery": {
+    "figures": "figure",
+    "distance": { "model": "distance-pylon", "out": 2.5, "number": [-0.32, 1.35, 0.74, 0.95], "unit": [-0.32, 0.85, 0.74, 0.3], "face": 0.168 },
+    "road": { "model": "road-stripes", "number": [-2.7, 4.7, 2.5, 4.8], "unit": [-2.7, 2, 2.1, 2.2], "digit": 1.25 },
+    "flash": { "model": "road-flash", "number": [-2.7, 4.7, 2.5, 4.8], "unit": [-2.7, 2, 2.1, 2.2], "digit": 1.25 },
+    "banners": 260,
+    "streets": { "every": 1250, "length": 220 },
+    "bends": { "left": "bend-board-left", "right": "bend-board-right", "radius": 100, "turn": 16, "every": 8, "most": 6, "out": 1.9 }
+  },
+  "bunting": "bunting",
+  "warning": "warning-sign"
+}

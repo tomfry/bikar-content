@@ -1,0 +1,19 @@
+# rider-torso.distant: 12 triangles. The Blocklands' rider: the jersey and shorts.
+# Made by tools/people.py (The Blocklands' people and animals): change it there.
+o body
+v 0.25 1.3124 -0.4207 1 1 1
+v 0.25 0.9603 0.2415 1 1 1
+v -0.25 0.9603 0.2415 1 1 1
+v -0.25 1.3124 -0.4207 1 1 1
+v -0.25 1.5331 -0.3033 1 1 1
+v -0.25 1.181 0.3589 1 1 1
+v 0.25 1.181 0.3589 1 1 1
+v 0.25 1.5331 -0.3033 1 1 1
+usemtl kit
+f 1 2 3 4
+f 5 6 7 8
+f 8 7 2 1
+f 4 3 6 5
+f 4 5 8 1
+usemtl shorts
+f 6 3 2 7

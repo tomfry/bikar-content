@@ -1,0 +1,1122 @@
+{
+ "movers": [
+  {
+   "name": "cloud-1",
+   "model": "cloud-long",
+   "height": {
+    "clear": 221,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -2571,
+     875
+    ],
+    "reach": [
+     495,
+     90
+    ],
+    "rise": 2,
+    "periods": [
+     2321,
+     900,
+     1721
+    ],
+    "phases": [
+     0.971,
+     0,
+     0.243
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-2",
+   "model": "cloud",
+   "height": {
+    "clear": 218,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     2271,
+     -5180
+    ],
+    "reach": [
+     418,
+     64
+    ],
+    "rise": 2,
+    "periods": [
+     2158,
+     900,
+     1895
+    ],
+    "phases": [
+     0.818,
+     0,
+     0.812
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-3",
+   "model": "cloud",
+   "height": {
+    "clear": 219,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     2293,
+     -4111
+    ],
+    "reach": [
+     268,
+     62
+    ],
+    "rise": 2,
+    "periods": [
+     1945,
+     900,
+     2443
+    ],
+    "phases": [
+     0.449,
+     0,
+     0.194
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-4",
+   "model": "cloud-long",
+   "height": {
+    "clear": 226,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -3059,
+     572
+    ],
+    "reach": [
+     272,
+     139
+    ],
+    "rise": 2,
+    "periods": [
+     2448,
+     900,
+     1638
+    ],
+    "phases": [
+     0.072,
+     0,
+     0.165
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-5",
+   "model": "cloud",
+   "height": {
+    "clear": 208,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -5251,
+     -2116
+    ],
+    "reach": [
+     456,
+     73
+    ],
+    "rise": 2,
+    "periods": [
+     1807,
+     900,
+     2472
+    ],
+    "phases": [
+     0.707,
+     0,
+     0.108
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-6",
+   "model": "cloud",
+   "height": {
+    "clear": 226,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     2238,
+     456
+    ],
+    "reach": [
+     417,
+     133
+    ],
+    "rise": 2,
+    "periods": [
+     2219,
+     900,
+     1886
+    ],
+    "phases": [
+     0.527,
+     0,
+     0.419
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-7",
+   "model": "cloud-long",
+   "height": {
+    "clear": 199,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -393,
+     1691
+    ],
+    "reach": [
+     462,
+     108
+    ],
+    "rise": 2,
+    "periods": [
+     2290,
+     900,
+     1669
+    ],
+    "phases": [
+     0.463,
+     0,
+     0.107
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-8",
+   "model": "cloud",
+   "height": {
+    "clear": 209,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -848,
+     -4117
+    ],
+    "reach": [
+     405,
+     93
+    ],
+    "rise": 2,
+    "periods": [
+     2377,
+     900,
+     1631
+    ],
+    "phases": [
+     0.947,
+     0,
+     0.596
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-9",
+   "model": "cloud",
+   "height": {
+    "clear": 199,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -1245,
+     -2526
+    ],
+    "reach": [
+     425,
+     97
+    ],
+    "rise": 2,
+    "periods": [
+     2129,
+     900,
+     1943
+    ],
+    "phases": [
+     0.358,
+     0,
+     0.317
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-10",
+   "model": "cloud-long",
+   "height": {
+    "clear": 205,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -4588,
+     -4904
+    ],
+    "reach": [
+     456,
+     127
+    ],
+    "rise": 2,
+    "periods": [
+     2015,
+     900,
+     2285
+    ],
+    "phases": [
+     0.604,
+     0,
+     0.134
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-11",
+   "model": "cloud",
+   "height": {
+    "clear": 224,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     1892,
+     -1152
+    ],
+    "reach": [
+     384,
+     130
+    ],
+    "rise": 2,
+    "periods": [
+     2374,
+     900,
+     2530
+    ],
+    "phases": [
+     0.433,
+     0,
+     0.749
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-12",
+   "model": "cloud",
+   "height": {
+    "clear": 223,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -2904,
+     -4091
+    ],
+    "reach": [
+     333,
+     121
+    ],
+    "rise": 2,
+    "periods": [
+     2522,
+     900,
+     2114
+    ],
+    "phases": [
+     0.79,
+     0,
+     0.394
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-13",
+   "model": "cloud-long",
+   "height": {
+    "clear": 216,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     2099,
+     -1577
+    ],
+    "reach": [
+     286,
+     71
+    ],
+    "rise": 2,
+    "periods": [
+     2892,
+     900,
+     2400
+    ],
+    "phases": [
+     0.388,
+     0,
+     0.61
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-14",
+   "model": "cloud",
+   "height": {
+    "clear": 204,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -1666,
+     -5688
+    ],
+    "reach": [
+     409,
+     76
+    ],
+    "rise": 2,
+    "periods": [
+     2738,
+     900,
+     2499
+    ],
+    "phases": [
+     0.415,
+     0,
+     0.343
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-15",
+   "model": "cloud",
+   "height": {
+    "clear": 202,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     763,
+     -2930
+    ],
+    "reach": [
+     364,
+     100
+    ],
+    "rise": 2,
+    "periods": [
+     2080,
+     900,
+     1943
+    ],
+    "phases": [
+     0.575,
+     0,
+     0.755
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-16",
+   "model": "cloud-long",
+   "height": {
+    "clear": 206,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     125,
+     -3347
+    ],
+    "reach": [
+     379,
+     100
+    ],
+    "rise": 2,
+    "periods": [
+     2349,
+     900,
+     2288
+    ],
+    "phases": [
+     0.86,
+     0,
+     0.058
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-17",
+   "model": "cloud",
+   "height": {
+    "clear": 220,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     2206,
+     -1879
+    ],
+    "reach": [
+     285,
+     125
+    ],
+    "rise": 2,
+    "periods": [
+     2702,
+     900,
+     2503
+    ],
+    "phases": [
+     0.507,
+     0,
+     0.308
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-18",
+   "model": "cloud",
+   "height": {
+    "clear": 226,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -4266,
+     -5192
+    ],
+    "reach": [
+     375,
+     96
+    ],
+    "rise": 2,
+    "periods": [
+     2961,
+     900,
+     1827
+    ],
+    "phases": [
+     0.989,
+     0,
+     0.919
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-19",
+   "model": "cloud-long",
+   "height": {
+    "clear": 213,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -351,
+     -5851
+    ],
+    "reach": [
+     517,
+     78
+    ],
+    "rise": 2,
+    "periods": [
+     1854,
+     900,
+     1714
+    ],
+    "phases": [
+     0.516,
+     0,
+     0.613
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-20",
+   "model": "cloud",
+   "height": {
+    "clear": 221,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -3508,
+     -3360
+    ],
+    "reach": [
+     415,
+     133
+    ],
+    "rise": 2,
+    "periods": [
+     2467,
+     900,
+     1864
+    ],
+    "phases": [
+     0.572,
+     0,
+     0.603
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-21",
+   "model": "cloud",
+   "height": {
+    "clear": 201,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -4456,
+     -369
+    ],
+    "reach": [
+     425,
+     100
+    ],
+    "rise": 2,
+    "periods": [
+     2666,
+     900,
+     2457
+    ],
+    "phases": [
+     0.319,
+     0,
+     0.986
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-22",
+   "model": "cloud-long",
+   "height": {
+    "clear": 227,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -1790,
+     -871
+    ],
+    "reach": [
+     286,
+     66
+    ],
+    "rise": 2,
+    "periods": [
+     2157,
+     900,
+     2145
+    ],
+    "phases": [
+     0.424,
+     0,
+     0.172
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-23",
+   "model": "cloud",
+   "height": {
+    "clear": 213,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -4207,
+     -681
+    ],
+    "reach": [
+     350,
+     75
+    ],
+    "rise": 2,
+    "periods": [
+     2011,
+     900,
+     2556
+    ],
+    "phases": [
+     0.811,
+     0,
+     0.455
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-24",
+   "model": "cloud",
+   "height": {
+    "clear": 196,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     2278,
+     -3394
+    ],
+    "reach": [
+     447,
+     125
+    ],
+    "rise": 2,
+    "periods": [
+     2545,
+     900,
+     1925
+    ],
+    "phases": [
+     0.88,
+     0,
+     0.696
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-25",
+   "model": "cloud-long",
+   "height": {
+    "clear": 194,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -2919,
+     -3488
+    ],
+    "reach": [
+     402,
+     80
+    ],
+    "rise": 2,
+    "periods": [
+     1879,
+     900,
+     2148
+    ],
+    "phases": [
+     0.68,
+     0,
+     0.887
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-26",
+   "model": "cloud",
+   "height": {
+    "clear": 214,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -3510,
+     -3812
+    ],
+    "reach": [
+     490,
+     67
+    ],
+    "rise": 2,
+    "periods": [
+     2059,
+     900,
+     1726
+    ],
+    "phases": [
+     0.711,
+     0,
+     0.395
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-27",
+   "model": "cloud",
+   "height": {
+    "clear": 208,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     443,
+     -3181
+    ],
+    "reach": [
+     353,
+     67
+    ],
+    "rise": 2,
+    "periods": [
+     1833,
+     900,
+     1774
+    ],
+    "phases": [
+     0.554,
+     0,
+     0.508
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-28",
+   "model": "cloud-long",
+   "height": {
+    "clear": 226,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     287,
+     -693
+    ],
+    "reach": [
+     325,
+     83
+    ],
+    "rise": 2,
+    "periods": [
+     2171,
+     900,
+     2568
+    ],
+    "phases": [
+     0.618,
+     0,
+     0.832
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-29",
+   "model": "cloud",
+   "height": {
+    "clear": 222,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     1891,
+     -2407
+    ],
+    "reach": [
+     366,
+     127
+    ],
+    "rise": 2,
+    "periods": [
+     2285,
+     900,
+     2092
+    ],
+    "phases": [
+     0.225,
+     0,
+     0.305
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-30",
+   "model": "cloud",
+   "height": {
+    "clear": 199,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -1702,
+     -828
+    ],
+    "reach": [
+     409,
+     92
+    ],
+    "rise": 2,
+    "periods": [
+     1808,
+     900,
+     2198
+    ],
+    "phases": [
+     0.256,
+     0,
+     0.751
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-31",
+   "model": "cloud-long",
+   "height": {
+    "clear": 203,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     363,
+     1746
+    ],
+    "reach": [
+     338,
+     135
+    ],
+    "rise": 2,
+    "periods": [
+     2694,
+     900,
+     2435
+    ],
+    "phases": [
+     0.34,
+     0,
+     0.218
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-32",
+   "model": "cloud",
+   "height": {
+    "clear": 226,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -5560,
+     -3642
+    ],
+    "reach": [
+     283,
+     71
+    ],
+    "rise": 2,
+    "periods": [
+     1848,
+     900,
+     1840
+    ],
+    "phases": [
+     0.373,
+     0,
+     0.61
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-33",
+   "model": "cloud",
+   "height": {
+    "clear": 199,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -492,
+     -4763
+    ],
+    "reach": [
+     265,
+     131
+    ],
+    "rise": 2,
+    "periods": [
+     2995,
+     900,
+     2074
+    ],
+    "phases": [
+     0.812,
+     0,
+     0.137
+    ]
+   },
+   "facing": 90
+  },
+  {
+   "name": "cloud-34",
+   "model": "cloud-long",
+   "height": {
+    "clear": 214,
+    "least": 230
+   },
+   "drift": {
+    "centre": [
+     -3810,
+     1928
+    ],
+    "reach": [
+     338,
+     88
+    ],
+    "rise": 2,
+    "periods": [
+     2219,
+     900,
+     2493
+    ],
+    "phases": [
+     0.028,
+     0,
+     0.737
+    ]
+   },
+   "facing": 90
+  }
+ ],
+ "moving": [
+  {
+   "model": "animal-cow",
+   "graze": {
+    "radius": 5,
+    "pace": 0.4,
+    "pause": [
+     10,
+     40
+    ],
+    "dip": 50
+   }
+  },
+  {
+   "model": "animal-sheep",
+   "graze": {
+    "radius": 4,
+    "pace": 0.35,
+    "pause": [
+     8,
+     30
+    ],
+    "dip": 45
+   }
+  },
+  {
+   "model": "animal-pig",
+   "graze": {
+    "radius": 2,
+    "pace": 0.3,
+    "pause": [
+     6,
+     20
+    ],
+    "dip": 35
+   }
+  },
+  {
+   "model": "animal-hen",
+   "graze": {
+    "radius": 1.5,
+    "pace": 0.3,
+    "pause": [
+     2,
+     8
+    ],
+    "dip": 60
+   }
+  },
+  {
+   "model": "animal-deer",
+   "graze": {
+    "radius": 4,
+    "pace": 0.5,
+    "pause": [
+     8,
+     25
+    ],
+    "dip": 55
+   }
+  },
+  {
+   "model": "animal-doe",
+   "graze": {
+    "radius": 4,
+    "pace": 0.5,
+    "pause": [
+     8,
+     25
+    ],
+    "dip": 55
+   }
+  },
+  {
+   "model": "animal-boar",
+   "graze": {
+    "radius": 3,
+    "pace": 0.4,
+    "pause": [
+     6,
+     18
+    ],
+    "dip": 40
+   }
+  },
+  {
+   "model": "animal-rabbit",
+   "graze": {
+    "radius": 1.5,
+    "pace": 0.6,
+    "pause": [
+     4,
+     14
+    ],
+    "dip": 30
+   }
+  }
+ ]
+}

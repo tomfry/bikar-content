@@ -1,0 +1,6 @@
+{ "pieces": [
+    {"model": "base:lavender-rows", "at": [-2.8, -3.0]},
+    {"model": "base:lavender-rows", "at": [-2.8, 3.0]},
+    {"model": "base:lavender-rows", "at": [2.4, -3.0], "yaw": 180},
+    {"model": "base:lavender-rows", "at": [2.4, 3.0], "yaw": 180}
+] }

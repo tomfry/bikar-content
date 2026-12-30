@@ -1,0 +1,100 @@
+{
+  "styles": {
+    "mendip": {
+      "walls": [
+        {
+          "material": "rubble",
+          "colours": [
+            "#b8ab94",
+            "#a89c88",
+            "#c0b196",
+            "#9c9484"
+          ]
+        }
+      ],
+      "odd": [
+        {
+          "material": "render",
+          "colours": [
+            "#ece4d4",
+            "#e2d6c0",
+            "#efe9dc"
+          ]
+        },
+        {
+          "material": "brick",
+          "colours": [
+            "#9a5642",
+            "#a8664e"
+          ]
+        }
+      ],
+      "oddChance": 0.35,
+      "roofs": [
+        {
+          "material": "pantile",
+          "colours": [
+            "#a2573c",
+            "#94503a",
+            "#ae6446"
+          ]
+        },
+        {
+          "material": "plain-tile",
+          "colours": [
+            "#7e4a3a",
+            "#8a5442"
+          ]
+        },
+        {
+          "material": "slate",
+          "colours": [
+            "#565a62",
+            "#4e535c"
+          ]
+        }
+      ],
+      "flat": {
+        "material": "screed",
+        "colours": [
+          "#8a8a86"
+        ]
+      },
+      "socle": {
+        "material": "rubble",
+        "colours": [
+          "#8e8676",
+          "#988e7c"
+        ]
+      },
+      "socleChance": 0.6,
+      "trim": [
+        "#f2f0ea",
+        "#e8e2d4"
+      ],
+      "surrounds": true,
+      "forms": [
+        "gable",
+        "gable",
+        "gable",
+        "hip"
+      ],
+      "pitch": [
+        0.75,
+        0.95
+      ],
+      "eaves": 0.3,
+      "chimney": {
+        "material": "brick",
+        "colours": [
+          "#94503c",
+          "#a05a44"
+        ]
+      },
+      "roof": "steep"
+    }
+  },
+  "styleOf": {
+    "otherwise": "mendip"
+  }
+}

@@ -1,0 +1,11 @@
+{ "pieces": [
+    {"model": "base:goat-grazing", "at": [-1.32, 6.962], "yaw": 148.0, "scale": 0.93},
+    {"model": "base:goat-grazing", "at": [-6.245, -2.663], "yaw": 210.1, "scale": 0.95},
+    {"model": "base:goat-grazing", "at": [-4.469, -0.505], "yaw": 256.0, "scale": 0.99},
+    {"model": "base:goat-grazing", "from": "spectacular", "at": [3.884, 3.229], "yaw": 260.6, "scale": 1.07},
+    {"model": "base:goat", "at": [0.297, -1.566], "yaw": 122.9, "scale": 1.06},
+    {"model": "base:goat-grazing", "from": "spectacular", "at": [-3.892, 5.205], "yaw": 267.8, "scale": 1.03},
+    {"model": "base:boulder", "at": [5.023, -6.093], "yaw": 336.1, "scale": 0.88},
+    {"model": "base:boulder", "at": [2.888, 2.501], "yaw": 159.0, "scale": 0.97},
+    {"model": "base:boulder", "at": [-3.736, 9.59], "yaw": 332.7, "scale": 0.96}
+] }

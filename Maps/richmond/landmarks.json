@@ -1,0 +1,11 @@
+{
+  "landmarks": {
+    "deer": { "herd": "deer", "footprint": [[0, 0, 0.5, 0.5]] },
+    "parkGate": { "model": "london:a-richmond-park-gate", "footprint": [[0, 0, 8, 1]],
+      "fitted": {"richmond": ["a-richmond-park-gate--richmond-1", "a-richmond-park-gate--richmond-2", "a-richmond-park-gate--richmond-3", "a-richmond-park-gate--richmond-4"]} },
+    "richmondGate": { "model": "london:richmond-gate", "footprint": [[0, 0, 10, 1]],
+      "fitted": {"richmond": ["richmond-gate--richmond"]} }
+  },
+  "avenue": { "from": "admiraltyArch", "to": "buckinghamPalace", "start": 22, "end": 45 },
+  "heights": { "cap": 30, "share": 0.12, "cluster": [95, 520], "skyscraper": [32, 150] }
+}

@@ -1,0 +1,12 @@
+{
+ "pieces": [
+  {
+   "model": "base:roadhouse",
+   "at": [
+    0,
+    0
+   ],
+   "flat": true
+  }
+ ]
+}

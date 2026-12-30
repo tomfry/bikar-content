@@ -1,0 +1,457 @@
+{
+  "time": "night",
+  "weather": "clear",
+  "pixelArt": true,
+  "sky": {
+    "zenith": "#6a0806",
+    "horizon": "#e8301a",
+    "stars": false,
+    "texture": "hell-skyline.png",
+    "height": 45
+  },
+  "sun": {
+    "color": "#ffb878",
+    "strength": 0.95,
+    "height": 28,
+    "from": 200
+  },
+  "ambient": {
+    "color": "#c8907a",
+    "strength": 0.9
+  },
+  "fog": {
+    "color": "#b03018",
+    "near": 220,
+    "far": 1700
+  },
+  "ground": {
+    "color": "#ffffff",
+    "texture": "cracked-earth.png",
+    "tile": 10
+  },
+  "road": {
+    "color": "#ffffff",
+    "edge": "#ff4a14",
+    "lines": "#d0401c",
+    "texture": "hell-road.png",
+    "tile": 5
+  },
+  "water": {
+    "color": "#ff5a00",
+    "glow": 1.6,
+    "flow": 0.3
+  },
+  "music": "dark",
+  "youWear": "trooper-olive",
+  "zones": [
+    {
+      "route": "inferno-run",
+      "from": 0.905,
+      "to": 0.3,
+      "blend": 6,
+      "gate": {
+        "at": "both",
+        "color": "#ff5a1c",
+        "accent": "#ffc040",
+        "radius": 6,
+        "flash": 0.8
+      },
+      "sky": {
+        "zenith": "#34323a",
+        "horizon": "#d2aa6a",
+        "stars": false,
+        "texture": "crag-skyline.png",
+        "height": 45
+      },
+      "sun": {
+        "color": "#ffc890",
+        "strength": 0.85,
+        "height": 12,
+        "from": 250
+      },
+      "ambient": {
+        "color": "#a09080",
+        "strength": 0.95
+      },
+      "fog": {
+        "color": "#a68c64",
+        "near": 200,
+        "far": 1600
+      },
+      "ground": {
+        "color": "#ffffff",
+        "texture": "dust.png",
+        "tile": 12
+      },
+      "road": {
+        "color": "#ffffff",
+        "edge": "#d8b040",
+        "lines": "#d8a830",
+        "texture": "concrete.png",
+        "tile": 6
+      },
+      "water": {
+        "color": "#46e830",
+        "glow": 0.9
+      },
+      "music": "driving"
+    },
+    {
+      "route": "reactor-ring",
+      "from": 0,
+      "to": 1,
+      "blend": 0,
+      "sky": {
+        "zenith": "#34323a",
+        "horizon": "#d2aa6a",
+        "stars": false,
+        "texture": "crag-skyline.png",
+        "height": 45
+      },
+      "sun": {
+        "color": "#ffc890",
+        "strength": 0.85,
+        "height": 12,
+        "from": 250
+      },
+      "ambient": {
+        "color": "#a09080",
+        "strength": 0.95
+      },
+      "fog": {
+        "color": "#a68c64",
+        "near": 200,
+        "far": 1600
+      },
+      "ground": {
+        "color": "#ffffff",
+        "texture": "dust.png",
+        "tile": 12
+      },
+      "road": {
+        "color": "#ffffff",
+        "edge": "#d8b040",
+        "lines": "#d8a830",
+        "texture": "concrete.png",
+        "tile": 6
+      },
+      "water": {
+        "color": "#46e830",
+        "glow": 0.9
+      },
+      "music": "driving"
+    },
+    {
+      "route": "inferno-run",
+      "from": 0.036,
+      "to": 0.136,
+      "blend": 12,
+      "indoors": {
+        "light": "#aeb8c0",
+        "strength": 0.8,
+        "lamps": "#dfe8ff",
+        "ceiling": 7,
+        "width": 14,
+        "clear": 30
+      },
+      "fog": {
+        "color": "#0a0c0e",
+        "near": 30,
+        "far": 220
+      },
+      "road": {
+        "texture": "floor-plate.png",
+        "tile": 4,
+        "color": "#ffffff",
+        "edge": "#f0c020",
+        "lines": "#ffb040"
+      }
+    },
+    {
+      "route": "inferno-run",
+      "from": 0.07,
+      "to": 0.105,
+      "blend": 12,
+      "indoors": {
+        "light": "#a8c4b8",
+        "strength": 0.8,
+        "lamps": "#dfe8ff",
+        "ceiling": 8.5,
+        "width": 18,
+        "clear": 30
+      }
+    },
+    {
+      "route": "inferno-run",
+      "from": 0.21,
+      "to": 0.3,
+      "blend": 12,
+      "indoors": {
+        "light": "#aeb8c0",
+        "strength": 0.8,
+        "lamps": "#dfe8ff",
+        "ceiling": 7,
+        "width": 14,
+        "clear": 30
+      },
+      "fog": {
+        "color": "#0a0c0e",
+        "near": 30,
+        "far": 220
+      },
+      "road": {
+        "texture": "floor-plate.png",
+        "tile": 4,
+        "color": "#ffffff",
+        "edge": "#f0c020",
+        "lines": "#ffb040"
+      }
+    },
+    {
+      "route": "inferno-run",
+      "from": 0.215,
+      "to": 0.262,
+      "blend": 12,
+      "indoors": {
+        "light": "#9cc8a0",
+        "strength": 0.8,
+        "lamps": "#e0ffe0",
+        "ceiling": 11,
+        "width": 32,
+        "clear": 30
+      },
+      "fog": {
+        "color": "#08180a",
+        "near": 40,
+        "far": 260
+      },
+      "road": {
+        "texture": "grating.png",
+        "tile": 4,
+        "color": "#ffffff",
+        "edge": "#f0c020",
+        "lines": "#ffb040"
+      }
+    },
+    {
+      "route": "inferno-run",
+      "from": 0.285,
+      "to": 0.3,
+      "blend": 10,
+      "indoors": {
+        "light": "#d09878",
+        "strength": 0.8,
+        "lamps": "#ffd0a8",
+        "ceiling": 14,
+        "width": 24,
+        "clear": 30
+      },
+      "fog": {
+        "color": "#1c0a06",
+        "near": 40,
+        "far": 240
+      }
+    },
+    {
+      "route": "inferno-run",
+      "from": 0.909,
+      "to": 0.965,
+      "blend": 12,
+      "indoors": {
+        "light": "#aeb8c0",
+        "strength": 0.8,
+        "lamps": "#dfe8ff",
+        "ceiling": 7,
+        "width": 14,
+        "clear": 30
+      },
+      "fog": {
+        "color": "#0a0c0e",
+        "near": 30,
+        "far": 220
+      },
+      "road": {
+        "texture": "floor-plate.png",
+        "tile": 4,
+        "color": "#ffffff",
+        "edge": "#f0c020",
+        "lines": "#ffb040"
+      }
+    },
+    {
+      "route": "reactor-ring",
+      "from": 0.672,
+      "to": 0.805,
+      "blend": 12,
+      "indoors": {
+        "light": "#aeb8c0",
+        "strength": 0.8,
+        "lamps": "#dfe8ff",
+        "ceiling": 12,
+        "width": 26,
+        "clear": 30
+      },
+      "fog": {
+        "color": "#0a0c0e",
+        "near": 30,
+        "far": 220
+      },
+      "road": {
+        "texture": "floor-plate.png",
+        "tile": 4,
+        "color": "#ffffff",
+        "edge": "#f0c020",
+        "lines": "#ffb040"
+      }
+    },
+    {
+      "route": "ashfall-ascent",
+      "from": 0.8895,
+      "to": 0.0746,
+      "blend": 6,
+      "gate": {
+        "at": "both",
+        "color": "#ff5a1c",
+        "accent": "#ffc040",
+        "radius": 6,
+        "flash": 0.8
+      },
+      "sky": {
+        "zenith": "#34323a",
+        "horizon": "#d2aa6a",
+        "stars": false,
+        "texture": "crag-skyline.png",
+        "height": 45
+      },
+      "sun": {
+        "color": "#ffc890",
+        "strength": 0.85,
+        "height": 12,
+        "from": 250
+      },
+      "ambient": {
+        "color": "#a09080",
+        "strength": 0.95
+      },
+      "fog": {
+        "color": "#a68c64",
+        "near": 200,
+        "far": 1600
+      },
+      "ground": {
+        "color": "#ffffff",
+        "texture": "dust.png",
+        "tile": 12
+      },
+      "road": {
+        "color": "#ffffff",
+        "edge": "#d8b040",
+        "lines": "#d8a830",
+        "texture": "concrete.png",
+        "tile": 6
+      },
+      "water": {
+        "color": "#46e830",
+        "glow": 0.9
+      },
+      "music": "driving"
+    },
+    {
+      "route": "ashfall-ascent",
+      "from": 0.0143,
+      "to": 0.066,
+      "blend": 12,
+      "indoors": {
+        "light": "#aeb8c0",
+        "strength": 0.8,
+        "lamps": "#dfe8ff",
+        "ceiling": 12,
+        "width": 26,
+        "clear": 30
+      },
+      "fog": {
+        "color": "#0a0c0e",
+        "near": 30,
+        "far": 220
+      },
+      "road": {
+        "texture": "floor-plate.png",
+        "tile": 4,
+        "color": "#ffffff",
+        "edge": "#f0c020",
+        "lines": "#ffb040"
+      }
+    },
+    {
+      "route": "ashfall-ascent",
+      "from": 0.5509,
+      "to": 0.5968,
+      "blend": 12,
+      "indoors": {
+        "light": "#d07040",
+        "strength": 0.85,
+        "lamps": "#ffb070",
+        "ceiling": 12,
+        "width": 19,
+        "clear": 30
+      },
+      "fog": {
+        "color": "#2a0a04",
+        "near": 30,
+        "far": 200
+      }
+    },
+    {
+      "route": "ashfall-ascent",
+      "from": 0.6083,
+      "to": 0.8436,
+      "blend": 6,
+      "gate": {
+        "at": "both",
+        "color": "#d8d0c8",
+        "accent": "#ff8030",
+        "radius": 6,
+        "flash": 0.7
+      },
+      "sky": {
+        "zenith": "#241c1a",
+        "horizon": "#d06028",
+        "stars": false,
+        "texture": "ash-skyline.png",
+        "height": 45
+      },
+      "sun": {
+        "color": "#ffa060",
+        "strength": 0.75,
+        "height": 15,
+        "from": 240
+      },
+      "ambient": {
+        "color": "#a89080",
+        "strength": 0.9
+      },
+      "fog": {
+        "color": "#8a6650",
+        "near": 200,
+        "far": 1500
+      },
+      "ground": {
+        "color": "#ffffff",
+        "texture": "ash.png",
+        "tile": 12
+      },
+      "road": {
+        "color": "#ffffff",
+        "edge": "#ff6a20",
+        "lines": "#ff8030",
+        "texture": "obsidian-road.png",
+        "tile": 5
+      },
+      "water": {
+        "color": "#ff5a00",
+        "glow": 1.6
+      },
+      "music": "dark"
+    }
+  ]
+}

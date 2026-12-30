@@ -1,0 +1,5 @@
+{ "pieces": [
+    { "model": "base:scene-ibex-rocks-snow", "at": [0, 0] },
+    { "model": "base:ibex", "at": [0, 0], "yaw": 109.476, "scale": 1.1, "lift": 2.4128 },
+    { "model": "base:ibex", "at": [1.6, -2.6], "yaw": -90.655, "scale": 0.95, "lift": 1.4643 }
+] }

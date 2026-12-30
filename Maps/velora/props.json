@@ -1,0 +1,641 @@
+{
+  "props": [
+    {"model": "base:barn-sunset", "at": [-3058, 1524], "yaw": 338, "clear": 16},
+    {"model": "base:barn-sunset", "at": [2989, 960], "yaw": 14, "clear": 16},
+    {"model": "base:barn-sunset", "at": [-596, -1964], "yaw": 74, "clear": 16},
+    {"model": "base:sunset-mast", "at": [-401, 91], "yaw": 308, "scale": 1.6, "clear": 12},
+    {"model": "base:sunset-mast", "at": [-4172, 240], "yaw": 241, "scale": 1.8, "clear": 12},
+    {"model": "base:sunset-mast", "at": [1382, 1055], "yaw": 41, "scale": 1.8, "clear": 12},
+    {"model": "jezero-relay", "at": [1200, -6100], "yaw": 200, "scale": 1.2, "clear": 34},
+    {"model": "jezero-launcher", "at": [100, -7200], "yaw": 60, "scale": 1.2, "clear": 80},
+    {"model": "jezero-sunwheel", "at": [270, -7628], "yaw": 158, "scale": 1, "clear": 18},
+    {"model": "jezero-sunwheel", "at": [-1172, -8700], "yaw": 200, "scale": 1, "clear": 18},
+    {"model": "jezero-needles", "at": [-100, -8000], "yaw": 30, "scale": 1.5, "clear": 50},
+    {"model": "jezero-bluff", "at": [345, -7447], "yaw": 254, "scale": 1, "clear": 38},
+    {"model": "neon-half-sun", "along": {"route": "neon", "from": 0.03, "to": 0.97, "every": 180, "side": "both", "offset": 12.5}, "yaw": 180},
+    {"model": "neon-wedges", "along": {"route": "neon", "from": 0.04, "to": 0.95, "every": 180, "side": "both", "offset": 14}, "yaw": 90},
+    {"model": "neon-chevrons", "along": {"route": "neon", "from": 0.05, "to": 0.94, "every": 180, "side": "both", "offset": 9.5}},
+    {"model": "jezero-relay", "at": [-900, -8000], "yaw": 70, "scale": 1.4, "clear": 34},
+    {"model": "jezero-launcher", "at": [300, -9700], "yaw": 20, "scale": 1.2, "clear": 80},
+    {"model": "jezero-needles", "at": [2600, -8600], "yaw": 120, "scale": 1.3, "clear": 44},
+    {"model": "jezero-relay", "at": [3700, -8200], "yaw": 330, "scale": 1.3, "clear": 34},
+    {
+      "model": "jezero-habs",
+      "at": [
+        3905,
+        -6455
+      ],
+      "yaw": 250,
+      "clear": 22
+    },
+    {
+      "model": "jezero-greenhouse",
+      "at": [
+        3975,
+        -6385
+      ],
+      "yaw": 250,
+      "clear": 26
+    },
+    {
+      "model": "jezero-domes",
+      "at": [
+        3850,
+        -6262
+      ],
+      "yaw": 250,
+      "clear": 22
+    },
+    {
+      "model": "jezero-tanks",
+      "at": [
+        3700,
+        -6470
+      ],
+      "yaw": 250,
+      "clear": 14
+    },
+    {
+      "model": "jezero-tower",
+      "at": [
+        3790,
+        -6505
+      ],
+      "yaw": 0,
+      "clear": 8
+    },
+    {
+      "model": "jezero-pad",
+      "at": [
+        4070,
+        -6450
+      ],
+      "yaw": 0,
+      "clear": 30
+    },
+    {
+      "model": "jezero-hangar",
+      "at": [
+        3765,
+        -6282
+      ],
+      "yaw": 231,
+      "clear": 22
+    },
+    {
+      "model": "mars-buggy",
+      "at": [
+        3753.5,
+        -6266.9
+      ],
+      "yaw": 76
+    },
+    {
+      "model": "mars-buggy",
+      "at": [
+        3746.2,
+        -6271.9
+      ],
+      "yaw": 36
+    },
+    {
+      "model": "base:cypress",
+      "at": [
+        562.5,
+        -1135.4
+      ],
+      "yaw": 37,
+      "scale": 1
+    },
+    {
+      "model": "base:cypress",
+      "at": [
+        548.9,
+        -1199.7
+      ],
+      "yaw": 109,
+      "scale": 1.07
+    },
+    {
+      "model": "base:cypress",
+      "at": [
+        531.7,
+        -1205.6
+      ],
+      "yaw": 46,
+      "scale": 0.82
+    },
+    {
+      "model": "base:cypress",
+      "at": [
+        505.3,
+        -1112.5
+      ],
+      "yaw": 114,
+      "scale": 0.97
+    },
+    {
+      "model": "base:cypress",
+      "at": [
+        482.1,
+        -1121.4
+      ],
+      "yaw": 299,
+      "scale": 0.82
+    },
+    {
+      "model": "base:cypress",
+      "at": [
+        553.7,
+        -1112.3
+      ],
+      "yaw": 68,
+      "scale": 0.81
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        564.5,
+        -1145.4
+      ],
+      "yaw": 157,
+      "scale": 0.98
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        499.8,
+        -1105.8
+      ],
+      "yaw": 292,
+      "scale": 0.97
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        537.2,
+        -1200.3
+      ],
+      "yaw": 218,
+      "scale": 1.38
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        532.6,
+        -1099.3
+      ],
+      "yaw": 127,
+      "scale": 1.15
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        474.9,
+        -1141.7
+      ],
+      "yaw": 268,
+      "scale": 1.3
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        521.5,
+        -1107.6
+      ],
+      "yaw": 311,
+      "scale": 1.21
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        514.4,
+        -1201.8
+      ],
+      "yaw": 175,
+      "scale": 1.19
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        562.1,
+        -1186.5
+      ],
+      "yaw": 342,
+      "scale": 0.93
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        521.2,
+        -1100.1
+      ],
+      "yaw": 47,
+      "scale": 0.95
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        502.5,
+        -1205
+      ],
+      "yaw": 31,
+      "scale": 1.36
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        569.4,
+        -1137.3
+      ],
+      "yaw": 228,
+      "scale": 1.38
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        568.7,
+        -1145.9
+      ],
+      "yaw": 11,
+      "scale": 1.37
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        567.3,
+        -1166.3
+      ],
+      "yaw": 203,
+      "scale": 1.42
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        502.2,
+        -1101.4
+      ],
+      "yaw": 281,
+      "scale": 1.47
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        565,
+        -1120
+      ],
+      "yaw": 77,
+      "scale": 1.57
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        483.3,
+        -1132.9
+      ],
+      "yaw": 93,
+      "scale": 1.48
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        563.4,
+        -1153.2
+      ],
+      "yaw": 189,
+      "scale": 1.19
+    },
+    {
+      "model": "base:bush",
+      "at": [
+        489,
+        -1119.1
+      ],
+      "yaw": 263,
+      "scale": 0.99
+    },
+    {"scene": "flower-bank-b", "at": [6376.7, 1076.2], "yaw": 135, "clear": 3},
+    {"scene": "roadster", "at": [6367.0, 1066.0], "yaw": 135, "clear": 5},
+    {"scene": "flower-bank", "at": [6350.6, 1050.2], "yaw": 132.4, "clear": 3},
+    {"scene": "verge-drift", "at": [6384.0, 1080.9], "yaw": 134},
+    {"scene": "verge-drift", "at": [6375.8, 1072.8], "yaw": 314},
+    {"scene": "verge-drift", "at": [6359.7, 1056.7], "yaw": 134},
+    {"scene": "flower-bank-b", "at": [-1890.1, 5659.6], "yaw": 72.4, "clear": 3},
+    {"scene": "fuel-stop", "at": [5212.7, -771.0], "yaw": 243.3, "clear": 24},
+    {"scene": "sunflower-field", "at": [598.0, -322.0], "yaw": -111.4, "clear": 8},
+    {"scene": "wild-flowers", "at": [629.3, -329.0], "yaw": -103.5, "clear": 2},
+    {"scene": "desert-stop", "at": [3913.3, -3197.9], "yaw": 27.5, "clear": 7},
+    {
+      "scene": "deco-rose",
+      "at": [
+        -391.48,
+        4330.72
+      ],
+      "yaw": 183.5,
+      "clear": 9.1
+    },
+    {
+      "model": "night-arcade",
+      "at": [
+        -373.16,
+        4331.77
+      ],
+      "yaw": 183.0,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-lemon",
+      "at": [
+        -355.38,
+        4332.62
+      ],
+      "yaw": 182.3,
+      "clear": 9.1
+    },
+    {
+      "model": "club-marea",
+      "at": [
+        -332.12,
+        4333.38
+      ],
+      "yaw": 181.5,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-lilac",
+      "at": [
+        -309.6,
+        4333.98
+      ],
+      "yaw": 181.6,
+      "clear": 9.1
+    },
+    {
+      "model": "night-cinema",
+      "at": [
+        -286.99,
+        4334.72
+      ],
+      "yaw": 182.1,
+      "clear": 9.1
+    },
+    {
+      "model": "record-shop",
+      "at": [
+        -265.05,
+        4335.49
+      ],
+      "yaw": 181.9,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-aqua",
+      "at": [
+        -247.75,
+        4335.96
+      ],
+      "yaw": 181.2,
+      "clear": 9.1
+    },
+    {
+      "model": "night-diner",
+      "at": [
+        -221.53,
+        4336.26
+      ],
+      "yaw": 180.3,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-peach",
+      "at": [
+        -194.77,
+        4336.19
+      ],
+      "yaw": 179.4,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-rose",
+      "at": [
+        -178.6,
+        4335.95
+      ],
+      "yaw": 178.3,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-sky",
+      "at": [
+        -162.38,
+        4335.33
+      ],
+      "yaw": 177.4,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-lemon",
+      "at": [
+        -145.82,
+        4334.59
+      ],
+      "yaw": 177.7,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-aqua",
+      "at": [
+        -393.53,
+        4363.85
+      ],
+      "yaw": 3.5,
+      "clear": 9.1
+    },
+    {
+      "model": "bar-palma",
+      "at": [
+        -374.91,
+        4364.93
+      ],
+      "yaw": 3.0,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-lilac",
+      "at": [
+        -356.73,
+        4365.79
+      ],
+      "yaw": 2.3,
+      "clear": 9.1
+    },
+    {
+      "model": "hotel-bahia",
+      "at": [
+        -337.04,
+        4366.45
+      ],
+      "yaw": 1.6,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-peach",
+      "at": [
+        -318.01,
+        4366.96
+      ],
+      "yaw": 1.5,
+      "clear": 9.1
+    },
+    {
+      "model": "roller-disco",
+      "at": [
+        -295.66,
+        4367.63
+      ],
+      "yaw": 2.0,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-sky",
+      "at": [
+        -273.17,
+        4368.44
+      ],
+      "yaw": 2.0,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-lemon",
+      "at": [
+        -256.56,
+        4368.96
+      ],
+      "yaw": 1.6,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-rose",
+      "at": [
+        -230.75,
+        4369.4
+      ],
+      "yaw": 0.5,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-aqua",
+      "at": [
+        -214.12,
+        4369.48
+      ],
+      "yaw": 0.0,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-lemon",
+      "at": [
+        -188.41,
+        4369.32
+      ],
+      "yaw": 359.3,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-lilac",
+      "at": [
+        -171.5,
+        4368.93
+      ],
+      "yaw": 357.9,
+      "clear": 9.1
+    },
+    {
+      "scene": "deco-peach",
+      "at": [
+        -154.87,
+        4368.22
+      ],
+      "yaw": 357.4,
+      "clear": 9.1
+    },
+    {
+      "scene": "nightlife",
+      "at": [
+        -260.6,
+        4352.24
+      ],
+      "yaw": 0
+    },
+    {
+      "scene": "hay-meadow",
+      "at": [
+        -4403.9,
+        793.3
+      ],
+      "yaw": 335,
+      "clear": 17
+    },
+    { "model": "climb-names-1", "along": { "route": "geant", "from": 0.077789, "to": 0.078054, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-2", "along": { "route": "geant", "from": 0.114201, "to": 0.114465, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-3", "along": { "route": "geant", "from": 0.150612, "to": 0.151109, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-1", "along": { "route": "geant", "from": 0.166236, "to": 0.166501, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-2", "along": { "route": "geant", "from": 0.196028, "to": 0.196293, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-3", "along": { "route": "geant", "from": 0.225819, "to": 0.226316, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-1", "along": { "route": "geant", "from": 0.255611, "to": 0.255876, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-2", "along": { "route": "geant", "from": 0.285402, "to": 0.285667, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-3", "along": { "route": "geant", "from": 0.315194, "to": 0.315690, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-1", "along": { "route": "geant", "from": 0.344985, "to": 0.345250, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-2", "along": { "route": "geant", "from": 0.374777, "to": 0.375041, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-3", "along": { "route": "geant", "from": 0.404568, "to": 0.405065, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-1", "along": { "route": "geant", "from": 0.434359, "to": 0.434624, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-2", "along": { "route": "geant", "from": 0.465475, "to": 0.465740, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-1", "along": { "route": "summits", "from": 0.071252, "to": 0.071499, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-2", "along": { "route": "summits", "from": 0.105328, "to": 0.105576, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-3", "along": { "route": "summits", "from": 0.139405, "to": 0.139870, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-1", "along": { "route": "summits", "from": 0.173482, "to": 0.173730, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-1", "along": { "route": "tour", "from": 0.256964, "to": 0.257032, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-2", "along": { "route": "tour", "from": 0.267971, "to": 0.268038, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-3", "along": { "route": "tour", "from": 0.278977, "to": 0.279104, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-1", "along": { "route": "tour", "from": 0.289984, "to": 0.290052, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-2", "along": { "route": "tour", "from": 0.300991, "to": 0.301058, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-3", "along": { "route": "tour", "from": 0.311997, "to": 0.312124, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-1", "along": { "route": "tour", "from": 0.323004, "to": 0.323072, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-2", "along": { "route": "tour", "from": 0.334011, "to": 0.334078, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-3", "along": { "route": "tour", "from": 0.345017, "to": 0.345144, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "climb-names-1", "along": { "route": "tour", "from": 0.356024, "to": 0.356092, "offset": 0, "bend": true }, "lift": 0.03 },
+    { "model": "wall-advert-fizzwheel", "at": [-891.51, 3512.82], "yaw": 32.02, "lift": 1.65 },
+    {"model": "night-gate", "at": [-414.45, 4345.79], "yaw": 94.2, "clear": 9.1},
+    {"model": "night-gate", "at": [-128.65, 4350.75], "yaw": 269.7, "clear": 9.1},
+    {"model": "base:supermarket", "at": [2164.2, 75.6], "yaw": 210.8, "clear": 36},
+    {"model": "base:saloon-80s", "at": [2147.35, 74.87], "yaw": 210.8},
+    {"model": "base:coupe-80s", "at": [2156.62, 80.4], "yaw": 30.8},
+    {"model": "base:pickup", "at": [2158.94, 81.78], "yaw": 210.8},
+    {"model": "base:saloon-80s", "at": [2168.22, 87.31], "yaw": 30.8},
+    {"model": "base:convertible-80s", "at": [2172.86, 90.08], "yaw": 210.8},
+    {"model": "base:pickup", "at": [2139.19, 83.28], "yaw": 210.8},
+    {"model": "base:saloon-80s", "at": [2146.15, 87.43], "yaw": 30.8},
+    {"model": "base:coupe-80s", "at": [2160.06, 95.72], "yaw": 210.8},
+    {"model": "base:garage", "at": [-970, 3993.7], "yaw": 82.6, "clear": 17},
+    {"model": "base:garage", "at": [1646.3, 315], "yaw": 0, "clear": 17},
+    {"model": "base:garage", "at": [-1613.4, 3546.5], "yaw": 26.7, "clear": 17},
+    {"model": "base:garage", "at": [4682.4, 3343.4], "yaw": 319.7, "clear": 17},
+    {"model": "base:garage", "at": [-2557.1, 3986.7], "yaw": 26.7, "clear": 17},
+    {"model": "base:garage", "at": [-2498.4, 1122.3], "yaw": 116.4, "clear": 17},
+    {"model": "base:market-stall", "at": [462.9, 2914.83], "yaw": 0.0, "clear": 2.4},
+    {"model": "base:market-stall", "at": [462.9, 2907.83], "yaw": 0.0, "clear": 2.4},
+    {"model": "base:fish-stall", "at": [462.9, 2900.83], "yaw": 0.0, "clear": 2.4},
+    {"model": "base:market-stall", "at": [462.9, 2893.83], "yaw": 0.0, "clear": 2.4},
+    {"model": "base:market-stall", "at": [462.9, 2886.83], "yaw": 0.0, "clear": 2.4},
+    {"model": "base:supermarket", "at": [374, 1451.5], "yaw": 90, "clear": 36},
+    {"model": "base:saloon-80s", "at": [382.0, 1436.65], "yaw": 90},
+    {"model": "base:coupe-80s", "at": [382.0, 1447.45], "yaw": 270},
+    {"model": "base:pickup", "at": [382.0, 1450.15], "yaw": 90},
+    {"model": "base:saloon-80s", "at": [382.0, 1460.95], "yaw": 270},
+    {"model": "base:convertible-80s", "at": [382.0, 1466.35], "yaw": 90},
+    {"model": "base:pickup", "at": [393.4, 1433.95], "yaw": 90},
+    {"model": "base:saloon-80s", "at": [393.4, 1442.05], "yaw": 270},
+    {"model": "base:coupe-80s", "at": [393.4, 1458.25], "yaw": 90},
+    {"scene": "fuel-stop", "at": [1720.4, 1420.4], "yaw": 188.7, "clear": 14}
+  ]
+}

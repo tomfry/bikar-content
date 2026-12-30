@@ -1,0 +1,90 @@
+{
+ "time": "day",
+ "weather": "clear",
+ "pixelArt": true,
+ "sky": {
+  "zenith": "#3a7bff",
+  "horizon": "#9fcbff",
+  "clouds": 0,
+  "stars": false,
+  "texture": "sky-clouds.png",
+  "height": 18
+ },
+ "sun": {
+  "color": "#fff6e0",
+  "strength": 1.05,
+  "height": 46,
+  "from": 150,
+  "square": true
+ },
+ "ambient": {
+  "color": "#dce8ff",
+  "strength": 0.75
+ },
+ "fog": {
+  "color": "#aed4ff",
+  "near": 600,
+  "far": 5200
+ },
+ "ground": {
+  "texture": "turf-top.png",
+  "tile": 4,
+  "blocks": {
+   "size": 4,
+   "side": "earth-turf.png",
+   "own": true,
+   "whole": true,
+   "fields": 0.8,
+   "stone": {
+    "top": "rock-block.png",
+    "steep": 0.5,
+    "deep": 8
+   },
+   "sand": {
+    "top": "sand.png",
+    "above": 3
+   },
+   "snow": {
+    "top": "snow-top.png",
+    "side": "snow-side.png"
+   }
+  }
+ },
+ "road": {
+  "color": "#c2b29a",
+  "edge": "#6e5034",
+  "texture": "road-earth.png",
+  "tile": 8
+ },
+ "water": {
+  "color": "#2468f0",
+  "flow": 0.8
+ },
+ "music": "bright",
+ "plants": {
+  "pine": "cube-spruce",
+  "fir": "cube-spruce",
+  "pine-snow": "cube-spruce",
+  "cypress": "cube-spruce",
+  "broadleaf-tree": "cube-oak",
+  "willow": "cube-oak",
+  "autumn-tree": "cube-oak-big",
+  "birch": "cube-birch",
+  "poplar": "cube-birch",
+  "olive": "cube-berry-bush",
+  "bush": "cube-bush",
+  "fern": "cube-tufts",
+  "reeds": "cube-reeds",
+  "hay-bale": "cube-flowers",
+  "rock": "cube-mossy-rock",
+  "boulder": "cube-rock",
+  "snow-rock": "cube-rock",
+  "mars-rock": "cube-rock",
+  "mars-boulder": "cube-rock",
+  "palm": "none",
+  "cactus": "none",
+  "dead-tree": "none",
+  "deer": "animal-deer"
+ },
+ "youWear": "blocklands-teal"
+}

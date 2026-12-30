@@ -1,0 +1,32 @@
+{
+ "name": "Cobble Crew",
+ "pattern": "checker",
+ "color": "#8e8ea0",
+ "accent": "#d4d4de",
+ "helmet": "#5a5a6c",
+ "shorts": "#33333e",
+ "socks": "#d4d4de",
+ "shoes": "#33333e",
+ "bike": "#4a4a58",
+ "skin": "#c89a72",
+ "jerseyTexture": "jersey-cobble.png",
+ "attach": {
+  "helmet": "rider-head",
+  "torso": "rider-torso",
+  "shoulder-left": "rider-shoulder-left",
+  "shoulder-right": "rider-shoulder-right",
+  "forearm-left": "rider-forearm-left",
+  "forearm-right": "rider-forearm-right",
+  "thigh-left": "rider-thigh-left",
+  "thigh-right": "rider-thigh-right",
+  "shin-left": "rider-shin-left",
+  "shin-right": "rider-shin-right"
+ },
+ "hides": "rider",
+ "gear": {
+  "bike": "block-bike",
+  "wheel": "block-wheel",
+  "crank": "block-crank",
+  "shoe": "block-shoe"
+ }
+}

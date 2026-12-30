@@ -1,0 +1,31 @@
+{
+  "materials": {
+    "a-richmond-park-gate--richmond-1/carved": { "texture": "base:render-rough.png", "project": "box", "normal": "base:render-rough-n.png", "tile": 2.5, "contrast": 0.4 },
+    "a-richmond-park-gate--richmond-1/iron": { "texture": "base:painted-metal.png", "project": "box", "normal": "base:painted-metal-n.png", "tile": 0.7, "contrast": 0.3 },
+    "a-richmond-park-gate--richmond-2/carved": { "texture": "base:render-rough.png", "project": "box", "normal": "base:render-rough-n.png", "tile": 2.5, "contrast": 0.4 },
+    "a-richmond-park-gate--richmond-2/iron": { "texture": "base:painted-metal.png", "project": "box", "normal": "base:painted-metal-n.png", "tile": 0.7, "contrast": 0.3 },
+    "a-richmond-park-gate--richmond-3/carved": { "texture": "base:render-rough.png", "project": "box", "normal": "base:render-rough-n.png", "tile": 2.5, "contrast": 0.4 },
+    "a-richmond-park-gate--richmond-3/iron": { "texture": "base:painted-metal.png", "project": "box", "normal": "base:painted-metal-n.png", "tile": 0.7, "contrast": 0.3 },
+    "a-richmond-park-gate--richmond-4/carved": { "texture": "base:render-rough.png", "project": "box", "normal": "base:render-rough-n.png", "tile": 2.5, "contrast": 0.4 },
+    "a-richmond-park-gate--richmond-4/iron": { "texture": "base:painted-metal.png", "project": "box", "normal": "base:painted-metal-n.png", "tile": 0.7, "contrast": 0.3 },
+    "a-richmond-park-gate/carved": { "texture": "base:render-rough.png", "project": "box", "normal": "base:render-rough-n.png", "tile": 2.5, "contrast": 0.4 },
+    "a-richmond-park-gate/iron": { "texture": "base:painted-metal.png", "project": "box", "normal": "base:painted-metal-n.png", "tile": 0.7, "contrast": 0.3 },
+    "brickwork": { "texture": "base:brick-old.png", "project": "box", "normal": "base:brick-old-n.png", "tile": 2, "contrast": 0.9 },
+    "concrete": { "texture": "base:kerb.png", "project": "box", "normal": "base:kerb-n.png", "tile": 1, "contrast": 0.5 },
+    "lead-roof": { "texture": "base:painted-metal.png", "project": "box", "normal": "base:painted-metal-n.png", "tile": 0.7, "contrast": 0.3 },
+    "painted-iron": { "texture": "base:painted-metal.png", "project": "box", "normal": "base:painted-metal-n.png", "tile": 0.7, "contrast": 0.5 },
+    "plain": {},
+    "plating": { "texture": "base:metal-plates.png", "project": "box", "normal": "base:metal-plates-n.png", "tile": 2.5, "contrast": 0.6 },
+    "portland": { "texture": "base:stone-blocks.png", "project": "box", "normal": "base:stone-blocks-n.png", "tile": 2.4, "contrast": 0.5 },
+    "richmond-gate--richmond/carved": { "texture": "base:render-rough.png", "project": "box", "normal": "base:render-rough-n.png", "tile": 2.5, "contrast": 0.4 },
+    "richmond-gate--richmond/gilt": { "texture": "base:painted-metal.png", "project": "box", "normal": "base:painted-metal-n.png", "tile": 0.7, "contrast": 0.3 },
+    "richmond-gate--richmond/iron": { "texture": "base:painted-metal.png", "project": "box", "normal": "base:painted-metal-n.png", "tile": 0.7, "contrast": 0.3 },
+    "richmond-gate/carved": { "texture": "base:render-rough.png", "project": "box", "normal": "base:render-rough-n.png", "tile": 2.5, "contrast": 0.4 },
+    "richmond-gate/gilt": { "texture": "base:painted-metal.png", "project": "box", "normal": "base:painted-metal-n.png", "tile": 0.7, "contrast": 0.3 },
+    "richmond-gate/iron": { "texture": "base:painted-metal.png", "project": "box", "normal": "base:painted-metal-n.png", "tile": 0.7, "contrast": 0.3 },
+    "rubble": { "texture": "base:stone-wall.png", "project": "box", "normal": "base:stone-wall-n.png", "tile": 3, "contrast": 0.6 },
+    "slate-roof": { "texture": "base:slates.png", "project": "box", "normal": "base:slates-n.png", "tile": 2.4, "contrast": 0.9 },
+    "steelwork": { "texture": "base:painted-metal.png", "project": "box", "normal": "base:painted-metal-n.png", "tile": 0.7, "contrast": 0.25 },
+    "tile-roof": { "texture": "base:roof-tiles.png", "project": "box", "normal": "base:roof-tiles-n.png", "tile": 3, "contrast": 0.9 }
+  }
+}

@@ -1,0 +1,13 @@
+{ "pieces": [
+    { "model": "base:scene-dry-wash", "at": [0, 0] },
+    { "model": "base:boulder", "at": [0.7414, -1.489], "yaw": -78.241, "scale": 0.406, "lift": -0.15 },
+    { "model": "base:rock", "at": [-3.3193, -3.361], "yaw": -80.445, "scale": 0.5946, "lift": -0.15 },
+    { "model": "base:boulder", "at": [-2.2267, 2.5404], "yaw": 103.543, "scale": 0.4822, "lift": -0.15 },
+    { "model": "base:rock", "at": [-2.6897, -3.3818], "yaw": -61.964, "scale": 0.6088, "lift": -0.15 },
+    { "model": "base:rock", "at": [7.7841, 4.0578], "yaw": -156.067, "scale": 0.646, "lift": -0.15 },
+    { "model": "base:rock", "at": [9.1848, -3.5447], "yaw": 27.102, "scale": 0.6452, "lift": -0.15 },
+    { "model": "base:boulder", "at": [-3.7294, 2.1768], "yaw": -122.618, "scale": 0.451, "lift": -0.15 },
+    { "model": "base:rock", "at": [7.3146, 3.4756], "yaw": 62.901, "scale": 0.5675, "lift": -0.15 },
+    { "model": "base:dead-tree", "at": [3.5, 6.3999], "yaw": 23.227, "scale": 0.8323, "lift": -0.2 },
+    { "model": "base:dead-tree", "at": [-4, -5.4944], "yaw": -93.482, "scale": 0.9303, "lift": -0.2 }
+] }

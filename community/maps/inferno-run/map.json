@@ -1,0 +1,593 @@
+{
+  "author": {
+    "key": "9833ac799e04f8ac4249c74b7f6a53260e80baffb60a00e005bdbe06048c43bb",
+    "name": "Bikar Maps"
+  },
+  "blurb": "Three rides from an outpost on a grey waste into Hell. Inferno Run goes through the base and its gate, up the Molten Stair and back through the keep; the Reactor Ring is a floodlit crit round the coolant pool; the Ashfall Ascent climbs Cinderhold's switchbacks and its lava tube to the crater's rim and runs down through the ash to the Burning Shore. Creatures cheer; its own riders race you. Pixel art drawn for Bikar in the spirit of 90s shooters: copy it, change it, make your own.",
+  "created": "2026-11-14",
+  "credits": "Made for Bikar, an example map: copy it, change it, make it yours.",
+  "format": 2,
+  "id": "inferno-run",
+  "license": "CC-BY-4.0",
+  "name": "Inferno Run",
+  "routes": [
+    {
+      "blurb": "8.1 km: through the outpost's base (a fifth of it indoors), through the gate, up the Molten Stair (2.5 km at 4 to 8%) to Cinder Crest, the Hall of Pillars sprint, and back out through Hell's gatehouse to the line.",
+      "id": "inferno-run",
+      "legs": [
+        {
+          "grade": 0,
+          "length": 600
+        },
+        {
+          "grade": 0,
+          "length": 500
+        },
+        {
+          "grade": 3,
+          "length": 300
+        },
+        {
+          "grade": -3,
+          "length": 300
+        },
+        {
+          "grade": 0,
+          "length": 800
+        },
+        {
+          "grade": 4,
+          "length": 400,
+          "name": "Molten Stair"
+        },
+        {
+          "grade": 6,
+          "length": 600
+        },
+        {
+          "grade": 7,
+          "length": 600
+        },
+        {
+          "grade": 8,
+          "length": 600
+        },
+        {
+          "grade": 5,
+          "length": 350
+        },
+        {
+          "grade": 0,
+          "length": 300
+        },
+        {
+          "grade": -7,
+          "length": 600
+        },
+        {
+          "grade": -9,
+          "length": 400
+        },
+        {
+          "grade": 0,
+          "kind": "sprint",
+          "length": 500,
+          "name": "Hall of Pillars"
+        },
+        {
+          "grade": -9,
+          "length": 500
+        },
+        {
+          "grade": -8,
+          "length": 300
+        },
+        {
+          "grade": -6.25,
+          "length": 200
+        },
+        {
+          "grade": 0,
+          "length": 250
+        }
+      ],
+      "name": "Inferno Run",
+      "points": [
+        [1450,650],
+        [1450,850],
+        [1380,980],
+        [1150,1030],
+        [850,1000],
+        [600,1050],
+        [300,1000],
+        [0,1050],
+        [-300,1000],
+        [-560,980],
+        [-700,900],
+        [-850,800],
+        [-1040,780],
+        [-1110,730],
+        [-1040,680],
+        [-850,660],
+        [-680,640],
+        [-620,590],
+        [-680,540],
+        [-850,525],
+        [-1040,510],
+        [-1110,460],
+        [-1040,410],
+        [-850,395],
+        [-680,380],
+        [-620,330],
+        [-680,280],
+        [-850,265],
+        [-1000,240],
+        [-1060,160],
+        [-1000,60],
+        [-850,0],
+        [-600,-60],
+        [-300,-110],
+        [0,-140],
+        [150,-150],
+        [400,-150],
+        [650,-150],
+        [850,-120],
+        [1050,-30],
+        [1200,100],
+        [1300,250],
+        [1420,380],
+        [1450,500]
+      ],
+      "streets": [
+        {
+          "name": "Reactor Row",
+          "start": 0
+        },
+        {
+          "name": "Main Corridor",
+          "start": 0.036
+        },
+        {
+          "name": "Control Deck",
+          "start": 0.07
+        },
+        {
+          "name": "Crag Yard",
+          "start": 0.136
+        },
+        {
+          "name": "Slime Hall",
+          "start": 0.21
+        },
+        {
+          "name": "Gate Room",
+          "start": 0.285
+        },
+        {
+          "name": "Molten Stair",
+          "start": 0.309
+        },
+        {
+          "name": "Cinder Crest",
+          "start": 0.623
+        },
+        {
+          "name": "Keep Approach",
+          "start": 0.66
+        },
+        {
+          "name": "Hall of Pillars",
+          "start": 0.784
+        },
+        {
+          "name": "Vent Road",
+          "start": 0.846
+        },
+        {
+          "name": "Return Ramp",
+          "start": 0.905
+        },
+        {
+          "name": "Reactor Row",
+          "start": 0.965
+        }
+      ],
+      "wind": [
+        {
+          "end": 0.78,
+          "from": 80,
+          "speed": 5,
+          "start": 0.66
+        }
+      ]
+    },
+    {
+      "blurb": "A 2.1 km crit under the floodlights round the outpost's coolant pool: the Coolant Ramp's KOM each lap, through the Turbine Hall, and a sprint for the line in front of the crew.",
+      "id": "reactor-ring",
+      "legs": [
+        {
+          "grade": 0,
+          "length": 400
+        },
+        {
+          "grade": 4,
+          "length": 500,
+          "name": "Coolant Ramp"
+        },
+        {
+          "grade": -4,
+          "length": 500
+        },
+        {
+          "grade": 0,
+          "length": 300
+        },
+        {
+          "grade": 0,
+          "kind": "sprint",
+          "length": 200,
+          "name": "Reactor Sprint"
+        },
+        {
+          "grade": 0,
+          "length": 200
+        }
+      ],
+      "name": "Reactor Ring",
+      "points": [
+        [1450,520],
+        [1450,760],
+        [1510,910],
+        [1720,980],
+        [1930,920],
+        [2040,760],
+        [2040,520],
+        [1960,370],
+        [1730,310],
+        [1530,360]
+      ],
+      "streets": [
+        {
+          "name": "Reactor Row",
+          "start": 0
+        },
+        {
+          "name": "Coolant Ramp",
+          "start": 0.19
+        },
+        {
+          "name": "Turbine Lane",
+          "start": 0.43
+        },
+        {
+          "name": "Turbine Hall",
+          "start": 0.672
+        },
+        {
+          "name": "Reactor Row",
+          "start": 0.81
+        }
+      ]
+    },
+    {
+      "blurb": "17.4 km: out through the South Depot and the gate, Cinderhold's switchbacks and its lava tube (7.5 km at 4 to 5.5%) to the Caldera Rim, down the Ashfall at up to 11%, the Burning Shore sprint and the long road home.",
+      "id": "ashfall-ascent",
+      "legs": [
+        {
+          "grade": 0,
+          "length": 250
+        },
+        {
+          "grade": 0,
+          "length": 900
+        },
+        {
+          "grade": 0,
+          "length": 200
+        },
+        {
+          "grade": 2,
+          "length": 500
+        },
+        {
+          "grade": -2,
+          "length": 500
+        },
+        {
+          "grade": 0,
+          "length": 550
+        },
+        {
+          "grade": 4,
+          "length": 1000,
+          "name": "Cinderhold"
+        },
+        {
+          "grade": 5,
+          "length": 1500
+        },
+        {
+          "grade": 5.5,
+          "length": 1500
+        },
+        {
+          "grade": 5,
+          "length": 1500
+        },
+        {
+          "grade": 4.5,
+          "length": 1200
+        },
+        {
+          "grade": 2.5,
+          "length": 800
+        },
+        {
+          "grade": 0,
+          "length": 600
+        },
+        {
+          "grade": -8,
+          "length": 800
+        },
+        {
+          "grade": -10,
+          "length": 1000
+        },
+        {
+          "grade": -11,
+          "length": 800
+        },
+        {
+          "grade": -9,
+          "length": 600
+        },
+        {
+          "grade": -8.1,
+          "length": 500
+        },
+        {
+          "grade": 0,
+          "length": 100
+        },
+        {
+          "grade": 0,
+          "kind": "sprint",
+          "length": 400,
+          "name": "Burning Shore"
+        },
+        {
+          "grade": 1,
+          "length": 600
+        },
+        {
+          "grade": -1,
+          "length": 600
+        },
+        {
+          "grade": 0,
+          "length": 1026
+        }
+      ],
+      "name": "Ashfall Ascent",
+      "points": [
+        [1750,1250],
+        [1750,1700],
+        [1760,2150],
+        [1720,2450],
+        [1560,2800],
+        [1250,3050],
+        [850,3250],
+        [450,3480],
+        [1050,3680],
+        [200,3870],
+        [1050,4070],
+        [200,4270],
+        [1050,4470],
+        [200,4670],
+        [1050,4870],
+        [350,5080],
+        [0,5300],
+        [-400,5420],
+        [-800,5350],
+        [-1050,5120],
+        [-1350,4650],
+        [-1550,4100],
+        [-1500,3500],
+        [-1350,2950],
+        [-1200,2400],
+        [-950,1950],
+        [-450,1720],
+        [150,1650],
+        [800,1570],
+        [1300,1430],
+        [1600,1320]
+      ],
+      "streets": [
+        {
+          "name": "South Gate",
+          "start": 0
+        },
+        {
+          "name": "South Depot",
+          "start": 0.0143
+        },
+        {
+          "name": "Glass Flats",
+          "start": 0.0775
+        },
+        {
+          "name": "Cinderhold",
+          "start": 0.1664
+        },
+        {
+          "name": "The Lava Tube",
+          "start": 0.5509
+        },
+        {
+          "name": "Caldera Rim",
+          "start": 0.5968
+        },
+        {
+          "name": "Ashfall Run",
+          "start": 0.6312
+        },
+        {
+          "name": "Burning Shore",
+          "start": 0.8436
+        },
+        {
+          "name": "Long Road Home",
+          "start": 0.8895
+        }
+      ],
+      "wind": [
+        {
+          "end": 0.8895,
+          "from": 240,
+          "speed": 6,
+          "start": 0.8436
+        }
+      ]
+    }
+  ],
+  "version": 7,
+  "world": {
+    "box": {
+      "origin": [-2700,-1400],
+      "size": 7400
+    },
+    "regions": [
+      {
+        "biome": "mars",
+        "centre": [200,400],
+        "name": "The Waste",
+        "radius": 3000
+      },
+      {
+        "biome": "mars",
+        "centre": [900,2900],
+        "name": "The Glass Flats",
+        "radius": 1300
+      },
+      {
+        "biome": "mars",
+        "centre": [-420,4950],
+        "name": "Cinderhold",
+        "radius": 1400
+      },
+      {
+        "biome": "mars",
+        "centre": [-1300,3600],
+        "name": "The Ashfall",
+        "radius": 1200
+      },
+      {
+        "biome": "mars",
+        "centre": [-1850,2350],
+        "name": "The Burning Sea",
+        "radius": 900
+      }
+    ],
+    "terrain": {
+      "hills": [
+        {
+          "centre": [-420,4950],
+          "height": 260,
+          "sigma": [380,380]
+        },
+        {
+          "centre": [-420,4950],
+          "height": -110,
+          "sigma": [120,120]
+        }
+      ],
+      "lakes": [
+        {
+          "level": -2,
+          "name": "The Sump",
+          "points": [
+            [-450,1110],
+            [100,1105],
+            [600,1112],
+            [1100,1105],
+            [1100,1165],
+            [600,1170],
+            [100,1162],
+            [-450,1165]
+          ]
+        },
+        {
+          "level": -2,
+          "name": "Magma Basin",
+          "points": [
+            [-1250,260],
+            [-1205,420],
+            [-1215,600],
+            [-1250,800],
+            [-1330,825],
+            [-1395,640],
+            [-1385,420],
+            [-1330,265]
+          ]
+        },
+        {
+          "level": -2,
+          "name": "Ember Pit",
+          "points": [
+            [-860,95],
+            [-822,112],
+            [-812,145],
+            [-835,178],
+            [-875,185],
+            [-905,160],
+            [-905,120],
+            [-885,100]
+          ]
+        },
+        {
+          "level": -2,
+          "name": "Furnace Mere",
+          "points": [
+            [200,-265],
+            [420,-295],
+            [620,-265],
+            [600,-218],
+            [400,-208],
+            [220,-218]
+          ]
+        },
+        {
+          "level": -2,
+          "name": "Coolant Pool",
+          "points": [
+            [1725,500],
+            [1824,541],
+            [1865,640],
+            [1824,739],
+            [1725,780],
+            [1626,739],
+            [1585,640],
+            [1626,541]
+          ]
+        },
+        {
+          "level": -2,
+          "name": "The Burning Sea",
+          "points": [
+            [-1330,2050],
+            [-1180,1830],
+            [-1380,1600],
+            [-1800,1500],
+            [-2250,1750],
+            [-2400,2300],
+            [-2250,2900],
+            [-1850,3250],
+            [-1600,3000],
+            [-1480,2550]
+          ]
+        }
+      ]
+    }
+  }
+}

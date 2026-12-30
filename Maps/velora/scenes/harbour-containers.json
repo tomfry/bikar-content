@@ -1,0 +1,20 @@
+{ "pieces": [
+    {"model": "harbour-container", "at": [-12, -9], "tint": {"paint": "#8e3b2e"}},
+    {"model": "harbour-container", "at": [-9.3, -9], "tint": {"paint": "#2f5f8a"}},
+    {"model": "harbour-container", "at": [-6.6, -9], "tint": {"paint": "#7c8287"}},
+    {"model": "harbour-container", "at": [-3.9, -9], "tint": {"paint": "#8e3b2e"}},
+    {"model": "harbour-container", "at": [-12, -9], "lift": 2.59, "tint": {"paint": "#b8792f"}},
+    {"model": "harbour-container", "at": [-9.3, -9], "lift": 2.59, "tint": {"paint": "#7c8287"}},
+    {"model": "harbour-container", "at": [-6.6, -9], "lift": 2.59, "tint": {"paint": "#2f5f8a"}},
+    {"model": "harbour-container", "at": [-12, -1.5], "tint": {"paint": "#4d6b57"}},
+    {"model": "harbour-container", "at": [-9.3, -1.5], "tint": {"paint": "#7c8287"}},
+    {"model": "harbour-container", "at": [-6.6, -1.5], "tint": {"paint": "#8e3b2e"}},
+    {"model": "harbour-container", "at": [-9.3, -1.5], "lift": 2.59, "tint": {"paint": "#2c3f55"}},
+    {"model": "harbour-container", "at": [9, -11], "yaw": 90, "tint": {"paint": "#2f5f8a"}},
+    {"model": "harbour-container", "at": [9, -8.2], "yaw": 90, "tint": {"paint": "#b8792f"}},
+    {"model": "harbour-container", "at": [9, -11], "yaw": 90, "lift": 2.59, "tint": {"paint": "#4d6b57"}},
+    {"model": "harbour-container", "at": [12, 7], "yaw": 12, "tint": {"paint": "#7c8287"}},
+    {"model": "base:quay-crates", "at": [3, -6]},
+    {"model": "base:pickup", "at": [4, 6], "yaw": 75, "tint": {"paint": "#e4e2dc"}},
+    {"model": "base:quay-crates", "at": [-3, 9], "yaw": 90}
+] }

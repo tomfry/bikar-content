@@ -1,0 +1,31 @@
+{
+  "crowds": {
+    "mars": {
+      "models": [
+        "sootling",
+        "sootling",
+        "sootling",
+        "cinderhulk"
+      ],
+      "flags": 0.05,
+      "vary": {
+        "scale": [
+          0.9,
+          1.1
+        ],
+        "tint": {
+          "skin": [
+            "#b05a2a",
+            "#9a8058",
+            "#a04030",
+            "#787480",
+            "#a8803e",
+            "#9a4a2a",
+            "#8a6a3a",
+            "#8a2a20"
+          ]
+        }
+      }
+    }
+  }
+}

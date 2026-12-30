@@ -1,0 +1,5 @@
+{ "pieces": [
+    { "model": "base:scene-marmots-snow", "at": [0, 0] },
+    { "model": "base:marmot-upright", "at": [-0.8, 1.2], "yaw": 106.15, "scale": 1.25, "lift": 0.4289 },
+    { "model": "base:marmot", "at": [-0.7, -0.9], "yaw": 21.468, "scale": 1.25 }
+] }

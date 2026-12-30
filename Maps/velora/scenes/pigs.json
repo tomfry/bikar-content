@@ -1,0 +1,8 @@
+{ "pieces": [
+    {"model": "base:pig", "at": [0, 0], "yaw": 30},
+    {"model": "base:trough", "at": [2.4, 1.2], "yaw": 80},
+    {"model": "base:piglet", "at": [0.94, 1.217], "yaw": 108.3, "scale": 1.02},
+    {"model": "base:piglet", "at": [-0.363, -0.957], "yaw": 92.4, "scale": 0.91},
+    {"model": "base:piglet", "from": "spectacular", "at": [-0.69, 0.938], "yaw": 37.8, "scale": 1.08},
+    {"model": "base:piglet", "at": [1.798, -0.292], "yaw": 146.3, "scale": 1.1}
+] }

@@ -1,0 +1,553 @@
+{
+  "plants": {
+    "ivy": { "model": "ivy-mat", "leans": 1 },
+    "bramble": { "model": "bramble", "leans": 0.7 },
+    "leaf-drift": { "model": "leaf-drift", "leans": 1 },
+    "bank-roots": { "model": "bank-roots", "leans": 1 },
+    "beech": { "model": "forest-beech", "height": 30, "girth": 1.1 },
+    "oak": { "model": "forest-oak", "height": 24, "girth": 1.05 },
+    "pine": { "model": "forest-pine", "height": 28, "girth": 1.25 },
+    "spruce": { "model": "forest-spruce", "height": 34, "girth": 1.15 },
+    "birch": { "model": "birch", "height": 17 },
+    "willow": { "model": "willow", "height": 12 },
+    "cypress": { "model": "cypress", "height": 19 },
+    "olive": { "model": "olive", "height": 7 },
+    "snag": { "model": "forest-snag", "height": 16 },
+    "sapling-beech": { "model": "sapling-beech", "height": 3.2 },
+    "sapling-spruce": { "model": "sapling-spruce", "height": 3.2 },
+    "bush": { "model": "bush", "height": 2.1, "leans": 0.7 },
+    "fern": { "model": "fern-clump" },
+    "grass": { "model": "grass-tuft" },
+    "tall-grass": { "model": "grass-tall" },
+    "flowers": { "model": "flowers", "height": 0.7 },
+    "meadow-grass": { "model": "meadow-grass", "or": "grass-tuft" },
+    "meadow-grass-tall": { "model": "meadow-grass-tall", "or": "grass-tall" },
+    "meadow-grass-dry": { "model": "meadow-grass-dry", "or": "grass-tall", "hue": 0.15 },
+    "daisies": { "model": "daisies", "or": "flowers" },
+    "poppies": { "model": "poppies", "or": "flowers" },
+    "flower-spikes": { "model": "flower-spikes", "or": "flowers" },
+    "umbels": { "model": "umbels", "or": "flowers" },
+    "stump": { "model": "stump" },
+    "log": { "model": "fallen-trunk" },
+    "rock": { "model": "rock" },
+    "pebbles": { "model": "pebbles" },
+    "verge-stones": { "model": "verge-stones" },
+    "sage": { "model": "sage" }
+  },
+  "forests": {
+    "temperate": {
+      "stands": {
+        "size": 170,
+        "blend": 30,
+        "kinds": [
+          { "share": 4, "spacing": 13.5, "trees": [["beech", 86], ["oak", 8], ["birch", 6]], "under": [["sapling-beech", 5], ["bush", 2], ["fern", 3]] },
+          { "share": 3, "spacing": 15, "trees": [["oak", 74], ["beech", 14], ["birch", 12]], "under": [["bush", 5], ["sapling-beech", 2], ["fern", 3]] },
+          { "share": 2, "spacing": 9, "trees": [["pine", 84], ["birch", 16]], "under": [["fern", 5], ["bush", 3], ["sapling-spruce", 1]] },
+          { "share": 1.5, "spacing": 8, "trees": [["spruce", 90], ["beech", 5], ["birch", 5]], "under": [["sapling-spruce", 5], ["fern", 4]] }
+        ]
+      },
+      "canopy": { "spacing": 9.5, "clumps": 95, "open": -0.46, "closed": -0.16, "fill": 0.9, "far": 0.9, "steep": 0.45 },
+      "ages": [
+        { "share": 60, "size": [0.85, 1.18] },
+        { "share": 30, "size": [0.6, 0.84] },
+        { "share": 10, "size": [0.4, 0.58] }
+      ],
+      "snags": { "plant": "snag", "share": 0.035, "size": [0.75, 1.1] },
+      "edges": { "reach": 14, "share": 0.45, "trees": [["birch", 7], ["oak", 3]] },
+      "water": { "reach": 16, "share": 0.75, "trees": [["willow", 7], ["birch", 3]], "above": 3,
+        "views": { "road": 130, "every": 260, "length": 90, "keep": 0.12, "low": 1.5 } },
+      "understorey": { "spacing": 4.5, "fill": 0.2, "glades": 0.42, "size": [0.6, 1.25], "clumps": 14 },
+      "roadside": {
+        "verge": [0.6, 4.0],
+        "shrubs": [3.2, 8.5],
+        "fill": 0.6,
+        "trees": 4.5,
+        "lean": { "reach": 12, "share": 0.3, "angle": [2, 6] }
+      },
+      "ground": {
+        "reach": 19,
+        "spacing": 1.35,
+        "fill": 0.85,
+        "fade": 0.2,
+        "size": [0.85, 1.35],
+        "tone": [0.82, 1.02],
+        "clumps": 4.5,
+        "tufts": 1,
+        "contact": { "strength": 0.55, "size": 1.8, "most": 1, "below": 1.5 },
+        "match": { "colour": "#6d8a48", "amount": 0.6 },
+        "grass": [["meadow-grass", 8], ["meadow-grass-tall", 2]],
+        "shade": [["fern", 5], ["meadow-grass", 4]],
+        "flowers": {
+          "plant": "flowers",
+          "drifts": 11,
+          "cover": 0.45,
+          "share": 0.85,
+          "stems": 5,
+          "palettes": [
+            ["#f2efe4", "#efd23c"],
+            ["#6f62c8", "#8b7ad8"],
+            ["#d8567e", "#e98aa8"],
+            ["#f0cf2e", "#e8c020"],
+            ["#f4f2ea", "#e8e6dc"]
+          ]
+        },
+        "litter": { "reach": 60, "spacing": 11, "fill": 0.2, "kinds": [["stump", 4], ["log", 1.5], ["rock", 3]] }
+      }
+    },
+    "alpine": {
+      "stands": {
+        "size": 190,
+        "blend": 30,
+        "kinds": [
+          { "share": 5, "spacing": 8, "trees": [["spruce", 86], ["pine", 9], ["birch", 5]], "under": [["sapling-spruce", 6], ["fern", 3], ["bush", 1]] },
+          { "share": 3, "spacing": 10.5, "trees": [["spruce", 52], ["beech", 40], ["pine", 8]], "under": [["sapling-spruce", 3], ["sapling-beech", 3], ["fern", 3]] },
+          { "share": 2, "spacing": 9, "trees": [["pine", 84], ["spruce", 10], ["birch", 6]], "under": [["bush", 3], ["fern", 3], ["sapling-spruce", 2]] }
+        ]
+      },
+      "canopy": { "spacing": 9.0, "clumps": 90, "open": -0.46, "closed": -0.16, "fill": 0.9, "far": 0.9, "steep": 0.45 },
+      "ages": [
+        { "share": 60, "size": [0.85, 1.18] },
+        { "share": 30, "size": [0.6, 0.84] },
+        { "share": 10, "size": [0.4, 0.58] }
+      ],
+      "snags": { "plant": "snag", "share": 0.04, "size": [0.75, 1.1] },
+      "edges": { "reach": 14, "share": 0.35, "trees": [["birch", 5], ["pine", 5]] },
+      "water": { "reach": 14, "share": 0.6, "trees": [["willow", 5], ["birch", 5]], "above": 3,
+        "views": { "road": 130, "every": 260, "length": 90, "keep": 0.12, "low": 1.5 } },
+      "understorey": { "spacing": 4.5, "fill": 0.22, "glades": 0.4, "size": [0.6, 1.25], "clumps": 14 },
+      "roadside": {
+        "verge": [0.6, 4.0],
+        "shrubs": [3.2, 8.0],
+        "fill": 0.55,
+        "trees": 4.5,
+        "lean": { "reach": 12, "share": 0.25, "angle": [2, 5] }
+      },
+      "ground": {
+        "reach": 19,
+        "spacing": 1.35,
+        "fill": 0.8,
+        "fade": 0.2,
+        "size": [0.85, 1.35],
+        "tone": [0.82, 1.02],
+        "clumps": 4.5,
+        "tufts": 1,
+        "contact": { "strength": 0.55, "size": 1.8, "most": 1, "below": 1.5 },
+        "match": { "colour": "#6d8a48", "amount": 0.6 },
+        "grass": [["meadow-grass", 8], ["meadow-grass-tall", 2]],
+        "shade": [["fern", 4], ["meadow-grass", 5]],
+        "flowers": {
+          "plant": "flowers",
+          "drifts": 10,
+          "cover": 0.45,
+          "share": 0.85,
+          "stems": 5,
+          "palettes": [
+            ["#3f5cc8", "#5b74d6"],
+            ["#d86a9a", "#e48cb0"],
+            ["#f0b82a", "#f2c84a"],
+            ["#f4f2ea", "#ebe8de"]
+          ]
+        },
+        "litter": { "reach": 60, "spacing": 10, "fill": 0.26, "kinds": [["stump", 3], ["log", 1.5], ["rock", 5]] }
+      }
+    },
+    "mediterranean": {
+      "stands": {
+        "size": 160,
+        "blend": 30,
+        "kinds": [
+          { "share": 5, "spacing": 9.5, "trees": [["pine", 84], ["oak", 16]], "under": [["bush", 7], ["fern", 1], ["sapling-beech", 1]] },
+          { "share": 3, "spacing": 14, "trees": [["oak", 78], ["pine", 16], ["olive", 6]], "under": [["bush", 6], ["sapling-beech", 2], ["fern", 1]] },
+          { "share": 1, "spacing": 7, "trees": [["cypress", 62], ["pine", 28], ["oak", 10]], "under": [["bush", 6], ["fern", 1]] }
+        ]
+      },
+      "canopy": { "spacing": 11.0, "clumps": 95, "open": -0.42, "closed": -0.12, "fill": 0.88, "far": 0.9, "steep": 0.45 },
+      "ages": [
+        { "share": 57, "size": [0.82, 1.14] },
+        { "share": 32, "size": [0.58, 0.81] },
+        { "share": 11, "size": [0.4, 0.57] }
+      ],
+      "snags": { "plant": "snag", "share": 0.02, "size": [0.7, 1.0] },
+      "edges": { "reach": 14, "share": 0.4, "trees": [["oak", 5], ["olive", 3], ["cypress", 2]] },
+      "water": { "reach": 14, "share": 0.5, "trees": [["willow", 6], ["oak", 4]], "above": 3,
+        "views": { "road": 130, "every": 260, "length": 90, "keep": 0.12, "low": 1.5 } },
+      "understorey": { "spacing": 4.0, "fill": 0.28, "glades": 0.36, "size": [0.6, 1.3], "clumps": 14 },
+      "roadside": {
+        "verge": [0.6, 4.0],
+        "shrubs": [3.2, 9.0],
+        "fill": 0.65,
+        "trees": 4.5,
+        "lean": { "reach": 12, "share": 0.3, "angle": [2, 6] }
+      },
+      "ground": {
+        "reach": 19,
+        "spacing": 1.35,
+        "fill": 0.75,
+        "fade": 0.2,
+        "size": [0.85, 1.35],
+        "tone": [0.82, 1.02],
+        "clumps": 4.5,
+        "tufts": 1,
+        "contact": { "strength": 0.55, "size": 1.8, "most": 1, "below": 1.5 },
+        "match": { "colour": "#6d8a48", "amount": 0.6 },
+        "grass": [["meadow-grass", 6], ["meadow-grass-dry", 3], ["meadow-grass-tall", 1]],
+        "shade": [["meadow-grass", 5], ["fern", 5]],
+        "flowers": {
+          "plant": "flowers",
+          "drifts": 10,
+          "cover": 0.45,
+          "share": 0.85,
+          "stems": 5,
+          "palettes": [
+            ["#d8382a", "#e2503a"],
+            ["#f2c418", "#e8b810"],
+            ["#8e74c6", "#a088d2"],
+            ["#f2e8ec", "#e0a0c0"]
+          ]
+        },
+        "litter": { "reach": 60, "spacing": 11, "fill": 0.22, "kinds": [["stump", 2], ["log", 1], ["rock", 6]] }
+      }
+    },
+    "other": {
+      "stands": {
+        "size": 170,
+        "blend": 30,
+        "kinds": [
+          { "share": 3, "spacing": 9, "trees": [["pine", 80], ["birch", 20]], "under": [["fern", 4], ["bush", 3], ["sapling-spruce", 2]] },
+          { "share": 3, "spacing": 8, "trees": [["spruce", 85], ["birch", 15]], "under": [["sapling-spruce", 5], ["fern", 4]] },
+          { "share": 3, "spacing": 13.5, "trees": [["beech", 70], ["oak", 20], ["birch", 10]], "under": [["sapling-beech", 4], ["bush", 3], ["fern", 3]] }
+        ]
+      },
+      "canopy": { "spacing": 9.5, "clumps": 95, "open": -0.46, "closed": -0.16, "fill": 0.88, "far": 0.9, "steep": 0.45 },
+      "ages": [
+        { "share": 60, "size": [0.85, 1.18] },
+        { "share": 30, "size": [0.6, 0.84] },
+        { "share": 10, "size": [0.4, 0.58] }
+      ],
+      "snags": { "plant": "snag", "share": 0.03, "size": [0.75, 1.1] },
+      "edges": { "reach": 14, "share": 0.4, "trees": [["birch", 1]] },
+      "water": { "reach": 14, "share": 0.6, "trees": [["willow", 7], ["birch", 3]], "above": 3,
+        "views": { "road": 130, "every": 260, "length": 90, "keep": 0.12, "low": 1.5 } },
+      "understorey": { "spacing": 4.5, "fill": 0.2, "glades": 0.42, "size": [0.6, 1.25], "clumps": 14 },
+      "roadside": {
+        "verge": [0.6, 4.0],
+        "shrubs": [3.2, 8.5],
+        "fill": 0.6,
+        "trees": 4.5,
+        "lean": { "reach": 12, "share": 0.3, "angle": [2, 6] }
+      },
+      "ground": {
+        "reach": 19,
+        "spacing": 1.35,
+        "fill": 0.8,
+        "fade": 0.2,
+        "size": [0.85, 1.35],
+        "tone": [0.82, 1.02],
+        "clumps": 4.5,
+        "tufts": 1,
+        "contact": { "strength": 0.55, "size": 1.8, "most": 1, "below": 1.5 },
+        "match": { "colour": "#6d8a48", "amount": 0.6 },
+        "grass": [["meadow-grass", 8], ["meadow-grass-tall", 2]],
+        "shade": [["fern", 5], ["meadow-grass", 4]],
+        "flowers": {
+          "plant": "flowers",
+          "drifts": 11,
+          "cover": 0.45,
+          "share": 0.85,
+          "stems": 5,
+          "palettes": [
+            ["#f2efe4", "#efd23c"],
+            ["#6f62c8", "#8b7ad8"],
+            ["#d8567e", "#e98aa8"]
+          ]
+        },
+        "litter": { "reach": 60, "spacing": 11, "fill": 0.2, "kinds": [["stump", 4], ["log", 1.5], ["rock", 3]] }
+      }
+    }
+  },
+  "meadows": {
+    "temperate": {
+      "reach": 19,
+      "from": 0.8,
+      "spacing": 1.2,
+      "fill": 1,
+      "fade": 0.3,
+      "size": [0.75, 1.25],
+      "tone": [0.9, 1.15],
+      "clumps": 8, "gaps": 0.95,
+      "tufts": 1,
+      "match": { "colour": "#6d8a48", "amount": 0.75 },
+      "grass": [["meadow-grass", 60], ["meadow-grass-tall", 26], ["pebbles", 5], ["verge-stones", 1.5]],
+      "flowers": {
+        "drifts": 9,
+        "cover": 0.5,
+        "share": 0.5,
+        "stems": 2,
+        "dotted": 0.08,
+        "kinds": [
+          { "plant": "daisies", "weight": 3, "palettes": [["#f6f4ec", "#f2efe4"]] },
+          { "plant": "poppies", "weight": 4, "palettes": [["#f2d22a", "#f6e04a"], ["#d8382a", "#e2503a"], ["#4f6ed8", "#6a86e0"], ["#c86aa8", "#d888b8"]] },
+          { "plant": "flower-spikes", "weight": 2, "palettes": [["#8a62d0", "#a07ae0"], ["#d8467e", "#e86aa0"]] },
+          { "plant": "umbels", "weight": 2, "palettes": [["#f4f2e8", "#ece6d2"], ["#f2e4ea", "#e8d2dc"]] }
+        ]
+      }
+    },
+    "mediterranean": {
+      "reach": 19,
+      "from": 0.8,
+      "spacing": 1.2,
+      "fill": 1,
+      "fade": 0.3,
+      "size": [0.7, 1.2],
+      "tone": [0.9, 1.15],
+      "clumps": 9, "gaps": 0.95,
+      "tufts": 1,
+      "match": { "colour": "#6d8a48", "amount": 0.75 },
+      "grass": [["meadow-grass", 52], ["meadow-grass-dry", 24], ["meadow-grass-tall", 18], ["pebbles", 7], ["verge-stones", 2]],
+      "flowers": {
+        "drifts": 10,
+        "cover": 0.5,
+        "share": 0.5,
+        "stems": 2,
+        "dotted": 0.08,
+        "beside": { "within": 6, "drifts": 5, "cover": 0.55, "share": 0.6, "stems": 2 },
+        "kinds": [
+          { "plant": "poppies", "weight": 6, "palettes": [["#f0a0cc", "#e87cb8"], ["#f2c418", "#e8b810"], ["#f0a8d0", "#f6f0e6"]] },
+          { "plant": "daisies", "weight": 4, "palettes": [["#f6f4ec", "#f2efe4"], ["#f2d22a", "#f6e04a"]] },
+          { "plant": "flower-spikes", "weight": 1, "palettes": [["#7a68c8", "#9480d4"], ["#b06ad0", "#c48ade"]] },
+          { "plant": "umbels", "weight": 1, "palettes": [["#f4f2e8", "#ece6d2"]] }
+        ]
+      }
+    },
+    "alpine": {
+      "reach": 19,
+      "from": 0.8,
+      "spacing": 1.2,
+      "fill": 1,
+      "fade": 0.3,
+      "size": [0.6, 1.05],
+      "tone": [0.9, 1.12],
+      "clumps": 7, "gaps": 0.95,
+      "tufts": 1,
+      "match": { "colour": "#6d8a48", "amount": 0.75 },
+      "grass": [["meadow-grass", 66], ["meadow-grass-tall", 18], ["pebbles", 6], ["verge-stones", 3]],
+      "flowers": {
+        "drifts": 8,
+        "cover": 0.5,
+        "share": 0.5,
+        "stems": 2,
+        "dotted": 0.08,
+        "kinds": [
+          { "plant": "poppies", "weight": 5, "palettes": [["#2f52c8", "#4a6ad4"], ["#f0b82a", "#f2c84a"], ["#d86a9a", "#e48cb0"]] },
+          { "plant": "daisies", "weight": 3, "palettes": [["#f6f4ec", "#f2efe4"]] },
+          { "plant": "flower-spikes", "weight": 2, "palettes": [["#6a58c8", "#8270d4"], ["#3f5cc8", "#5b74d6"]] },
+          { "plant": "umbels", "weight": 1, "palettes": [["#f4f2e8", "#ece6d2"]] }
+        ]
+      }
+    },
+    "parkland": {
+      "reach": 19,
+      "from": 1.4,
+      "spacing": 1.2,
+      "fill": 1,
+      "fade": 0.3,
+      "size": [0.8, 1.35],
+      "tone": [0.9, 1.15],
+      "clumps": 9, "gaps": 0.95,
+      "tufts": 1,
+      "match": { "colour": "#9a9a5a", "amount": 0.75 },
+      "grass": [["meadow-grass-dry", 5], ["meadow-grass-tall", 3], ["meadow-grass", 2]],
+      "flowers": {
+        "drifts": 9,
+        "cover": 0.1,
+        "share": 0.4,
+        "stems": 2,
+        "dotted": 0.02,
+        "kinds": [
+          { "plant": "daisies", "weight": 2, "palettes": [["#f6f4ec", "#f2efe4"], ["#f2d22a", "#f6e04a"]] },
+          { "plant": "umbels", "weight": 1, "palettes": [["#f4f2e8", "#ece6d2"]] }
+        ]
+      }
+    },
+    "desert": {
+      "reach": 26,
+      "from": 0.6,
+      "spacing": 2.2,
+      "fill": 0.55,
+      "fade": 0.3,
+      "size": [0.6, 1.5],
+      "tone": [0.88, 1.12],
+      "clumps": 13, "gaps": 0.95,
+      "tufts": 2,
+      "grass": [["pebbles", 46], ["verge-stones", 12], ["meadow-grass-dry", 26], ["sage", 16]],
+      "flowers": {
+        "drifts": 8,
+        "cover": 0.12,
+        "share": 0.25,
+        "stems": 1,
+        "dotted": 0.01,
+        "beside": { "within": 7, "cover": 0.6, "share": 0.7, "stems": 2 },
+        "kinds": [
+          { "plant": "daisies", "weight": 5, "palettes": [["#f0c840", "#e8b830"], ["#f4ece0", "#ecdcc4"], ["#d878b0", "#e898c4"]] },
+          { "plant": "pebbles", "weight": 3, "palettes": [["#ffffff"]] }
+        ]
+      }
+    }
+  },
+  "park": {
+    "stands": {
+      "size": 170,
+      "blend": 30,
+      "kinds": [
+        { "share": 1, "spacing": 14, "trees": [["oak", 45], ["beech", 40], ["birch", 15]], "under": [["bush", 1]] }
+      ]
+    },
+    "canopy": { "spacing": 14, "clumps": 95, "open": -0.46, "closed": -0.16, "fill": 0, "far": 1, "steep": 0.45 },
+    "ages": [
+      { "share": 60, "size": [0.85, 1.1] },
+      { "share": 40, "size": [0.6, 0.84] }
+    ],
+    "understorey": { "spacing": 6, "fill": 0.02, "glades": 0.01, "size": [0.7, 1.2], "clumps": 14 },
+    "roadside": {
+      "verge": [0.6, 4.0],
+      "shrubs": [3.2, 3.2],
+      "fill": 0,
+      "trees": 4.5,
+      "lean": { "reach": 0, "share": 0, "angle": [0, 0] }
+    },
+    "ground": {
+      "reach": 12,
+      "spacing": 1.35,
+      "fill": 0.4,
+      "fade": 0.05,
+      "size": [0.35, 0.6],
+      "tone": [0.82, 1.02],
+      "clumps": 5,
+      "tufts": 1,
+      "match": { "colour": "#6d8a48", "amount": 0.8 },
+      "grass": [["meadow-grass", 1]],
+      "flowers": {
+        "plant": "daisies",
+        "drifts": 12,
+        "cover": 0.15,
+        "share": 0.4,
+        "stems": 2,
+        "palettes": [["#f6f4ec", "#f2efe4"]]
+      },
+      "contact": { "strength": 0.3, "size": 1.4, "most": 0.6, "below": 1.5 }
+    }
+  },
+  "parkland": {
+    "stands": {
+      "size": 170,
+      "blend": 30,
+      "kinds": [
+        { "share": 1, "spacing": 14.5, "trees": [["oak", 70], ["beech", 15], ["birch", 15]], "under": [["fern", 6], ["bush", 2], ["sapling-beech", 1]] }
+      ]
+    },
+    "canopy": { "spacing": 9.5, "clumps": 95, "open": -0.46, "closed": -0.16, "fill": 0.9, "far": 0.9, "steep": 0.45 },
+    "ages": [
+      { "share": 60, "size": [0.85, 1.18] },
+      { "share": 30, "size": [0.6, 0.84] },
+      { "share": 10, "size": [0.4, 0.58] }
+    ],
+    "snags": { "plant": "snag", "share": 0.035, "size": [0.75, 1.1] },
+    "edges": { "reach": 14, "share": 0.45, "trees": [["oak", 6], ["birch", 4]] },
+    "water": { "reach": 16, "share": 0.75, "trees": [["willow", 7], ["birch", 3]], "above": 3,
+      "views": { "road": 130, "every": 260, "length": 90, "keep": 0.12, "low": 1.5 } },
+    "understorey": { "spacing": 4.5, "fill": 0.2, "glades": 0.42, "size": [0.6, 1.25], "clumps": 14 },
+    "roadside": {
+      "verge": [0.6, 4.0],
+      "shrubs": [3.2, 8.5],
+      "fill": 0.6,
+      "trees": 4.5,
+      "lean": { "reach": 12, "share": 0.3, "angle": [2, 6] }
+    },
+    "ground": {
+      "reach": 16,
+      "spacing": 1.35,
+      "fill": 0.85,
+      "fade": 0.08,
+      "size": [0.85, 1.35],
+      "tone": [0.82, 1.02],
+      "clumps": 4.5,
+      "tufts": 1,
+      "contact": { "strength": 0.55, "size": 1.8, "most": 1, "below": 1.5 },
+      "match": { "colour": "#6d8a48", "amount": 0.6 },
+      "grass": [["meadow-grass", 5], ["meadow-grass-dry", 3], ["meadow-grass-tall", 2]],
+      "shade": [["fern", 5], ["meadow-grass", 4]],
+      "flowers": {
+        "plant": "flowers",
+        "drifts": 11,
+        "cover": 0.2,
+        "share": 0.85,
+        "stems": 5,
+        "palettes": [
+          ["#f2efe4", "#efd23c"],
+          ["#6f62c8", "#8b7ad8"],
+          ["#d8567e", "#e98aa8"],
+          ["#f0cf2e", "#e8c020"],
+          ["#f4f2ea", "#e8e6dc"]
+        ]
+      },
+      "litter": { "reach": 60, "spacing": 11, "fill": 0.2, "kinds": [["stump", 4], ["log", 1.5], ["rock", 3]] }
+    }
+  },
+  "scatter": {
+    "broadleaf-tree": { "height": 11, "most": 1.6, "tall": [["broadleaf-mid", 5], ["broadleaf-tall", 1]], "share": 0.5 },
+    "autumn-tree": { "height": 9.5, "most": 1.6 },
+    "birch": { "height": 12, "most": 1.6, "tall": [["birch-tall", 1]], "share": 0.3 },
+    "pine": { "height": 13, "most": 1.6, "tall": [["pine-tall", 1]], "share": 0.3, "flavours": { "mediterranean": { "share": 1, "size": [0.5, 0.7] } } },
+    "pine-snow": { "height": 12, "most": 1.6 },
+    "fir": { "height": 17, "most": 1.6 },
+    "poplar": { "height": 18, "most": 1.5 },
+    "cypress": { "height": 13, "most": 1.4 },
+    "olive": { "height": 5.5, "most": 1.4 },
+    "palm": { "height": 9.5, "most": 1.4 },
+    "willow": { "height": 9, "most": 1.6 },
+    "dead-tree": { "height": 4.5, "most": 1.4 }
+  },
+  "forms": {
+    "plane-tree": ["plane-tree-2", "plane-tree-3", "plane-tree-4", "plane-tree-5"],
+    "broadleaf-mid": ["broadleaf-mid-2", "broadleaf-mid-3", "broadleaf-mid-4"],
+    "broadleaf-tall": ["broadleaf-tall-2", "broadleaf-tall-3", "broadleaf-tall-4"],
+    "broadleaf-tree": ["broadleaf-tree-2", "broadleaf-tree-3"],
+    "autumn-tree": ["autumn-tree-2", "autumn-tree-3"],
+    "birch": ["birch-2", "birch-3"],
+    "birch-tall": ["birch-tall-2", "birch-tall-3"],
+    "olive": ["olive-2", "olive-3"],
+    "willow": ["willow-2", "willow-3"],
+    "forest-beech": ["forest-beech-2", "forest-beech-3", "forest-beech-4"],
+    "forest-oak": ["forest-oak-2", "forest-oak-3", "forest-oak-4"],
+    "forest-pine": ["forest-pine-2", "forest-pine-3"],
+    "forest-spruce": ["forest-spruce-2", "forest-spruce-3"],
+    "pine": ["pine-2", "pine-3"],
+    "pine-snow": ["pine-snow-2", "pine-snow-3"],
+    "pine-tall": ["pine-tall-2", "pine-tall-3"],
+    "fir": ["fir-2", "fir-3"],
+    "poplar": ["poplar-2", "poplar-3"],
+    "cypress": ["cypress-2", "cypress-3"],
+    "palm": ["palm-2", "palm-3"],
+    "palm-tall": ["palm-tall-2", "palm-tall-3"],
+    "dead-tree": ["dead-tree-2", "dead-tree-3"],
+    "forest-snag": ["forest-snag-2", "forest-snag-3"]
+  },
+  "hedges": { "spacing": 1.7, "far": 3.4, "across": [0.8, 1.7], "up": [0.65, 1.3], "gaps": 0.12, "near": 25, "trees": 45,
+    "banks": { "gaps": 0.5, "wander": 2.2 } },
+  "planted": {
+    "olives": { "row": 9, "spacing": 7, "jitter": 0.4, "gaps": 0.05, "edge": 4.5, "near": 45 },
+    "vines": { "row": 2.6, "spacing": 2.2, "jitter": 0.08, "gaps": 0.02, "edge": 3.4, "near": 14, "thin": 45, "reach": 130, "posts": 3 }
+  },
+  "stones": { "model": "mars-rock", "spacing": 2, "from": 1.2, "reach": [10, 40], "fill": 1, "fade": 0.12, "clumps": 24, "size": [0.05, 0.3], "sunk": [0.3, 0.5] },
+  "crowns": { "colours": ["#29521f", "#477529"], "cover": 0.8 },
+  "banks": {
+    "temperate": { "reach": 24, "slope": [0.05, 0.62], "spacing": 1.12, "fill": 0.98, "clumps": 6, "gaps": 0.4, "size": [1, 1.5], "tone": [1.05, 1.5],
+                   "kinds": [["ivy", 5], ["fern", 3], ["leaf-drift", 2], ["bramble", 3], ["bank-roots", 0.3]] },
+    "alpine": { "reach": 24, "slope": [0.05, 0.62], "spacing": 1.12, "fill": 0.98, "clumps": 6, "gaps": 0.4, "size": [1, 1.5], "tone": [1.05, 1.5],
+                   "kinds": [["ivy", 2], ["fern", 4], ["leaf-drift", 2], ["bramble", 3], ["bank-roots", 0.4]] },
+    "mediterranean": { "reach": 24, "slope": [0.05, 0.62], "spacing": 1.12, "fill": 0.98, "clumps": 6, "gaps": 0.4, "size": [1, 1.5], "tone": [1.05, 1.5],
+                   "kinds": [["ivy", 5], ["bramble", 4], ["leaf-drift", 2], ["fern", 2], ["bank-roots", 0.3]] },
+    "other": { "reach": 24, "slope": [0.05, 0.62], "spacing": 1.12, "fill": 0.98, "clumps": 6, "gaps": 0.4, "size": [1, 1.5], "tone": [1.05, 1.5],
+                   "kinds": [["ivy", 4], ["fern", 3], ["leaf-drift", 2], ["bramble", 3], ["bank-roots", 0.3]] }
+  }
+}

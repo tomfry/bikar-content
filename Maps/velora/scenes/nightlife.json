@@ -1,0 +1,17 @@
+{ "pieces": [
+  {"model": "club-rope", "at": [-73.55, -10.32], "yaw": 181.6, "lift": 0.16},
+  {"model": "base:spectator", "at": [-74.33, -10.97], "yaw": 91.6, "lift": 0.16, "tint": {"clothes": "#e84a6a", "clothes-legs": "#3a5a8a"}},
+  {"model": "base:spectator", "at": [-75.42, -11.12], "yaw": 83.6, "lift": 0.16, "tint": {"clothes": "#2ac0c8", "clothes-legs": "#6a4a7a"}},
+  {"model": "base:spectator", "at": [-76.51, -11.27], "yaw": 266.6, "lift": 0.16, "tint": {"clothes": "#f5c23a", "clothes-legs": "#2a2c38"}},
+  {"model": "base:spectator", "at": [-77.61, -11.06], "yaw": 96.7, "lift": 0.16, "tint": {"clothes": "#6a4ac0", "clothes-legs": "#8fb0d0"}},
+  {"model": "base:spectator", "at": [-78.71, -11.22], "yaw": 109.7, "lift": 0.16, "tint": {"clothes": "#f4f0e6", "clothes-legs": "#e8e0d0"}},
+  {"model": "base:spectator", "at": [-68.33, -10.98], "yaw": 181.5, "lift": 0.16, "tint": {"clothes": "#f4f0e6", "clothes-legs": "#e8e0d0"}},
+  {"model": "base:spectator", "at": [-32.69, -9.64], "yaw": 332.0, "lift": 0.16, "tint": {"clothes": "#ef7a3a", "clothes-legs": "#3a5a8a"}},
+  {"model": "base:spectator", "at": [-31.67, -10.01], "yaw": 52.0, "lift": 0.16, "tint": {"clothes": "#3a6ad8", "clothes-legs": "#6a4a7a"}},
+  {"model": "base:spectator", "at": [-118.59, 4.14], "yaw": 103.2, "lift": 0.16, "tint": {"clothes": "#e06ab8", "clothes-legs": "#2a2c38"}},
+  {"model": "base:spectator", "at": [-117.48, 4.3], "yaw": 263.1, "lift": 0.16, "tint": {"clothes": "#48b878", "clothes-legs": "#8fb0d0"}},
+  {"model": "base:spectator", "at": [-108.51, -12.25], "yaw": 352.9, "lift": 0.16, "tint": {"clothes": "#e84a6a", "clothes-legs": "#e8e0d0"}},
+  {"model": "base:cafe-table", "at": [-119.9, 4.27], "yaw": 3.2, "lift": 0.16, "tint": {"paint": "#f4d03a"}},
+  {"model": "base:cafe-table", "at": [-106.86, 4.95], "yaw": 2.8, "lift": 0.16, "tint": {"paint": "#e05a4a"}},
+  {"model": "mirror-ball", "at": [-34.96, 12.39], "yaw": 2.0, "lift": 12.4}
+] }

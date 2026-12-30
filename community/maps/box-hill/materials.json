@@ -1,0 +1,143 @@
+{
+  "materials": {
+    "paint-wall": {
+      "color": "#e4ddd0",
+      "build": {
+        "wall": "flint",
+        "roof": "plain-tile",
+        "seed": 0.21
+      }
+    },
+    "paint-wall-wf": {
+      "color": "#e4ddd0",
+      "build": {
+        "wall": "flint",
+        "roof": "plain-tile",
+        "seed": 0.21
+      }
+    },
+    "paint-roof": {
+      "color": "#a65a3e",
+      "build": {
+        "wall": "brick",
+        "roof": "plain-tile",
+        "seed": 0.43
+      }
+    },
+    "paint-roof-wrb": {
+      "color": "#a65a3e",
+      "build": {
+        "wall": "brick",
+        "roof": "plain-tile",
+        "seed": 0.43
+      }
+    },
+    "paint-chimney": {
+      "color": "#9a4c36",
+      "build": {
+        "wall": "brick",
+        "roof": "plain-tile",
+        "seed": 0.6
+      }
+    },
+    "paint-socle": {
+      "color": "#9a4c36",
+      "build": {
+        "wall": "brick",
+        "roof": "plain-tile",
+        "seed": 0.7
+      }
+    },
+    "paint-socle-stone": {
+      "color": "#9a4c36",
+      "build": {
+        "wall": "brick",
+        "roof": "plain-tile",
+        "seed": 0.7
+      }
+    },
+    "paint-socle-wrb": {
+      "color": "#9a4c36",
+      "build": {
+        "wall": "brick",
+        "roof": "plain-tile",
+        "seed": 0.7
+      }
+    },
+    "paint-shutter": {
+      "color": "#e4ddd0",
+      "build": {
+        "wall": "flint",
+        "roof": "plain-tile",
+        "seed": 0.21
+      }
+    },
+    "paint-trim": {
+      "color": "#f4f1ea"
+    },
+    "cottage-b-gable-low/paint-wall": {
+      "color": "#b0583e",
+      "build": {
+        "wall": "brick",
+        "roof": "plain-tile",
+        "seed": 0.33
+      }
+    },
+    "cottage-b-gable-low/paint-shutter": {
+      "color": "#b0583e",
+      "build": {
+        "wall": "brick",
+        "roof": "plain-tile",
+        "seed": 0.33
+      }
+    },
+    "townhouse-2-gable-low/paint-wall": {
+      "color": "#a8543c",
+      "build": {
+        "wall": "brick",
+        "roof": "plain-tile",
+        "seed": 0.52
+      }
+    },
+    "townhouse-2-gable-low/paint-shutter": {
+      "color": "#a8543c",
+      "build": {
+        "wall": "brick",
+        "roof": "plain-tile",
+        "seed": 0.52
+      }
+    },
+    "farmhouse-gable-low/paint-wall": {
+      "color": "#b4603f",
+      "build": {
+        "wall": "brick",
+        "roof": "plain-tile",
+        "seed": 0.12
+      }
+    },
+    "farmhouse-gable-low/paint-shutter": {
+      "color": "#b4603f",
+      "build": {
+        "wall": "brick",
+        "roof": "plain-tile",
+        "seed": 0.12
+      }
+    },
+    "villa-gable-low/paint-wall": {
+      "color": "#efe9dc",
+      "build": {
+        "wall": "render",
+        "roof": "plain-tile",
+        "seed": 0.8
+      }
+    },
+    "villa-gable-low/paint-shutter": {
+      "color": "#efe9dc",
+      "build": {
+        "wall": "render",
+        "roof": "plain-tile",
+        "seed": 0.8
+      }
+    }
+  }
+}

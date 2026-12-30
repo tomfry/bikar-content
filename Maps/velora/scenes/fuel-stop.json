@@ -1,0 +1,6 @@
+{ "pieces": [
+    { "model": "base:scene-fuel-stop", "at": [0, 0] },
+    { "model": "base:pickup", "at": [-2.5, 10], "yaw": -78.995, "tint": { "paint": "#d8c8a0" } },
+    { "model": "base:man", "at": [-5.6, 0.6], "yaw": -80.214, "tint": { "clothes": "#e0a030", "clothes-legs": "#2e3440" } },
+    { "model": "base:dog", "at": [0.2, 1.2], "yaw": 90 }
+] }

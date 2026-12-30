@@ -1,0 +1,13 @@
+# sand-cap.far: sand over a block (far)
+# Made by tools/make_map.py for The Blocklands (CC-BY-4.0).
+# 2 triangles
+v -2.02 0.2 -2.02
+v -2.02 0.2 2.02
+v 2.02 0.2 2.02
+v 2.02 0.2 -2.02
+vt -0.505 -0.505
+vt -0.505 0.505
+vt 0.505 0.505
+vt 0.505 -0.505
+usemtl sand
+f 1/1 2/2 3/3 4/4

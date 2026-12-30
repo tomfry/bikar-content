@@ -1,0 +1,5 @@
+{ "pieces": [
+    { "model": "base:scene-feeding-rack", "at": [0, 0] },
+    { "model": "base:deer", "at": [-2.2, -1.4], "yaw": -78.378, "scale": 0.9714 },
+    { "model": "base:deer", "at": [1.2, 3.2], "yaw": 155.065, "scale": 1.0905 }
+] }

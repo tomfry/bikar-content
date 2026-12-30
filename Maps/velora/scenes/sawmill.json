@@ -1,0 +1,4 @@
+{ "pieces": [
+    { "model": "base:scene-sawmill", "at": [0, 0] },
+    { "model": "base:man", "at": [2.6, 1.4], "yaw": 90, "tint": { "clothes": "#3a8a5a", "clothes-legs": "#8a8a80" } }
+] }

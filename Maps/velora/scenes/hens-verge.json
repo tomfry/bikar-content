@@ -1,0 +1,10 @@
+{ "pieces": [
+    {"model": "base:hen", "at": [0.702, 4.289], "yaw": 285.0, "scale": 1.03},
+    {"model": "base:hen", "at": [0.64, -0.227], "yaw": 317.7, "scale": 0.91},
+    {"model": "base:hen", "at": [2.176, -3.12], "yaw": 359.0, "scale": 1.09},
+    {"model": "base:hen", "from": "spectacular", "at": [-0.197, -0.419], "yaw": 316.6, "scale": 1.03},
+    {"model": "base:hen", "at": [1.308, -2.439], "yaw": 407.8, "scale": 1.01},
+    {"model": "base:hen", "from": "spectacular", "at": [0.272, -3.832], "yaw": 270.9, "scale": 0.92},
+    {"model": "base:hen", "at": [-1.952, 3.123], "yaw": 354.7, "scale": 0.95},
+    {"model": "base:trough", "at": [3.2, -1.5], "yaw": 30}
+] }

@@ -1,0 +1,24 @@
+# A cola's advert painted up the end of a house, two storeys high (velora:wall-advert-fizzwheel): 8 triangles.
+# Written by Tools/models/gen/scenes_quiet.py: change it there.
+v 1.41 0 -0.05 1 1 1
+v -1.41 0 -0.05 1 1 1
+v -1.41 6.1 -0.05 1 1 1
+v 1.41 6.1 -0.05 1 1 1
+v -1.41 0 -0.05 0.725 0.678 0.573
+v -1.41 6.1 -0.05 0.725 0.678 0.573
+v -1.41 6.1 0.1 0.725 0.678 0.573
+v -1.41 0 0.1 0.725 0.678 0.573
+v 1.41 0 0.1 0.725 0.678 0.573
+v 1.41 6.1 0.1 0.725 0.678 0.573
+v 1.41 6.1 -0.05 0.725 0.678 0.573
+v 1.41 0 -0.05 0.725 0.678 0.573
+vt 0 0
+vt 1 0
+vt 1 1
+vt 0 1
+usemtl advert
+f 1/1 2/2 3/3 4/4
+usemtl plain
+f 5 6 7 8
+f 9 10 11 12
+f 7 10 11 6

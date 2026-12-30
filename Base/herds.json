@@ -1,0 +1,5 @@
+{
+  "herds": {
+    "deer": { "model": "deer", "count": 7, "spread": 14, "spacing": 2.2, "sink": 0.05, "vary": { "scale": [0.88, 1.18] } }
+  }
+}

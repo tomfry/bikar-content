@@ -1,0 +1,688 @@
+{
+  "author": {
+    "key": "9833ac799e04f8ac4249c74b7f6a53260e80baffb60a00e005bdbe06048c43bb",
+    "name": "Bikar Maps"
+  },
+  "blurb": "A sunny world built of blocks: turf over earth on every step, crags of stone, sand at the lakes, square trees and slab clouds. Three courses: the Blocklands Loop's rolling farmland, the flat and fast Lantern Lake, and Crag Pass, up through the crags and under a stone arch, past a waterfall and home along Long Water. Its own riders race you in pixel kit. Every block drawn for Bikar, inspired by block-built worlds: copy it, change it, make your own.",
+  "created": "2026-11-14",
+  "credits": "Made for Bikar, an example map: copy it, change it, make it yours.",
+  "format": 2,
+  "id": "blocklands",
+  "license": "CC-BY-4.0",
+  "name": "The Blocklands",
+  "routes": [
+    {
+      "blurb": "9.4 km of rolling farmland: Lantern Lane past the farms and the hamlet, the Staircase up to the ridge under the Stacks, down through Cubewood, the Pine Stack kick and the Brickyard Sprint to the line.",
+      "id": "blocklands-loop",
+      "labels": true,
+      "legs": [
+        {
+          "grade": 0,
+          "length": 706
+        },
+        {
+          "grade": 1.5,
+          "length": 612
+        },
+        {
+          "grade": 4,
+          "length": 1412,
+          "name": "The Staircase"
+        },
+        {
+          "grade": 5.5,
+          "length": 518
+        },
+        {
+          "grade": 0.5,
+          "length": 941
+        },
+        {
+          "grade": -4,
+          "length": 753
+        },
+        {
+          "grade": -5,
+          "length": 753
+        },
+        {
+          "grade": 0,
+          "length": 753
+        },
+        {
+          "grade": 4.5,
+          "length": 471,
+          "name": "Pine Stack"
+        },
+        {
+          "grade": -3.5,
+          "length": 565
+        },
+        {
+          "grade": -4.9325,
+          "length": 659
+        },
+        {
+          "grade": 0,
+          "kind": "sprint",
+          "length": 424,
+          "name": "Brickyard Sprint"
+        },
+        {
+          "grade": 0,
+          "length": 847
+        }
+      ],
+      "name": "Blocklands Loop",
+      "points": [
+        [0,1008],
+        [560,1064],
+        [1120,1008],
+        [1624,784],
+        [1904,392],
+        [1960,-56],
+        [1792,-504],
+        [1456,-840],
+        [1008,-1064],
+        [448,-1176],
+        [-112,-1120],
+        [-672,-952],
+        [-1120,-672],
+        [-1456,-280],
+        [-1568,168],
+        [-1456,616],
+        [-1120,952],
+        [-560,1064]
+      ],
+      "startAt": 0,
+      "streets": [
+        {
+          "name": "Lantern Lane",
+          "start": 0
+        },
+        {
+          "name": "The Staircase",
+          "start": 0.14
+        },
+        {
+          "name": "Stacks Ridge",
+          "start": 0.345
+        },
+        {
+          "name": "Cubewood Drop",
+          "start": 0.445
+        },
+        {
+          "name": "Pine Stack",
+          "start": 0.685
+        },
+        {
+          "name": "Farm Track",
+          "start": 0.795
+        },
+        {
+          "name": "Brickyard",
+          "start": 0.865
+        },
+        {
+          "name": "Lantern Lane",
+          "start": 0.955
+        }
+      ]
+    },
+    {
+      "blurb": "5.6 km, flat and fast, round Lantern Lake: past the jetties and the sand, over Jetty Rise and the Cobble Kick, and a sprint between the lanterns.",
+      "id": "lantern-lake",
+      "labels": true,
+      "legs": [
+        {
+          "grade": 0,
+          "length": 777
+        },
+        {
+          "grade": 3,
+          "length": 555,
+          "name": "Jetty Rise"
+        },
+        {
+          "grade": -3,
+          "length": 555
+        },
+        {
+          "grade": 0,
+          "length": 1555
+        },
+        {
+          "grade": 2.5,
+          "length": 444,
+          "name": "Cobble Kick"
+        },
+        {
+          "grade": -2.5,
+          "length": 444
+        },
+        {
+          "grade": 0,
+          "kind": "sprint",
+          "length": 444,
+          "name": "Lantern Sprint"
+        },
+        {
+          "grade": 0,
+          "length": 779
+        }
+      ],
+      "name": "Lantern Lake",
+      "points": [
+        [-800,430],
+        [0,410],
+        [800,430],
+        [1020,260],
+        [1020,-260],
+        [800,-520],
+        [0,-580],
+        [-800,-520],
+        [-1020,-260],
+        [-1020,260]
+      ],
+      "startAt": 0,
+      "streets": [
+        {
+          "name": "Shore Road",
+          "start": 0
+        },
+        {
+          "name": "Jetty Rise",
+          "start": 0.14
+        },
+        {
+          "name": "Mill Lane",
+          "start": 0.34
+        },
+        {
+          "name": "Cobble Kick",
+          "start": 0.62
+        },
+        {
+          "name": "Lantern Row",
+          "start": 0.78
+        }
+      ]
+    },
+    {
+      "blurb": "14.5 km in the mountains: the Pass's switchbacks climb 3.6 km at up to 7.5% through the crags and under the stone arch, the High Cols, a fast drop past the falls, the Pillar Kick, and home flat along Long Water to the Riverside Sprint.",
+      "id": "crag-pass",
+      "labels": true,
+      "legs": [
+        {
+          "grade": 1,
+          "length": 850
+        },
+        {
+          "grade": 5,
+          "length": 900,
+          "name": "Crag Pass"
+        },
+        {
+          "grade": 6.5,
+          "length": 900
+        },
+        {
+          "grade": 7.5,
+          "length": 900
+        },
+        {
+          "grade": 6,
+          "length": 900
+        },
+        {
+          "grade": -0.5,
+          "length": 2100
+        },
+        {
+          "grade": -6,
+          "length": 1000
+        },
+        {
+          "grade": -7.5,
+          "length": 1000
+        },
+        {
+          "grade": -6.5,
+          "length": 1000
+        },
+        {
+          "grade": 4.5,
+          "length": 630,
+          "name": "Pillar Kick"
+        },
+        {
+          "grade": -5.135,
+          "length": 1000
+        },
+        {
+          "grade": 0,
+          "length": 1900
+        },
+        {
+          "grade": 0,
+          "kind": "sprint",
+          "length": 400,
+          "name": "Riverside Sprint"
+        },
+        {
+          "grade": 0,
+          "length": 1029
+        }
+      ],
+      "name": "Crag Pass",
+      "points": [
+        [-2300,-2040],
+        [-2300,-2880],
+        [-2370,-3440],
+        [-2160,-3860],
+        [-2580,-4140],
+        [-2160,-4420],
+        [-2580,-4700],
+        [-2230,-5050],
+        [-2440,-5470],
+        [-3000,-5820],
+        [-3700,-5960],
+        [-4400,-5820],
+        [-5100,-5540],
+        [-5660,-4980],
+        [-5940,-4280],
+        [-5940,-3580],
+        [-5660,-3020],
+        [-5520,-2040],
+        [-4820,-1830],
+        [-4120,-1760],
+        [-3420,-1830],
+        [-2860,-1900]
+      ],
+      "startAt": 0,
+      "streets": [
+        {
+          "name": "Blossom Road",
+          "start": 0
+        },
+        {
+          "name": "Crag Pass",
+          "start": 0.06
+        },
+        {
+          "name": "High Cols",
+          "start": 0.31
+        },
+        {
+          "name": "Falls Drop",
+          "start": 0.455
+        },
+        {
+          "name": "Pillar Kick",
+          "start": 0.68
+        },
+        {
+          "name": "Long Water",
+          "start": 0.78
+        }
+      ]
+    }
+  ],
+  "version": 4,
+  "world": {
+    "box": {
+      "origin": [-6200,-6200],
+      "size": 9000
+    },
+    "followRegions": true,
+    "regions": [
+      {
+        "biome": "village",
+        "centre": [900,1150],
+        "flavour": "temperate",
+        "name": "Flower Meadows",
+        "radius": 900
+      },
+      {
+        "biome": "alpine",
+        "centre": [2000,-150],
+        "flavour": "alpine",
+        "name": "Greenstep Meadows",
+        "radius": 1300
+      },
+      {
+        "biome": "village",
+        "centre": [0,0],
+        "flavour": "temperate",
+        "name": "Lantern Shore",
+        "radius": 950
+      },
+      {
+        "biome": "forest",
+        "centre": [-1700,100],
+        "name": "Cubewood",
+        "radius": 1300
+      },
+      {
+        "biome": "alpine",
+        "centre": [300,-2700],
+        "flavour": "alpine",
+        "name": "The Stacks",
+        "radius": 1500
+      },
+      {
+        "biome": "alpine",
+        "centre": [-4100,-4100],
+        "flavour": "alpine",
+        "name": "Crag Highlands",
+        "radius": 2300
+      },
+      {
+        "biome": "village",
+        "centre": [-2100,-2500],
+        "flavour": "temperate",
+        "name": "Blossom Dell",
+        "radius": 500
+      },
+      {
+        "biome": "village",
+        "centre": [-4000,-1750],
+        "flavour": "temperate",
+        "name": "Long Water",
+        "radius": 900
+      }
+    ],
+    "terrain": {
+      "hills": [
+        {
+          "centre": [620,-1560],
+          "height": 46,
+          "sigma": [380,220]
+        },
+        {
+          "centre": [2450,250],
+          "height": 40,
+          "sigma": [320,520]
+        },
+        {
+          "centre": [-2350,300],
+          "height": 44,
+          "sigma": [380,600]
+        },
+        {
+          "centre": [0,1750],
+          "height": 30,
+          "sigma": [900,320]
+        },
+        {
+          "centre": [0,-860],
+          "height": 12,
+          "sigma": [520,110]
+        },
+        {
+          "centre": [1300,60],
+          "height": 14,
+          "sigma": [140,260]
+        },
+        {
+          "centre": [-1350,-200],
+          "height": 10,
+          "sigma": [130,200]
+        },
+        {
+          "centre": [-1650,-3600],
+          "height": 60,
+          "sigma": [260,500]
+        },
+        {
+          "centre": [-4000,-1250],
+          "height": 26,
+          "sigma": [900,160]
+        }
+      ],
+      "lakes": [
+        {
+          "bank": 36,
+          "depth": 0.8,
+          "level": -1.5,
+          "name": "Lantern Lake",
+          "points": [
+            [-620,-172],
+            [-600,-172],
+            [-600,-204],
+            [-564,-204],
+            [-564,-228],
+            [-548,-228],
+            [-548,-256],
+            [-508,-256],
+            [-508,-284],
+            [-460,-284],
+            [-460,-300],
+            [-416,-300],
+            [-416,-316],
+            [-364,-316],
+            [-364,-308],
+            [-324,-308],
+            [-324,-292],
+            [-272,-292],
+            [-272,-304],
+            [-228,-304],
+            [-228,-324],
+            [-152,-324],
+            [-152,-336],
+            [-92,-336],
+            [-92,-348],
+            [-12,-348],
+            [-12,-340],
+            [52,-340],
+            [52,-324],
+            [120,-324],
+            [120,-308],
+            [180,-308],
+            [180,-316],
+            [248,-316],
+            [248,-332],
+            [300,-332],
+            [300,-344],
+            [368,-344],
+            [368,-328],
+            [420,-328],
+            [420,-308],
+            [464,-308],
+            [464,-288],
+            [512,-288],
+            [512,-264],
+            [548,-264],
+            [548,-236],
+            [568,-236],
+            [568,-208],
+            [596,-208],
+            [596,-176],
+            [624,-176],
+            [624,-120],
+            [616,-120],
+            [616,-64],
+            [624,-64],
+            [624,56],
+            [612,56],
+            [612,128],
+            [620,128],
+            [620,180],
+            [588,180],
+            [588,204],
+            [564,204],
+            [564,236],
+            [540,236],
+            [540,264],
+            [500,264],
+            [500,288],
+            [460,288],
+            [460,304],
+            [416,304],
+            [416,316],
+            [360,316],
+            [360,336],
+            [296,336],
+            [296,348],
+            [208,348],
+            [208,340],
+            [152,340],
+            [152,324],
+            [120,324],
+            [120,304],
+            [56,304],
+            [56,296],
+            [4,296],
+            [4,308],
+            [-60,308],
+            [-60,324],
+            [-124,324],
+            [-124,332],
+            [-196,332],
+            [-196,340],
+            [-252,340],
+            [-252,352],
+            [-348,352],
+            [-348,340],
+            [-404,340],
+            [-404,320],
+            [-456,320],
+            [-456,304],
+            [-504,304],
+            [-504,280],
+            [-548,280],
+            [-548,252],
+            [-572,252],
+            [-572,220],
+            [-604,220],
+            [-604,188],
+            [-624,188],
+            [-624,120],
+            [-616,120],
+            [-616,44],
+            [-624,44],
+            [-624,-60],
+            [-612,-60],
+            [-612,-128],
+            [-620,-128]
+          ]
+        },
+        {
+          "bank": 12,
+          "level": -1.5,
+          "name": "Glimmer Pond",
+          "points": [
+            [-1500,60],
+            [-1432,60],
+            [-1432,100],
+            [-1396,100],
+            [-1396,220],
+            [-1432,220],
+            [-1432,260],
+            [-1500,260]
+          ]
+        },
+        {
+          "bank": 26,
+          "depth": 0.8,
+          "level": -1.5,
+          "name": "Long Water",
+          "points": [
+            [-5200,-1688],
+            [-5100,-1688],
+            [-5000,-1688],
+            [-5000,-1684],
+            [-4900,-1684],
+            [-4900,-1688],
+            [-4800,-1688],
+            [-4800,-1692],
+            [-4700,-1692],
+            [-4700,-1680],
+            [-4600,-1680],
+            [-4600,-1692],
+            [-4500,-1692],
+            [-4500,-1680],
+            [-4400,-1680],
+            [-4300,-1680],
+            [-4300,-1688],
+            [-4200,-1688],
+            [-4200,-1696],
+            [-4100,-1696],
+            [-4100,-1680],
+            [-4000,-1680],
+            [-3900,-1680],
+            [-3800,-1680],
+            [-3800,-1688],
+            [-3700,-1688],
+            [-3700,-1680],
+            [-3600,-1680],
+            [-3600,-1692],
+            [-3500,-1692],
+            [-3500,-1684],
+            [-3400,-1684],
+            [-3300,-1684],
+            [-3300,-1692],
+            [-3200,-1692],
+            [-3200,-1688],
+            [-3100,-1688],
+            [-3100,-1680],
+            [-3000,-1680],
+            [-3000,-1696],
+            [-3000,-1588],
+            [-3000,-1592],
+            [-3100,-1592],
+            [-3100,-1588],
+            [-3200,-1588],
+            [-3300,-1588],
+            [-3400,-1588],
+            [-3400,-1596],
+            [-3500,-1596],
+            [-3500,-1592],
+            [-3600,-1592],
+            [-3600,-1600],
+            [-3700,-1600],
+            [-3800,-1600],
+            [-3900,-1600],
+            [-3900,-1588],
+            [-4000,-1588],
+            [-4000,-1600],
+            [-4100,-1600],
+            [-4100,-1580],
+            [-4200,-1580],
+            [-4200,-1572],
+            [-4300,-1572],
+            [-4300,-1600],
+            [-4400,-1600],
+            [-4400,-1572],
+            [-4500,-1572],
+            [-4500,-1600],
+            [-4600,-1600],
+            [-4600,-1588],
+            [-4700,-1588],
+            [-4700,-1592],
+            [-4800,-1592],
+            [-4900,-1592],
+            [-4900,-1588],
+            [-5000,-1588],
+            [-5000,-1592],
+            [-5100,-1592],
+            [-5100,-1600],
+            [-5200,-1600]
+          ]
+        },
+        {
+          "level": 60,
+          "name": "Falls Pool",
+          "points": [
+            [-5728,-4748],
+            [-5688,-4748],
+            [-5688,-4716],
+            [-5728,-4716]
+          ]
+        }
+      ],
+      "snowline": 270
+    }
+  }
+}

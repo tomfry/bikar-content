@@ -1,0 +1,9 @@
+# town-hotel.far (Velora).
+# Made by Tools/models/gen/velora_town.py: change it there.
+# 2 triangles.
+v -4.8 3.7 0 0.55 0.229 0.259
+v 4.8 3.7 0 0.55 0.229 0.259
+v 4.8 1.5 0 0.55 0.229 0.259
+v -4.8 1.5 0 0.55 0.229 0.259
+usemtl glow
+f 1 2 3 4

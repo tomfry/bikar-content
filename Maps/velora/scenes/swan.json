@@ -1,0 +1,3 @@
+{ "pieces": [
+    {"model": "base:swan", "at": [0, 2.4], "yaw": 145.4, "lift": -0.05, "flat": true}
+] }

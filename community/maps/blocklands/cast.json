@@ -1,0 +1,151 @@
+{
+ "riders": [
+  {
+   "id": "boxley",
+   "name": "Boxley",
+   "emoji": "🧱",
+   "skin": "cobble-crew",
+   "specialty": "rouleur",
+   "personality": "friendly",
+   "strength": 1.0,
+   "aggression": 0.4,
+   "chattiness": 0.6,
+   "bio": "Builds a ride the way he'd build a wall: one steady course at a time, all of them square.",
+   "lines": {
+    "start": [
+     "Morning, {user}. Lovely day for laying down some kilometres."
+    ],
+    "passedYou": [
+     "Sorry, coming through. Mind the corners, they're very square here."
+    ],
+    "halfway": [
+     "Halfway round. Every block of it level, apart from the ones that aren't."
+    ],
+    "lostToYou": [
+     "Well ridden, {user}. Built like a good wall, that."
+    ]
+   }
+  },
+  {
+   "id": "tessel",
+   "name": "Tessel",
+   "emoji": "🟩",
+   "skin": "meadow-guild",
+   "specialty": "climber",
+   "personality": "coach",
+   "strength": 1.04,
+   "aggression": 0.65,
+   "chattiness": 0.6,
+   "bio": "Counts the Staircase in blocks, not metres. There are a lot of blocks.",
+   "lines": {
+    "climbAhead": [
+     "The Staircase is coming. One step at a time, {user}: they're all the same height.",
+     "Climb ahead at {grade} percent. Sit down, spin, count the steps."
+    ],
+    "attack": [
+     "Up the steps! Stay on my wheel."
+    ],
+    "cracked": [
+     "Ran out of steps. Or legs. One of those."
+    ]
+   }
+  },
+  {
+   "id": "vox",
+   "name": "Vox",
+   "emoji": "🔷",
+   "skin": "lantern-club",
+   "specialty": "sprinter",
+   "personality": "hype",
+   "strength": 1.03,
+   "aggression": 0.75,
+   "chattiness": 0.8,
+   "bio": "Lives for the Brickyard Sprint. Talks in capitals, rides in the top gear.",
+   "lines": {
+    "start": [
+     "LET'S STACK SOME WATTS!"
+    ],
+    "leadOut": [
+     "Brickyard's coming, {user}! Line up behind me!"
+    ],
+    "segmentTaken": [
+     "Sprint taken! Somebody put that on a banner!"
+    ],
+    "beatYou": [
+     "Pixel perfect, {user}! Again tomorrow?"
+    ]
+   }
+  },
+  {
+   "id": "dottie",
+   "name": "Dottie",
+   "emoji": "🟥",
+   "skin": "orchard-riders",
+   "specialty": "puncheur",
+   "personality": "chaotic",
+   "strength": 1.0,
+   "aggression": 0.8,
+   "chattiness": 0.65,
+   "bio": "Small, square and first up every kick. Has never once braked for a corner, there being only right angles here.",
+   "lines": {
+    "attack": [
+     "Kick! Kick! Kick!",
+     "Pine Stack's mine, {user}."
+    ],
+    "idle": [
+     "Do you think the clouds know they're square?",
+     "Counted the lanterns. Lost count. Starting again."
+    ],
+    "powerUp": [
+     "Power-up! Tastes like blueberries."
+    ]
+   }
+  },
+  {
+   "id": "basalt",
+   "name": "Basalt",
+   "emoji": "🪨",
+   "skin": "cobble-crew",
+   "specialty": "diesel",
+   "personality": "deadpan",
+   "strength": 0.97,
+   "aggression": 0.3,
+   "chattiness": 0.45,
+   "bio": "Never attacks. Never stops. Has the conversation of a paving slab and the pace of one rolling downhill.",
+   "lines": {
+    "youPassed": [
+     "Noted."
+    ],
+    "trailing": [
+     "{gap} back. Still rolling."
+    ],
+    "finalKm": [
+     "One kilometre. About two hundred and fifty blocks."
+    ]
+   }
+  },
+  {
+   "id": "pip-pixel",
+   "name": "Pip Pixel",
+   "emoji": "🌼",
+   "skin": "meadow-guild",
+   "specialty": "breakaway",
+   "personality": "philosopher",
+   "strength": 0.99,
+   "aggression": 0.6,
+   "chattiness": 0.55,
+   "bio": "Rides off the front to have a better look at the clouds. They're square here, which raises questions.",
+   "lines": {
+    "leading": [
+     "Out here alone, every block is a thought."
+    ],
+    "warmup": [
+     "If a tree is made of cubes, is it still a tree? Discuss while we spin."
+    ],
+    "trailing": [
+     "Being behind is only being ahead, facing the other way."
+    ]
+   }
+  }
+ ]
+}

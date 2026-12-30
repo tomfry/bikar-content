@@ -1,0 +1,7 @@
+{ "pieces": [
+    {"model": "base:cow-jersey-grazing", "at": [10.531, 2.602], "yaw": 179.9, "scale": 0.93},
+    {"model": "base:cow-chestnut-and-white", "at": [5.466, 6.949], "yaw": 248.1, "scale": 0.98},
+    {"model": "base:cow-chestnut-and-white", "at": [-5.472, -10.201], "yaw": 142.6, "scale": 1.05},
+    {"model": "base:cow-chestnut-and-white-grazing", "from": "spectacular", "at": [-8.782, 2.66], "yaw": 240.5, "scale": 1.02},
+    {"model": "base:cow-jersey", "at": [-8.345, 8.625], "yaw": 208.9, "scale": 0.98}
+] }

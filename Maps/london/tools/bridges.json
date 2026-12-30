@@ -1,0 +1,90 @@
+{
+  "about": "London's bridge looks, for the bake (BikarTests/BridgeBake.swift with BikarTests/BridgeTool.swift): which look each bridge in the city's data has, by part of its name, and where its railway bridges are. The bake writes the bridges as models where they stand (models/, placed by landmarks.json). Not read by the game.",
+  "arches": {
+    "green-arches": {
+      "about": "Westminster Bridge (Thomas Page and Charles Barry, 1862): seven shallow cast-iron arches, the central one widest, in the green of the Commons' benches, Barry's Gothic spandrels, triple lamps, shields on its piers, and the South Bank Lion and Boadicea's chariot at its ends; 26 m wide. The ridden crossings' arches too, without what stands on it.",
+      "paint": "#4e8c6c", "trim": "#78ae90", "parapetColor": "#4e8c6c", "stone": "#a9a69c", "lampColor": "#24402f",
+      "halfWidth": 13, "carriage": 8.6, "spans": [0.8, 0.88, 0.95, 1, 0.95, 0.88, 0.8], "pier": 5.4, "springUp": 1.1,
+      "depth": 1.3, "rib": 0.85, "crown": 1.4, "spandrel": "gothic", "parapet": "balustrade", "lamp": "triple",
+      "lampSpacing": 30, "innerRibs": 4, "extra": "shields-and-statues"
+    },
+    "red-arches": {
+      "about": "Lambeth Bridge (Humphreys and Blomfield, 1932): five steel arches in the red of the Lords' benches, with the pine-cone obelisks at its ends; 18 m wide.",
+      "paint": "#b3262c", "trim": "#dad3c2", "parapetColor": "#b3262c", "stone": "#a9a69c", "lampColor": "#232326",
+      "halfWidth": 9, "carriage": 6, "spans": [0.86, 0.96, 1, 0.96, 0.86], "pier": 5, "springUp": 1.3,
+      "depth": 1.2, "rib": 1.0, "crown": 2.4, "spandrel": "posts", "parapet": "balustrade", "lamp": "single",
+      "lampSpacing": 34, "innerRibs": 3, "extra": "obelisks"
+    },
+    "red-steel-arches": {
+      "about": "Vauxhall Bridge (Binnie and Fitzmaurice, 1906): five steel arches on granite piers, red with yellow lining, and Drury's and Pomeroy's bronzes over the piers; 24 m wide.",
+      "paint": "#a8322a", "trim": "#e2b848", "parapetColor": "#a8322a", "stone": "#a9a69c", "lampColor": "#2a2c30",
+      "halfWidth": 12, "carriage": 8, "spans": [0.94, 1, 1, 1, 0.94], "pier": 6.4, "springUp": 1.1,
+      "depth": 1.4, "rib": 1.1, "crown": 1.8, "spandrel": "lattice", "parapet": "solid", "lamp": "single",
+      "lampSpacing": 34, "innerRibs": 4, "ribEdge": "#e2b848", "extra": "pier-figures"
+    },
+    "gilded-arches": {
+      "about": "Battersea Bridge (Bazalgette, 1890): five cast-iron arches, dark green with gilded spandrels and a Moorish lattice balustrade; only 12 m wide.",
+      "paint": "#24503a", "trim": "#d8b04a", "parapetColor": "#24503a", "stone": "#a9a69c", "lampColor": "#24503a",
+      "halfWidth": 6.2, "carriage": 3.7, "spans": [0.8, 0.93, 1, 0.93, 0.8], "pier": 5, "springUp": 1.0,
+      "depth": 1.1, "rib": 0.9, "crown": 2.8, "spandrel": "roundels", "parapet": "lattice", "lamp": "double",
+      "lampSpacing": 30, "innerRibs": 2, "ribEdge": "#d8b04a", "extra": "pier-roundels"
+    },
+    "stone-spans": {
+      "about": "Waterloo Bridge (Giles Gilbert Scott, 1945): five shallow spans of box girders that deepen to the piers so they read as arches, faced in Portland stone, on slim piers; open underneath between the edge girders. Ridden: its widths are the crossing's.",
+      "paint": "#e2dccb", "trim": "#efeadd", "parapetColor": "#e2dccb", "stone": "#e2dccb", "lampColor": "#3a3f44",
+      "halfWidth": 0, "carriage": 0, "spans": [0.92, 1, 1.04, 1, 0.92], "pier": 4.6, "springUp": 2.0, "springBelowDeck": 4.6,
+      "depth": 1.25, "rib": 0.15, "crown": 0, "spandrel": "solid", "parapet": "solid", "lamp": "plain",
+      "lampSpacing": 30, "innerRibs": 0, "edgeGirder": 3.4, "roundCutwater": true
+    },
+    "concrete-spans": {
+      "about": "London Bridge (Mott, Hay and Anderson, 1973): three spans of prestressed concrete box girders, deepest over the two piers, plain grey concrete with a granite-grey parapet and a steel rail, open underneath between the edge girders. Ridden: its widths are the crossing's.",
+      "paint": "#c4c1ba", "trim": "#d6d3cc", "parapetColor": "#b9b6af", "stone": "#bdb9b0", "lampColor": "#33373b",
+      "halfWidth": 0, "carriage": 0, "spans": [0.76, 1, 0.76], "pier": 5.5, "springUp": 2.4, "springBelowDeck": 5.2,
+      "depth": 1.4, "rib": 0.15, "crown": 0, "spandrel": "solid", "parapet": "solid", "lamp": "plain",
+      "lampSpacing": 32, "innerRibs": 0, "edgeGirder": 4.2, "roundCutwater": false
+    },
+    "green-yellow-arches": {
+      "about": "Southwark Bridge (Mott and Hay, Ernest George, 1921): three steel arches on granite piers, painted green with yellow lining; about 17 m wide.",
+      "paint": "#3f6f55", "trim": "#e0c050", "parapetColor": "#3f6f55", "stone": "#a9a69c", "lampColor": "#2a3a30",
+      "halfWidth": 9.5, "carriage": 6.5, "spans": [0.9, 1, 0.9], "pier": 6, "springUp": 1.2,
+      "depth": 1.3, "rib": 1.0, "crown": 2.2, "spandrel": "posts", "parapet": "balustrade", "lamp": "single",
+      "lampSpacing": 34, "innerRibs": 3, "ribEdge": "#e0c050"
+    },
+    "red-white-arches": {
+      "about": "Blackfriars Bridge (Joseph Cubitt, 1869): five wrought-iron arches, red with white lining, on granite piers with their stone pulpits; 32 m wide.",
+      "paint": "#b02a2c", "trim": "#eeeae2", "parapetColor": "#b02a2c", "stone": "#a9a69c", "lampColor": "#24262a",
+      "halfWidth": 16, "carriage": 11, "spans": [0.82, 0.94, 1, 0.94, 0.82], "pier": 6.4, "springUp": 1.2,
+      "depth": 1.3, "rib": 1.0, "crown": 2.4, "spandrel": "posts", "parapet": "balustrade", "lamp": "double",
+      "lampSpacing": 32, "innerRibs": 4, "ribEdge": "#eeeae2"
+    }
+  },
+  "named": [
+    { "name": "Southwark", "arch": "green-yellow-arches", "plain": { "fascia": "#3f6f55", "band": "#e0c050", "parapet": "#3f6f55", "stone": "#a8a296", "depth": 1.8 } },
+    { "name": "Blackfriars", "arch": "red-white-arches", "plain": { "fascia": "#b02a2c", "band": "#eeeae2", "parapet": "#b02a2c", "stone": "#a8a296", "depth": 1.8 } },
+    { "name": "Westminster", "arch": "green-arches", "plain": { "fascia": "#2e7a50", "band": "#c9c3b4", "parapet": "#2e7a50", "stone": "#a8a296", "depth": 1.8 } },
+    { "name": "Lambeth", "arch": "red-arches", "plain": { "fascia": "#b0282e", "band": "#d8d2c4", "parapet": "#b0282e", "stone": "#a8a296", "depth": 1.8 } },
+    { "name": "Vauxhall", "arch": "red-steel-arches", "plain": { "fascia": "#a83a2a", "band": "#e0b040", "parapet": "#a83a2a", "stone": "#a8a296", "depth": 2.0 } },
+    { "name": "Battersea", "arch": "gilded-arches" }
+  ],
+  "plainDefault": { "fascia": "#8a8e92", "band": "#c9c3b4", "parapet": "#7a7e82", "stone": "#a8a296", "depth": 1.6 },
+  "ridden": [
+    { "name": "Chelsea", "style": "suspension", "about": "Chelsea Bridge (1937): a self-anchored suspension bridge, its steel towers cream with red bands, its red cables, cream hangers every 3 m, granite piers, stone abutment pylons with gilt lamps." },
+    { "name": "Waterloo", "style": "stone-spans", "carriage": 2.6, "outside": 4.2 },
+    { "name": "London Bridge", "style": "concrete-spans", "carriage": 3.4, "outside": 5.0 },
+    { "name": "Tower Bridge", "style": "bascule", "carriage": 1.4, "outside": 3.0, "about": "Tower Bridge (Jones and Wolfe Barry, 1894): the road's deck is the painted one, pale blue and white; the bake builds the rest (BridgeTool's towerBridge), centred between the river walls: two Gothic towers on granite piers with pointed cutwaters, 61 m apart at the piers, Portland stone and Cornish granite laid in courses, each with four octagonal corner turrets under slate spires and gilt finials, lancet windows, the road through a pointed arch, and a steep hipped slate roof with dormers and a gilt finial 65 m above the water; the bascules' soffits; the two high walkways 44 m up, blue lattice girders with white chords and curved cantilever brackets; the side spans' curved lattice chains from the walkways' level down to 4 m over the road and up to the abutment towers at the river walls, with hangers to the stiffening girders; and floodlit faces and lit walkways at night. Its materials are its own (tower-bridge/stone…, in materials.json)." }
+  ],
+  "riddenDefault": { "style": "green-arches", "carriage": 2.0, "outside": 3.5 },
+  "cableStayed": ["Albert"],
+  "lowSuspension": [
+    { "name": "Millennium", "about": "The Millennium Bridge (Foster, Caro and Arup, 2000): a 4 m aluminium deck between eight cables, four a side, which never rise more than 2.3 m over it, carried on two river piers' steel Y-shaped arms; spans of 108, 144 and 81 m from Bankside to the north bank below St Paul's, the deck on transverse arms clamped to the cables every 8 m, stainless balustrades (BridgeTool's lowSuspensionFootbridge)." }
+  ],
+  "rail": [
+    { "near": [51.5061, -0.1199], "about": "Hungerford Bridge (Hawkshaw, 1864) into Charing Cross: lattice girders over nine spans on iron cylinders and Brunel's two brick piers; either side, the Golden Jubilee footbridges (2002), from the South Bank to the Embankment (OpenStreetMap, ODbL).",
+      "footbridges": [[[51.506653, -0.122574], [51.505359, -0.118406]], [[51.507030, -0.122205], [51.505759, -0.118084]]] },
+    { "near": [51.4845, -0.14735], "about": "Grosvenor Bridge into Victoria: ten steel arch bridges side by side on the 1860 piers, four river spans.", "spans": [1, 1, 1, 1], "pier": 7.5 },
+    { "near": [51.5089, -0.0914], "about": "Cannon Street Railway Bridge (Hawkshaw and Barry, 1866; rebuilt 1982): plain steel girders over five spans on the original paired iron piers.", "spans": [1, 1, 1, 1, 1], "pier": 5 },
+    { "near": [51.5095, -0.1038], "about": "Blackfriars Railway Bridge (1886): five wrought-iron arches beside the road bridge, Blackfriars station's long roof over them.", "spans": [0.82, 0.94, 1, 0.94, 0.82], "pier": 6 }
+  ],
+  "railSpans": [1, 1, 1],
+  "railPier": 6
+}

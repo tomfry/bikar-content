@@ -1,0 +1,4 @@
+{ "pieces": [
+    { "model": "base:scene-bridgehead", "at": [0, 0] },
+    { "model": "base:man", "at": [1.6, -1.8], "yaw": -90, "tint": { "clothes": "#e0a030", "clothes-legs": "#8a8a80" } }
+] }

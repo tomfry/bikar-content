@@ -1,0 +1,23 @@
+{
+  "title": "VELORA",
+  "subtitle": "THE ISLANDS · {route} LIT",
+  "picture": "chart.png",
+  "painted": true,
+  "labels": { "regions": "#e8e2f0", "villages": "#1e2a3a", "hide": ["Glacier Shoulder"] },
+  "squares": ["fishing", "hill", "market", "alpine", "lakeside"],
+  "landmarks": {
+    "lighthouse": { "name": "Capo Bianco Light", "color": "#e84a3c", "badge": ["light.beacon.max.fill", "lightbulb.fill"], "mark": "lighthouse" },
+    "castle": { "name": "Rocca di Trefoglio", "color": "#c9a46a", "badge": ["crown.fill"], "mark": "castle" },
+    "chapel": { "name": "Cappella del Colle", "color": "#5a9be0", "badge": ["bell.fill"], "mark": "chapel" },
+    "windmill": { "name": "Mulino Otto", "color": "#e8c25a", "badge": ["fanblades.fill", "fan.fill", "wind"], "mark": "windmill" },
+    "observatory": { "name": "Osservatorio Géant", "color": "#9ab4ff", "badge": ["moon.stars.fill"], "mark": "observatory" },
+    "cablecar": { "name": "Funivia del Géant", "color": "#e84a3c", "badge": ["cablecar.fill", "tram.fill"], "mark": "none", "rope": "up" },
+    "waterfall": { "name": "Cascata del Lago", "color": "#6dd3ff", "badge": ["drop.fill"], "mark": "waterfall" },
+    "harbour": { "name": "Molo Nuovo", "color": "#ffb040", "badge": ["shippingbox.fill"], "mark": "quay" },
+    "telescope": { "name": "Fuego Array", "color": "#d8dce6", "badge": ["antenna.radiowaves.left.and.right"], "mark": "dishes" },
+    "arch": { "name": "Arco Rosso", "color": "#e0683a", "badge": ["mountain.2.fill", "triangle.fill"], "mark": "arch" },
+    "spire": { "name": "Pulse Tower", "color": "#ff3ec8", "badge": ["bolt.fill"], "mark": "tower" },
+    "marsbase": { "name": "Jezero Base", "color": "#ff8a3d", "badge": ["tent.fill", "house.fill"], "mark": "domes" },
+    "windfarm": { "name": "Secca Wind Farm", "color": "#bfe8ff", "badge": ["wind"], "mark": "none", "turning": { "rotor": "turbine" } }
+  }
+}

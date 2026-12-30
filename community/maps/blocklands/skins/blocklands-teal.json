@@ -1,0 +1,31 @@
+{
+ "name": "Blocklands Teal",
+ "pattern": "solid",
+ "color": "#0c7a6e",
+ "accent": "#f4ead2",
+ "helmet": "#e8835a",
+ "shorts": "#2b2e33",
+ "socks": "#e8835a",
+ "shoes": "#2a2a33",
+ "bike": "#e8835a",
+ "skin": "#e8b98f",
+ "hides": "rider",
+ "attach": {
+  "helmet": "rider-head",
+  "torso": "rider-torso",
+  "shoulder-left": "rider-shoulder-left",
+  "shoulder-right": "rider-shoulder-right",
+  "forearm-left": "rider-forearm-left",
+  "forearm-right": "rider-forearm-right",
+  "thigh-left": "rider-thigh-left",
+  "thigh-right": "rider-thigh-right",
+  "shin-left": "rider-shin-left",
+  "shin-right": "rider-shin-right"
+ },
+ "gear": {
+  "bike": "block-bike",
+  "wheel": "block-wheel",
+  "crank": "block-crank",
+  "shoe": "block-shoe"
+ }
+}

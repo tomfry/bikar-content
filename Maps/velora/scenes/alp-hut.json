@@ -1,0 +1,6 @@
+{ "pieces": [
+    { "model": "base:scene-alp-hut", "at": [0, 0] },
+    { "model": "base:cow-jersey", "at": [-4.5, -8], "yaw": -144.901 },
+    { "model": "base:cow-jersey", "at": [0.5, -7], "yaw": -150.907 },
+    { "model": "base:cow-jersey", "at": [-7, 7], "yaw": 67.948 }
+] }

@@ -1,0 +1,144 @@
+{
+  "scenes": {
+    "farmstead": {
+      "radius": 16,
+      "setback": [
+        5,
+        8
+      ],
+      "rise": 3.6,
+      "step": 3,
+      "big": true,
+      "variants": [
+        {
+          "scenes": [
+            "farmstead"
+          ]
+        }
+      ]
+    },
+    "sheep-fold": {
+      "radius": 11,
+      "setback": [
+        4,
+        7
+      ],
+      "rise": 4,
+      "step": 3,
+      "big": true,
+      "variants": [
+        {
+          "scenes": [
+            "sheep-fold"
+          ]
+        }
+      ]
+    },
+    "cow-pasture": {
+      "radius": 12,
+      "setback": [
+        4,
+        7
+      ],
+      "rise": 3.6,
+      "step": 3,
+      "big": true,
+      "variants": [
+        {
+          "scenes": [
+            "cow-pasture"
+          ]
+        }
+      ]
+    },
+    "hay-cart": {
+      "radius": 6,
+      "setback": [
+        4,
+        8
+      ],
+      "rise": 2.2,
+      "step": 2.4,
+      "big": true,
+      "variants": [
+        {
+          "scenes": [
+            "hay-cart"
+          ]
+        }
+      ]
+    },
+    "trough-gate": {
+      "radius": 3.6,
+      "setback": [
+        3.3,
+        4.5
+      ],
+      "rise": 1.4,
+      "step": 1.4,
+      "variants": [
+        {
+          "scenes": [
+            "trough-gate"
+          ]
+        }
+      ]
+    },
+    "summit": {
+      "radius": 4,
+      "setback": [
+        4.5,
+        8
+      ],
+      "rise": 3,
+      "step": 3.5,
+      "big": true,
+      "variants": [
+        {
+          "scenes": [
+            "summit"
+          ]
+        }
+      ]
+    }
+  },
+  "decks": [
+    {
+      "biome": [
+        "village"
+      ],
+      "big": [
+        [
+          "sheep-fold",
+          4
+        ],
+        [
+          "cow-pasture",
+          3
+        ],
+        [
+          "farmstead",
+          2
+        ],
+        [
+          "hay-cart",
+          1
+        ]
+      ],
+      "small": [
+        [
+          "trough-gate",
+          1
+        ]
+      ]
+    }
+  ],
+  "spacing": {
+    "village": [
+      320,
+      190
+    ]
+  },
+  "summits": "summit",
+  "farDetail": 25
+}

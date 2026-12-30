@@ -1,0 +1,52 @@
+{
+  "pieces": [
+    {
+      "model": "cargo",
+      "at": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "cargo",
+      "at": [
+        6.5,
+        1.5
+      ],
+      "yaw": 80
+    },
+    {
+      "model": "crate",
+      "at": [
+        -4,
+        3
+      ],
+      "yaw": 20
+    },
+    {
+      "model": "crate",
+      "at": [
+        -4,
+        3
+      ],
+      "yaw": 35,
+      "lift": 1.6,
+      "flat": true
+    },
+    {
+      "model": "radar-mast",
+      "at": [
+        3,
+        12
+      ]
+    },
+    {
+      "model": "console",
+      "at": [
+        -7,
+        -1
+      ],
+      "yaw": 180
+    }
+  ]
+}

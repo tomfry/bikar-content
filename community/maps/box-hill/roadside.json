@@ -1,0 +1,300 @@
+{
+  "scenes": {
+    "farmstead": {
+      "radius": 16,
+      "setback": [
+        5,
+        8
+      ],
+      "rise": 3.6,
+      "step": 3,
+      "big": true,
+      "variants": [
+        {
+          "scenes": [
+            "farmstead"
+          ]
+        }
+      ]
+    },
+    "sheep-fold": {
+      "radius": 11,
+      "setback": [
+        4,
+        7
+      ],
+      "rise": 4,
+      "step": 3,
+      "big": true,
+      "variants": [
+        {
+          "scenes": [
+            "sheep-fold"
+          ]
+        }
+      ]
+    },
+    "cow-pasture": {
+      "radius": 12,
+      "setback": [
+        4,
+        7
+      ],
+      "rise": 3.6,
+      "step": 3,
+      "big": true,
+      "variants": [
+        {
+          "scenes": [
+            "cow-pasture"
+          ]
+        }
+      ]
+    },
+    "hay-cart": {
+      "radius": 6,
+      "setback": [
+        4,
+        8
+      ],
+      "rise": 2.2,
+      "step": 2.4,
+      "big": true,
+      "variants": [
+        {
+          "scenes": [
+            "hay-cart"
+          ]
+        }
+      ]
+    },
+    "trough-gate": {
+      "radius": 3.6,
+      "setback": [
+        3.3,
+        4.5
+      ],
+      "rise": 1.4,
+      "step": 1.4,
+      "variants": [
+        {
+          "scenes": [
+            "trough-gate"
+          ]
+        }
+      ]
+    },
+    "scarecrow": {
+      "radius": 2.4,
+      "setback": [
+        5,
+        12
+      ],
+      "rise": 1.6,
+      "step": 2.4,
+      "variants": [
+        {
+          "scenes": [
+            "scarecrow"
+          ]
+        }
+      ]
+    },
+    "orchard": {
+      "radius": 12,
+      "setback": [
+        4,
+        6
+      ],
+      "rise": 4,
+      "step": 3,
+      "big": true,
+      "variants": [
+        {
+          "scenes": [
+            "orchard"
+          ]
+        }
+      ]
+    },
+    "timber-landing": {
+      "radius": 6.5,
+      "setback": [
+        3.6,
+        5
+      ],
+      "rise": 2,
+      "step": 1.8,
+      "big": true,
+      "variants": [
+        {
+          "scenes": [
+            "timber-landing"
+          ]
+        }
+      ]
+    },
+    "stumps": {
+      "radius": 3,
+      "setback": [
+        3.2,
+        5
+      ],
+      "rise": 1.4,
+      "step": 1.4,
+      "variants": [
+        {
+          "scenes": [
+            "stumps"
+          ]
+        }
+      ]
+    },
+    "mushroom-bank": {
+      "radius": 2.4,
+      "setback": [
+        2.8,
+        3.6
+      ],
+      "rise": 1.2,
+      "step": 1.2,
+      "variants": [
+        {
+          "scenes": [
+            "mushroom-bank"
+          ]
+        }
+      ]
+    },
+    "forestry-sign": {
+      "radius": 2.4,
+      "setback": [
+        3.2,
+        4.2
+      ],
+      "rise": 1.2,
+      "step": 1.2,
+      "variants": [
+        {
+          "scenes": [
+            "forestry-sign"
+          ]
+        }
+      ]
+    },
+    "summit": {
+      "radius": 4,
+      "setback": [
+        4.5,
+        8
+      ],
+      "rise": 3,
+      "step": 3.5,
+      "big": true,
+      "variants": [
+        {
+          "scenes": [
+            "summit"
+          ]
+        }
+      ]
+    },
+    "fingerpost": {
+      "radius": 1.7,
+      "setback": [
+        2.4,
+        2.4
+      ],
+      "rise": 1.4,
+      "step": 2,
+      "variants": [
+        {
+          "scenes": [
+            "fingerpost"
+          ],
+          "arms": {
+            "model": "base:fingerpost-arm",
+            "first": 2.3,
+            "step": 0.26
+          }
+        }
+      ]
+    }
+  },
+  "decks": [
+    {
+      "biome": [
+        "village"
+      ],
+      "big": [
+        [
+          "farmstead",
+          3
+        ],
+        [
+          "sheep-fold",
+          3
+        ],
+        [
+          "cow-pasture",
+          2
+        ],
+        [
+          "hay-cart",
+          2
+        ],
+        [
+          "orchard",
+          1
+        ]
+      ],
+      "small": [
+        [
+          "trough-gate",
+          3
+        ],
+        [
+          "scarecrow",
+          1
+        ]
+      ]
+    },
+    {
+      "biome": [
+        "forest"
+      ],
+      "big": [
+        [
+          "timber-landing",
+          2
+        ]
+      ],
+      "small": [
+        [
+          "stumps",
+          3
+        ],
+        [
+          "mushroom-bank",
+          2
+        ],
+        [
+          "forestry-sign",
+          1
+        ]
+      ]
+    }
+  ],
+  "spacing": {
+    "village": [
+      380,
+      170
+    ],
+    "forest": [
+      420,
+      120
+    ]
+  },
+  "summits": "summit",
+  "farDetail": 25
+}

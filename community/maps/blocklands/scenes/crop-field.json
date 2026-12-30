@@ -1,0 +1,162 @@
+{
+ "pieces": [
+  {
+   "model": "crop-plot",
+   "at": [
+    -12.8,
+    0
+   ]
+  },
+  {
+   "model": "crop-plot",
+   "at": [
+    0,
+    0
+   ]
+  },
+  {
+   "model": "crop-plot",
+   "at": [
+    12.8,
+    0
+   ]
+  },
+  {
+   "model": "crop-plot",
+   "at": [
+    -12.8,
+    12.8
+   ]
+  },
+  {
+   "model": "crop-plot",
+   "at": [
+    0,
+    12.8
+   ]
+  },
+  {
+   "model": "crop-plot",
+   "at": [
+    12.8,
+    12.8
+   ]
+  },
+  {
+   "model": "field-fence",
+   "at": [
+    20,
+    21.4
+   ],
+   "yaw": 90
+  },
+  {
+   "model": "field-fence",
+   "at": [
+    16,
+    21.4
+   ],
+   "yaw": 90
+  },
+  {
+   "model": "field-fence",
+   "at": [
+    12,
+    21.4
+   ],
+   "yaw": 90
+  },
+  {
+   "model": "field-fence",
+   "at": [
+    8,
+    21.4
+   ],
+   "yaw": 90
+  },
+  {
+   "model": "field-fence",
+   "at": [
+    4,
+    21.4
+   ],
+   "yaw": 90
+  },
+  {
+   "model": "field-fence",
+   "at": [
+    0,
+    21.4
+   ],
+   "yaw": 90
+  },
+  {
+   "model": "field-fence",
+   "at": [
+    -4,
+    21.4
+   ],
+   "yaw": 90
+  },
+  {
+   "model": "field-fence",
+   "at": [
+    -8,
+    21.4
+   ],
+   "yaw": 90
+  },
+  {
+   "model": "field-fence",
+   "at": [
+    -12,
+    21.4
+   ],
+   "yaw": 90
+  },
+  {
+   "model": "field-fence",
+   "at": [
+    -16,
+    21.4
+   ],
+   "yaw": 90
+  },
+  {
+   "model": "cube-hay",
+   "at": [
+    -21.6,
+    17
+   ]
+  },
+  {
+   "model": "cube-hay",
+   "at": [
+    -21.6,
+    15.3
+   ]
+  },
+  {
+   "model": "cube-hay",
+   "at": [
+    21.8,
+    -3
+   ],
+   "yaw": 90
+  },
+  {
+   "model": "cube-flowers",
+   "at": [
+    -9,
+    -8
+   ]
+  },
+  {
+   "model": "cube-flowers",
+   "at": [
+    10,
+    -8
+   ]
+  }
+ ]
+}

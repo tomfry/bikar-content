@@ -1,0 +1,479 @@
+{
+  "movers": [
+    {
+      "name": "gloamjelly-1-1",
+      "model": "gloamjelly",
+      "scale": 0.8,
+      "height": {
+        "surface": 2
+      },
+      "drift": {
+        "centre": [
+          -1310,
+          540
+        ],
+        "reach": [
+          30,
+          44
+        ],
+        "rise": 1,
+        "periods": [
+          97,
+          13,
+          131
+        ],
+        "phases": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "bob": {
+        "height": 0.5,
+        "period": 6.5
+      }
+    },
+    {
+      "name": "gloamjelly-1-2",
+      "model": "gloamjelly",
+      "scale": 1.0,
+      "height": {
+        "surface": 4
+      },
+      "drift": {
+        "centre": [
+          -1292,
+          510
+        ],
+        "reach": [
+          30,
+          44
+        ],
+        "rise": 1,
+        "periods": [
+          108,
+          14,
+          122
+        ],
+        "phases": [
+          0.3,
+          0.0,
+          0.2
+        ]
+      },
+      "bob": {
+        "height": 0.5,
+        "period": 7.2
+      }
+    },
+    {
+      "name": "gloamjelly-1-3",
+      "model": "gloamjelly",
+      "scale": 1.2,
+      "height": {
+        "surface": 6
+      },
+      "drift": {
+        "centre": [
+          -1274,
+          480
+        ],
+        "reach": [
+          30,
+          44
+        ],
+        "rise": 1,
+        "periods": [
+          119,
+          15,
+          113
+        ],
+        "phases": [
+          0.6,
+          0.0,
+          0.4
+        ]
+      },
+      "bob": {
+        "height": 0.5,
+        "period": 7.9
+      }
+    },
+    {
+      "name": "gloamjelly-2-1",
+      "model": "gloamjelly",
+      "scale": 1.0,
+      "height": {
+        "surface": 2
+      },
+      "drift": {
+        "centre": [
+          -860,
+          140
+        ],
+        "reach": [
+          30,
+          24
+        ],
+        "rise": 1,
+        "periods": [
+          97,
+          13,
+          131
+        ],
+        "phases": [
+          0.0,
+          0.1,
+          0.0
+        ]
+      },
+      "bob": {
+        "height": 0.5,
+        "period": 6.5
+      }
+    },
+    {
+      "name": "gloamjelly-3-1",
+      "model": "gloamjelly",
+      "scale": 1.2,
+      "height": {
+        "surface": 2
+      },
+      "drift": {
+        "centre": [
+          410,
+          -250
+        ],
+        "reach": [
+          30,
+          24
+        ],
+        "rise": 1,
+        "periods": [
+          97,
+          13,
+          131
+        ],
+        "phases": [
+          0.0,
+          0.2,
+          0.0
+        ]
+      },
+      "bob": {
+        "height": 0.5,
+        "period": 6.5
+      }
+    },
+    {
+      "name": "gloamjelly-3-2",
+      "model": "gloamjelly",
+      "scale": 0.8,
+      "height": {
+        "surface": 4
+      },
+      "drift": {
+        "centre": [
+          428,
+          -280
+        ],
+        "reach": [
+          30,
+          24
+        ],
+        "rise": 1,
+        "periods": [
+          108,
+          14,
+          122
+        ],
+        "phases": [
+          0.3,
+          0.2,
+          0.2
+        ]
+      },
+      "bob": {
+        "height": 0.5,
+        "period": 7.2
+      }
+    },
+    {
+      "name": "skrawks-stair",
+      "model": "skrawk-flock",
+      "height": {
+        "clear": 55,
+        "least": 60
+      },
+      "circuit": {
+        "centre": [
+          -850,
+          520
+        ],
+        "radii": [
+          220,
+          160
+        ],
+        "period": 95,
+        "phase": 0.0,
+        "clockwise": true
+      },
+      "bob": {
+        "height": 2,
+        "period": 9
+      },
+      "lean": {
+        "angle": 14,
+        "sway": 0.2
+      }
+    },
+    {
+      "name": "skrawks-crest",
+      "model": "skrawk-flock",
+      "height": {
+        "clear": 55,
+        "least": 60
+      },
+      "circuit": {
+        "centre": [
+          -940,
+          90
+        ],
+        "radii": [
+          170,
+          130
+        ],
+        "period": 80,
+        "phase": 0.4,
+        "clockwise": false
+      },
+      "bob": {
+        "height": 2,
+        "period": 9
+      },
+      "lean": {
+        "angle": -14,
+        "sway": 0.2
+      }
+    },
+    {
+      "name": "skrawks-keep",
+      "model": "skrawk-flock",
+      "height": {
+        "clear": 55,
+        "least": 60
+      },
+      "circuit": {
+        "centre": [
+          -200,
+          -260
+        ],
+        "radii": [
+          260,
+          150
+        ],
+        "period": 120,
+        "phase": 0.7,
+        "clockwise": true
+      },
+      "bob": {
+        "height": 2,
+        "period": 9
+      },
+      "lean": {
+        "angle": 14,
+        "sway": 0.2
+      }
+    },
+    {
+      "name": "gloamjelly-sea-1",
+      "model": "gloamjelly",
+      "scale": 0.9,
+      "height": {
+        "surface": 2.0
+      },
+      "drift": {
+        "centre": [
+          -1700,
+          2150
+        ],
+        "reach": [
+          60,
+          50
+        ],
+        "rise": 1.5,
+        "periods": [
+          113,
+          14,
+          149
+        ],
+        "phases": [
+          0.0,
+          0.0,
+          0.3
+        ]
+      },
+      "bob": {
+        "height": 0.6,
+        "period": 6.8
+      }
+    },
+    {
+      "name": "gloamjelly-sea-2",
+      "model": "gloamjelly",
+      "scale": 1.05,
+      "height": {
+        "surface": 3.5
+      },
+      "drift": {
+        "centre": [
+          -1610,
+          2310
+        ],
+        "reach": [
+          60,
+          50
+        ],
+        "rise": 1.5,
+        "periods": [
+          122,
+          15,
+          142
+        ],
+        "phases": [
+          0.2,
+          0.15,
+          0.3
+        ]
+      },
+      "bob": {
+        "height": 0.6,
+        "period": 7.3
+      }
+    },
+    {
+      "name": "gloamjelly-sea-3",
+      "model": "gloamjelly",
+      "scale": 1.2,
+      "height": {
+        "surface": 5.0
+      },
+      "drift": {
+        "centre": [
+          -1520,
+          2470
+        ],
+        "reach": [
+          60,
+          50
+        ],
+        "rise": 1.5,
+        "periods": [
+          131,
+          16,
+          135
+        ],
+        "phases": [
+          0.4,
+          0.3,
+          0.3
+        ]
+      },
+      "bob": {
+        "height": 0.6,
+        "period": 7.8
+      }
+    },
+    {
+      "name": "gloamjelly-sea-4",
+      "model": "gloamjelly",
+      "scale": 0.9,
+      "height": {
+        "surface": 6.5
+      },
+      "drift": {
+        "centre": [
+          -1430,
+          2630
+        ],
+        "reach": [
+          60,
+          50
+        ],
+        "rise": 1.5,
+        "periods": [
+          140,
+          17,
+          128
+        ],
+        "phases": [
+          0.6000000000000001,
+          0.44999999999999996,
+          0.3
+        ]
+      },
+      "bob": {
+        "height": 0.6,
+        "period": 8.3
+      }
+    },
+    {
+      "name": "skrawks-cinderhold",
+      "model": "skrawk-flock",
+      "height": {
+        "clear": 60,
+        "least": 70
+      },
+      "circuit": {
+        "centre": [
+          -420,
+          4950
+        ],
+        "radii": [
+          420,
+          340
+        ],
+        "period": 140,
+        "phase": 0.2,
+        "clockwise": true
+      },
+      "bob": {
+        "height": 2,
+        "period": 9
+      },
+      "lean": {
+        "angle": 14,
+        "sway": 0.2
+      }
+    },
+    {
+      "name": "skrawks-flats",
+      "model": "skrawk-flock",
+      "height": {
+        "clear": 60,
+        "least": 70
+      },
+      "circuit": {
+        "centre": [
+          900,
+          3000
+        ],
+        "radii": [
+          300,
+          220
+        ],
+        "period": 110,
+        "phase": 0.6,
+        "clockwise": false
+      },
+      "bob": {
+        "height": 2,
+        "period": 9
+      },
+      "lean": {
+        "angle": -14,
+        "sway": 0.2
+      }
+    }
+  ]
+}

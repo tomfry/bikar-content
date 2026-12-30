@@ -1,0 +1,10 @@
+{ "pieces": [
+    {"model": "base:post-rail-fence", "at": [-2.4, -4]},
+    {"model": "base:post-rail-fence", "at": [-2.4, 0]},
+    {"model": "base:post-rail-fence", "at": [-2.4, 4], "yaw": 270, "from": "balanced"},
+    {"model": "base:post-rail-fence", "at": [-2.4, -4], "yaw": 270, "from": "balanced"},
+    {"model": "base:horse", "at": [-1.05, -1.3], "yaw": 276},
+    {"model": "base:horse-grazing", "at": [1.2, 1.7], "yaw": 205},
+    {"model": "base:woman-sunhat", "at": [-3.3, -1.25], "yaw": 92, "tint": {"clothes": "#ef6f9f", "clothes-legs": "#2f5f9f", "clothes-sleeve": "#ef6f9f", "skin": "#f0c2a0", "skin-face": "#f0c2a0", "skin-hand": "#f0c2a0", "skin-forearm": "#f0c2a0", "hair": "#8a3a22", "clothes-hat": "#e8d8a0"}},
+    {"model": "base:child", "at": [-3.35, -0.45], "yaw": 70, "tint": {"clothes": "#f0b52a", "clothes-legs": "#2f7f86", "clothes-sleeve": "#f0b52a", "skin": "#c98a62", "skin-face": "#c98a62", "skin-hand": "#c98a62", "skin-forearm": "#c98a62", "hair": "#3a2418"}}
+] }

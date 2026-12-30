@@ -1,0 +1,64 @@
+{
+ "crowds": {
+  "all": {
+   "models": [
+    "villager-farmer",
+    "villager-farmer",
+    "villager-farmhand",
+    "villager-farmhand",
+    "villager-rambler",
+    "villager-fisher",
+    "villager-smith",
+    "villager-shepherd",
+    "villager-woodcutter"
+   ],
+   "flags": 0.12,
+   "vary": {
+    "tint": {
+     "clothes": [
+      "#b83a2e",
+      "#3d6db5",
+      "#4f8a3c",
+      "#d6a63a",
+      "#7a4a8c",
+      "#e6dece",
+      "#8a5a3a",
+      "#4a4a54",
+      "#c8682a",
+      "#2e6a5a",
+      "#a84a6a"
+     ],
+     "clothes-legs": [
+      "#3a3a44",
+      "#5a4232",
+      "#2f3d5c",
+      "#6a6a4e",
+      "#8a7a5a",
+      "#4a3a5a",
+      "#2e2e30"
+     ],
+     "skin": [
+      "#f3d3b3",
+      "#e8b98f",
+      "#d6a074",
+      "#b47c52",
+      "#8c5a3a",
+      "#6a4028",
+      "#4e2e1e"
+     ],
+     "hair": [
+      "#2a1c14",
+      "#4e3220",
+      "#7a5230",
+      "#c89a52",
+      "#e0c27a",
+      "#a4462a",
+      "#8e8a86",
+      "#d8d6d0",
+      "#1a1a1e"
+     ]
+    }
+   }
+  }
+ }
+}

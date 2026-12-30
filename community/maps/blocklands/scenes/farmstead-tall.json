@@ -1,0 +1,175 @@
+{
+ "pieces": [
+  {
+   "model": "cottage-tall",
+   "at": [
+    0,
+    0
+   ]
+  },
+  {
+   "model": "cube-oak",
+   "at": [
+    -7.5,
+    3
+   ]
+  },
+  {
+   "model": "cube-bush",
+   "at": [
+    5.5,
+    -2
+   ]
+  },
+  {
+   "model": "cube-flowers",
+   "at": [
+    -2.4,
+    -4.8
+   ]
+  },
+  {
+   "model": "cube-flowers",
+   "at": [
+    2.4,
+    -4.8
+   ]
+  },
+  {
+   "model": "cube-hay",
+   "at": [
+    6,
+    4
+   ],
+   "yaw": 90
+  },
+  {
+   "model": "path",
+   "at": [
+    0,
+    -9
+   ],
+   "yaw": 0
+  },
+  {
+   "model": "animal-pig",
+   "at": [
+    -6.8,
+    6.9
+   ],
+   "yaw": 30,
+   "tint": {
+    "accent": "#e8a898",
+    "paint": "#e8a898"
+   }
+  },
+  {
+   "model": "animal-pig",
+   "at": [
+    -3.4,
+    7.0
+   ],
+   "yaw": 90,
+   "tint": {
+    "accent": "#e8a898",
+    "paint": "#e8a898"
+   }
+  },
+  {
+   "model": "animal-pig",
+   "at": [
+    -0.2,
+    7.3
+   ],
+   "yaw": 285,
+   "tint": {
+    "accent": "#e8a898",
+    "paint": "#b8683a"
+   }
+  },
+  {
+   "model": "animal-hen",
+   "at": [
+    3.6,
+    7.2
+   ],
+   "yaw": 75,
+   "tint": {
+    "accent": "#d8c8a8",
+    "paint": "#2a2a2e"
+   }
+  },
+  {
+   "model": "animal-hen",
+   "at": [
+    7.2,
+    7.5
+   ],
+   "yaw": 195,
+   "tint": {
+    "accent": "#2a2a2e",
+    "paint": "#2a2a2e"
+   }
+  },
+  {
+   "model": "animal-hen",
+   "at": [
+    -7.3,
+    10.4
+   ],
+   "yaw": 75,
+   "tint": {
+    "accent": "#4a2a18",
+    "paint": "#a8642e"
+   }
+  },
+  {
+   "model": "animal-hen",
+   "at": [
+    -3.7,
+    9.6
+   ],
+   "yaw": 210,
+   "tint": {
+    "accent": "#2a2a2e",
+    "paint": "#2a2a2e"
+   }
+  },
+  {
+   "model": "animal-hen",
+   "at": [
+    -0.1,
+    9.6
+   ],
+   "yaw": 60,
+   "tint": {
+    "accent": "#2a2a2e",
+    "paint": "#f0ead8"
+   }
+  },
+  {
+   "model": "animal-dog",
+   "at": [
+    3.1,
+    9.4
+   ],
+   "yaw": 255,
+   "tint": {
+    "accent": "#f2eee6",
+    "paint": "#2a2624"
+   }
+  },
+  {
+   "model": "animal-dog-small",
+   "at": [
+    6.3,
+    9.4
+   ],
+   "yaw": 180,
+   "tint": {
+    "accent": "#3a3430",
+    "paint": "#8a8680"
+   }
+  }
+ ]
+}

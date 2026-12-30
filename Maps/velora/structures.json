@@ -1,0 +1,26 @@
+{ "bends": { "climbs": [
+    { "name": "Cima Corona",
+      "bends": [[-2894.5, 267.1], [-3105.5, -686.4], [-3149.2, 130.4], [-3326.5, -561.4], [-3366.9, 107.9], [-3441.7, -385.6], [-3473.1, -167.9], [-3560.2, -434.2]] },
+    { "name": "Col du Géant",
+      "routes": ["bianca", "corniche", "eight", "geant", "grandtour", "harbour", "islands", "lakeside", "orchard", "terrace", "tour", "trefoil"],
+      "bends": [[-4373.8, 1593.2], [-3915.6, 1439.3], [-4244.9, 1370.6], [-3942.1, 1234.1], [-4321, 1181.8], [-4067.7, 1051], [-4797.9, 946.1], [-4268.4, 684], [-4844, 567.8], [-4316.1, 319], [-4794.9, 267.7], [-4257, 48.5], [-4787.3, 22.2], [-4307.8, -204.7], [-4887.3, -192.1], [-4266, -477.7], [-5289.8, -339], [-4726.5, -624], [-5305.5, -579.8], [-4899.5, -834], [-5380.5, -815.6]] },
+    { "name": "Col du Géant",
+      "routes": ["corona", "highway", "neon", "saddle", "summits"],
+      "bends": [[-4373.8, 1593.2], [-3915.6, 1439.3], [-4244.9, 1370.6], [-3942.1, 1234.1], [-4321, 1181.8], [-4067.7, 1051], [-4797.9, 946.1], [-4268.4, 684], [-4844, 567.8], [-4316.1, 319], [-4794.9, 267.7], [-4257, 48.5], [-4787.3, 22.2], [-4307.8, -204.7], [-4887.3, -192.1], [-4266, -477.7], [-5289.8, -339], [-4726.5, -624], [-5305.5, -579.8], [-4894.7, -825.4], [-5380.5, -815.6]] }
+  ] },
+  "galleries": {
+    "countries": ["alpine", "snow"],
+    "names": ["Galerie des Corneilles", "Galleria del Vento", "Galerie du Névé", "Falkenwand",
+              "Galerie des Marmottes", "Galleria Pietra Rossa", "Galerie du Vieux Pont", "Steinschlag",
+              "Galerie de l'Ours", "Galleria Luna", "Galerie des Sapins", "Eiszapfen",
+              "Galerie du Balcon", "Galleria Bella Vista", "Galerie des Chamois", "Wolkenweg",
+              "Galerie du Torrent", "Galleria dei Lampioni", "Galerie du Grand Mur", "Schneeblick",
+              "Galerie des Aigles", "Galleria Vecchia", "Galerie du Crépuscule"] },
+  "avenues": [
+    { "model": "base:palm-tall", "villages": ["harbour"], "every": 22, "out": 2.4, "above": 60, "least": 0.85, "most": 1.05 },
+    { "model": "base:palm-tall", "villages": ["fishing", "desert"], "every": 24, "out": 2.4, "above": 60, "least": 0.75, "most": 0.95 },
+    { "model": "base:palm-tall", "countries": ["coast"], "every": 26, "out": 3.2, "sides": "both", "share": 0.9, "above": 110, "shore": 220, "least": 0.8, "most": 1.15, "lean": 7 },
+    { "model": "base:palm-tall", "countries": ["desert"], "every": 60, "out": 5, "sides": "alternate", "share": 0.12, "least": 0.7, "most": 0.95 }
+  ],
+  "sea": { "countries": ["coast", "village"], "shore": 200, "reach": 60, "low": 0.8, "rows": 2.2,
+           "wall": { "model": "base:sea-wall", "length": 4, "out": 1.3 } } }

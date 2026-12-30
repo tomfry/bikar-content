@@ -1,0 +1,182 @@
+{
+ "pieces": [
+  {
+   "model": "base:square-paving-22x28",
+   "at": [
+    0,
+    0
+   ],
+   "flat": true
+  },
+  {
+   "model": "base:street-lamp-ornate",
+   "at": [
+    -8.36,
+    -10.08
+   ],
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:street-lamp-ornate",
+   "at": [
+    8.36,
+    -10.08
+   ],
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:village-bench",
+   "at": [
+    -2.2,
+    -10.08
+   ],
+   "yaw": 90,
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:village-bench",
+   "at": [
+    2.2,
+    -10.08
+   ],
+   "yaw": 90,
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:street-lamp-ornate",
+   "at": [
+    -8.36,
+    10.08
+   ],
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:street-lamp-ornate",
+   "at": [
+    8.36,
+    10.08
+   ],
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:village-bench",
+   "at": [
+    -2.2,
+    10.08
+   ],
+   "yaw": -90,
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:village-bench",
+   "at": [
+    2.2,
+    10.08
+   ],
+   "yaw": -90,
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "base:palm",
+   "at": [
+    9.24,
+    -11.2
+   ],
+   "yaw": 353.59,
+   "lift": 0.1,
+   "flat": true
+  },
+  {
+   "model": "base:palm",
+   "at": [
+    9.24,
+    11.2
+   ],
+   "yaw": 347.31,
+   "lift": 0.1,
+   "flat": true
+  },
+  {
+   "model": "base:fountain",
+   "at": [
+    0,
+    0
+   ],
+   "lift": 0.15,
+   "flat": true
+  },
+  {
+   "model": "village-chapel",
+   "at": [
+    17.5,
+    0
+   ],
+   "yaw": -90
+  },
+  {
+   "model": "base:cafe-table",
+   "at": [
+    -6.16,
+    -7.0
+   ],
+   "lift": 0.15,
+   "flat": true,
+   "tint": {
+    "paint": "#f4d03a"
+   }
+  },
+  {
+   "model": "base:cafe-table",
+   "at": [
+    -2.96,
+    -7.0
+   ],
+   "lift": 0.15,
+   "flat": true,
+   "tint": {
+    "paint": "#f4efe6"
+   }
+  },
+  {
+   "model": "base:cafe-table",
+   "at": [
+    -6.16,
+    -3.8
+   ],
+   "lift": 0.15,
+   "flat": true,
+   "tint": {
+    "paint": "#f4d03a"
+   }
+  },
+  {
+   "model": "base:cafe-table",
+   "at": [
+    -2.96,
+    -3.8
+   ],
+   "lift": 0.15,
+   "flat": true,
+   "tint": {
+    "paint": "#e05a4a"
+   }
+  },
+  {
+   "model": "base:festoon-square-mixed",
+   "at": [
+    0,
+    0
+   ],
+   "lift": 0.15,
+   "flat": true
+  }
+ ]
+}

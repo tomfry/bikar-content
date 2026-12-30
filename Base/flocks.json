@@ -1,0 +1,24 @@
+{
+  "flocks": {
+    "gulls": {
+      "model": "gull",
+      "rings": [ { "count": 8, "radius": 1, "period": 27 }, { "count": 5, "radius": 0.55, "period": -18, "lift": 7 } ],
+      "spread": [0.75, 1.2], "height": [-5, 5], "size": [1.3, 1.8], "bank": 0.22, "bob": 3
+    },
+    "parakeets": {
+      "model": "parakeet-flying",
+      "rings": [ { "count": 7, "radius": 1, "period": 13 }, { "count": 4, "radius": 0.6, "period": 10, "lift": 3 } ],
+      "spread": [0.9, 1.1], "height": [-2, 2], "size": [1.5, 1.9], "bank": 0.3, "bob": 1
+    },
+    "pigeons": {
+      "model": "pigeon-flying",
+      "rings": [ { "count": 9, "radius": 1, "period": 12 }, { "count": 6, "radius": 0.75, "period": 12.6, "lift": 2 } ],
+      "spread": [0.85, 1.1], "height": [-2, 2], "size": [1.4, 1.8], "bank": 0.35, "bob": 1
+    },
+    "swallows": {
+      "model": "swallow",
+      "rings": [ { "count": 6, "radius": 1, "period": 11 }, { "count": 5, "radius": 0.6, "period": -8, "lift": 2 } ],
+      "spread": [0.7, 1.25], "height": [-3, 4], "size": [2, 2.6], "bank": 0.5, "bob": 2
+    }
+  }
+}

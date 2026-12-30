@@ -1,0 +1,6 @@
+{ "pieces": [
+    {"model": "base:horse", "at": [0, -0.9], "yaw": 300},
+    {"model": "base:horse-grazing", "at": [1.6, 1.5], "yaw": 215},
+    {"model": "base:woman-jacket", "at": [-0.9, -0.2], "yaw": 40, "tint": {"clothes": "#ee5a45", "clothes-legs": "#e6dcc0", "clothes-sleeve": "#ee5a45", "skin": "#f0c2a0", "skin-face": "#f0c2a0", "skin-hand": "#f0c2a0", "skin-forearm": "#f0c2a0", "hair": "#8a3a22"}},
+    {"model": "base:man-tall", "at": [-0.2, 1.9], "yaw": 330, "tint": {"clothes": "#2f6f5f", "clothes-legs": "#e6dcc0", "clothes-sleeve": "#2f6f5f", "skin": "#c98a62", "skin-face": "#c98a62", "skin-hand": "#c98a62", "skin-forearm": "#c98a62", "hair": "#3a2418"}}
+] }

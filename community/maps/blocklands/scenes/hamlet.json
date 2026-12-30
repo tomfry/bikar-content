@@ -1,0 +1,244 @@
+{
+ "pieces": [
+  {
+   "model": "cottage",
+   "at": [
+    -12,
+    4
+   ],
+   "yaw": 20
+  },
+  {
+   "model": "cottage-tall",
+   "at": [
+    10,
+    6
+   ],
+   "yaw": -15
+  },
+  {
+   "model": "cottage",
+   "at": [
+    -2,
+    18
+   ],
+   "yaw": 180
+  },
+  {
+   "model": "well",
+   "at": [
+    0,
+    4
+   ]
+  },
+  {
+   "model": "crop-plot",
+   "at": [
+    22,
+    20
+   ]
+  },
+  {
+   "model": "crop-plot",
+   "at": [
+    -24,
+    20
+   ]
+  },
+  {
+   "model": "path",
+   "at": [
+    0,
+    -6
+   ],
+   "yaw": 0
+  },
+  {
+   "model": "path",
+   "at": [
+    -6,
+    6
+   ],
+   "yaw": 70
+  },
+  {
+   "model": "path",
+   "at": [
+    6,
+    6
+   ],
+   "yaw": -70
+  },
+  {
+   "model": "path",
+   "at": [
+    0,
+    12
+   ],
+   "yaw": 0
+  },
+  {
+   "model": "lantern",
+   "at": [
+    -3,
+    -10
+   ]
+  },
+  {
+   "model": "lantern",
+   "at": [
+    3,
+    -10
+   ]
+  },
+  {
+   "model": "cube-hay",
+   "at": [
+    14,
+    -4
+   ],
+   "yaw": 90
+  },
+  {
+   "model": "cube-cherry",
+   "at": [
+    -16,
+    -6
+   ]
+  },
+  {
+   "model": "cube-flowers",
+   "at": [
+    -6,
+    -2
+   ]
+  },
+  {
+   "model": "cube-flowers",
+   "at": [
+    6,
+    -2
+   ]
+  },
+  {
+   "model": "animal-pig",
+   "at": [
+    -6.8,
+    6.5
+   ],
+   "yaw": 210,
+   "tint": {
+    "accent": "#3a302e",
+    "paint": "#e8a898"
+   }
+  },
+  {
+   "model": "animal-pig",
+   "at": [
+    -4.0,
+    6.9
+   ],
+   "yaw": 270,
+   "tint": {
+    "accent": "#3a302e",
+    "paint": "#3a302e"
+   }
+  },
+  {
+   "model": "animal-hen",
+   "at": [
+    0.3,
+    6.8
+   ],
+   "yaw": 30,
+   "tint": {
+    "accent": "#2a2a2e",
+    "paint": "#c88a3a"
+   }
+  },
+  {
+   "model": "animal-hen",
+   "at": [
+    3.0,
+    7.6
+   ],
+   "yaw": 15,
+   "tint": {
+    "accent": "#2a2a2e",
+    "paint": "#a8642e"
+   }
+  },
+  {
+   "model": "animal-hen",
+   "at": [
+    6.8,
+    6.9
+   ],
+   "yaw": 75,
+   "tint": {
+    "accent": "#d8c8a8",
+    "paint": "#7a3a1e"
+   }
+  },
+  {
+   "model": "animal-hen",
+   "at": [
+    -6.5,
+    10.3
+   ],
+   "yaw": 90,
+   "tint": {
+    "accent": "#4a2a18",
+    "paint": "#2a2a2e"
+   }
+  },
+  {
+   "model": "animal-hen",
+   "at": [
+    -3.3,
+    9.9
+   ],
+   "yaw": 345,
+   "tint": {
+    "accent": "#2a2a2e",
+    "paint": "#2a2a2e"
+   }
+  },
+  {
+   "model": "animal-hen",
+   "at": [
+    -0.5,
+    9.6
+   ],
+   "yaw": 180,
+   "tint": {
+    "accent": "#d8c8a8",
+    "paint": "#2a2a2e"
+   }
+  },
+  {
+   "model": "animal-dog",
+   "at": [
+    3.0,
+    10.2
+   ],
+   "yaw": 195,
+   "tint": {
+    "accent": "#f2eee6",
+    "paint": "#c88a4a"
+   }
+  },
+  {
+   "model": "animal-dog-small",
+   "at": [
+    7.0,
+    9.4
+   ],
+   "yaw": 90,
+   "tint": {
+    "accent": "#8a5a34",
+    "paint": "#d8c0a0"
+   }
+  }
+ ]
+}

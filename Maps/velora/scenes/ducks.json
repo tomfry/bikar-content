@@ -1,0 +1,7 @@
+{ "pieces": [
+    {"model": "base:mallard", "at": [-1.31, -0.732], "yaw": 76.5, "lift": -0.06, "flat": true, "scale": 1.09},
+    {"model": "base:mallard", "at": [3.191, -0.708], "yaw": 25.3, "lift": -0.06, "flat": true, "scale": 0.94},
+    {"model": "base:mallard", "at": [-2.711, 0.568], "yaw": 32.0, "lift": -0.06, "flat": true, "scale": 1.05},
+    {"model": "base:mallard", "at": [0.354, 1.561], "yaw": 131.9, "lift": -0.06, "flat": true, "scale": 0.99},
+    {"model": "base:mallard", "at": [-0.678, 2.747], "yaw": 117.4, "lift": -0.06, "flat": true, "scale": 1.03}
+] }

@@ -1,0 +1,4 @@
+{ "pieces": [
+    { "model": "base:scene-rover-tracks-left", "at": [0, 0] },
+    { "model": "base:mars-rover-small", "at": [33.4, -15.9366], "yaw": 46.34 }
+] }

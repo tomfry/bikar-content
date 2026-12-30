@@ -1,0 +1,11 @@
+{ "pieces": [
+    { "model": "base:scene-cactus-stand", "at": [0, 0] },
+    { "model": "base:cactus", "at": [0.4642, -0.5124], "yaw": 40.234, "scale": 1.3617, "lift": -0.15 },
+    { "model": "base:cactus", "at": [0.3823, 0.079], "yaw": -16.985, "scale": 0.6965, "lift": -0.15 },
+    { "model": "base:cactus", "at": [-1.978, 2.1517], "yaw": -46.381, "scale": 0.8007, "lift": -0.15 },
+    { "model": "base:cactus", "at": [-1.0474, 0.1302], "yaw": -38.513, "scale": 0.5972, "lift": -0.15 },
+    { "model": "base:cactus", "at": [-0.3149, 0.2926], "yaw": -120.59, "scale": 0.5763, "lift": -0.15 },
+    { "model": "base:cactus", "at": [-2.6453, 0.4658], "yaw": -149.499, "scale": 0.9749, "lift": -0.15 },
+    { "model": "base:cactus", "at": [1.0499, -0.0299], "yaw": 26.738, "scale": 1.0488, "lift": -0.15 },
+    { "model": "base:cactus", "at": [-2.9194, -2.272], "yaw": -24.653, "scale": 0.8231, "lift": -0.15 }
+] }

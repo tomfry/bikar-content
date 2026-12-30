@@ -1,0 +1,32 @@
+{
+ "name": "Orchard Riders",
+ "pattern": "checker",
+ "color": "#d6463a",
+ "accent": "#f6a040",
+ "helmet": "#a83228",
+ "shorts": "#4a1c18",
+ "socks": "#f6a040",
+ "shoes": "#4a1c18",
+ "bike": "#d6463a",
+ "skin": "#f0c8a0",
+ "jerseyTexture": "jersey-orchard.png",
+ "attach": {
+  "helmet": "rider-head",
+  "torso": "rider-torso",
+  "shoulder-left": "rider-shoulder-left",
+  "shoulder-right": "rider-shoulder-right",
+  "forearm-left": "rider-forearm-left",
+  "forearm-right": "rider-forearm-right",
+  "thigh-left": "rider-thigh-left",
+  "thigh-right": "rider-thigh-right",
+  "shin-left": "rider-shin-left",
+  "shin-right": "rider-shin-right"
+ },
+ "hides": "rider",
+ "gear": {
+  "bike": "block-bike",
+  "wheel": "block-wheel",
+  "crank": "block-crank",
+  "shoe": "block-shoe"
+ }
+}

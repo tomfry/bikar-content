@@ -1,0 +1,12 @@
+{
+  "crowds": {
+    "mars": {
+      "models": ["spectator-mars-1", "spectator-mars-2", "spectator-mars-3", "spectator-mars-4", "spectator-mars-5", "spectator-mars-6"],
+      "flags": 0.22,
+      "vary": {
+        "scale": [0.97, 1.03],
+        "tint": { "clothes": ["#edeae4"], "clothes-legs": ["#dad6ce"], "skin": ["#e8b030"] }
+      }
+    }
+  }
+}

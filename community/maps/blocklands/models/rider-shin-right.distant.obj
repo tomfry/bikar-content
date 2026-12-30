@@ -1,0 +1,19 @@
+# rider-shin-right.distant: 12 triangles. The Blocklands' rider: the right shin.
+# Made by tools/people.py (The Blocklands' people and animals): change it there.
+o body
+v -0.126 -0.115 -0.119 1 1 1
+v -0.126 0.46 -0.119 1 1 1
+v 0.038 0.46 -0.119 1 1 1
+v 0.038 -0.115 -0.119 1 1 1
+v 0.038 -0.115 0.119 1 1 1
+v 0.038 0.46 0.119 1 1 1
+v -0.126 0.46 0.119 1 1 1
+v -0.126 -0.115 0.119 1 1 1
+usemtl skin
+f 1 2 3 4
+f 5 6 7 8
+f 8 7 2 1
+f 4 3 6 5
+f 4 5 8 1
+usemtl socks
+f 6 3 2 7

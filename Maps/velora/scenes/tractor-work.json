@@ -1,0 +1,7 @@
+{ "pieces": [
+    {"model": "base:tractor", "at": [0.6, -4.2], "tint": {"paint": "#ee5a45"}},
+    {"model": "base:harrow", "at": [0.6, -4.2]},
+    {"model": "base:round-bale", "at": [4.2, 2.6], "yaw": 20},
+    {"model": "base:round-bale", "at": [4.6, -1.4], "yaw": 100},
+    {"model": "base:man-cap", "at": [-2.6, -3.2], "yaw": 60, "tint": {"clothes": "#2f6fd0", "clothes-legs": "#4a4334", "clothes-sleeve": "#2f6fd0", "skin": "#e0a884", "skin-face": "#e0a884", "skin-hand": "#e0a884", "skin-forearm": "#e0a884", "hair": "#3a2418", "clothes-hat": "#6f7a4a"}}
+] }

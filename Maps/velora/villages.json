@@ -1,0 +1,1867 @@
+{
+ "styles": {
+  "honey-stone": {
+   "walls": [
+    {
+     "material": "ashlar",
+     "colours": [
+      "#d9bf8e",
+      "#d4b47f",
+      "#e2c99c",
+      "#cdb088"
+     ]
+    },
+    {
+     "material": "ashlar",
+     "colours": [
+      "#dcc394",
+      "#c9aa7c"
+     ]
+    },
+    {
+     "material": "rubble",
+     "colours": [
+      "#c9ae86",
+      "#bfa27a",
+      "#d2b994"
+     ]
+    }
+   ],
+   "odd": [
+    {
+     "material": "render",
+     "colours": [
+      "#e8b888",
+      "#d9a47a",
+      "#e6c89a",
+      "#e3b2a0"
+     ]
+    }
+   ],
+   "oddChance": 0.2,
+   "roofs": [
+    {
+     "material": "pantile",
+     "colours": [
+      "#b4613f",
+      "#a9573a",
+      "#bf6d48",
+      "#9e5236",
+      "#c26a45",
+      "#a9563b",
+      "#cc7c54"
+     ]
+    }
+   ],
+   "flat": {
+    "material": "screed",
+    "colours": [
+     "#c8b496"
+    ]
+   },
+   "shutters": [
+    "#5e7452",
+    "#6b4a32",
+    "#4e6a5a"
+   ],
+   "trim": [
+    "#e8dcc4"
+   ],
+   "forms": [
+    "hip",
+    "gable",
+    "gable"
+   ],
+   "pitch": [
+    0.32,
+    0.42
+   ],
+   "eaves": 0.35,
+   "roof": "low-plain"
+  },
+  "sienna-render": {
+   "walls": [
+    {
+     "material": "render",
+     "colours": [
+      "#d9965e",
+      "#e3a86a",
+      "#c9825a",
+      "#e8b98a",
+      "#d88e6e",
+      "#ecc27a"
+     ]
+    }
+   ],
+   "odd": [
+    {
+     "material": "rubble",
+     "colours": [
+      "#c4ac88",
+      "#b89e7a"
+     ]
+    },
+    {
+     "material": "ashlar",
+     "colours": [
+      "#d9bf8e"
+     ]
+    }
+   ],
+   "oddChance": 0.15,
+   "roofs": [
+    {
+     "material": "pantile",
+     "colours": [
+      "#ae5a3c",
+      "#b86844",
+      "#9c4e34",
+      "#c26a45",
+      "#a9563b",
+      "#cc7c54"
+     ]
+    }
+   ],
+   "flat": {
+    "material": "screed",
+    "colours": [
+     "#c8b496"
+    ]
+   },
+   "socle": {
+    "material": "ashlar",
+    "colours": [
+     "#cbb592",
+     "#bfa884"
+    ]
+   },
+   "socleChance": 0.45,
+   "shutters": [
+    "#3f5a3a",
+    "#5a3a28",
+    "#6e2e28"
+   ],
+   "trim": [
+    "#eadbc0"
+   ],
+   "surrounds": true,
+   "forms": [
+    "hip",
+    "hip",
+    "gable"
+   ],
+   "pitch": [
+    0.3,
+    0.4
+   ],
+   "eaves": 0.45,
+   "roof": "low"
+  },
+  "market-brick": {
+   "walls": [
+    {
+     "material": "brick",
+     "colours": [
+      "#c4785a",
+      "#b96b4e"
+     ]
+    },
+    {
+     "material": "brick",
+     "colours": [
+      "#c98a66",
+      "#cf9a72"
+     ]
+    },
+    {
+     "material": "brick",
+     "colours": [
+      "#b55e3c",
+      "#c06a45"
+     ]
+    },
+    {
+     "material": "render",
+     "colours": [
+      "#e0b070",
+      "#ead3a6",
+      "#d9a27c",
+      "#ede2cc"
+     ]
+    },
+    {
+     "material": "ashlar",
+     "colours": [
+      "#d8c8a4",
+      "#cdbb98"
+     ]
+    }
+   ],
+   "odd": [
+    {
+     "material": "render",
+     "colours": [
+      "#e0b070",
+      "#ede2cc"
+     ]
+    }
+   ],
+   "oddChance": 0.2,
+   "roofs": [
+    {
+     "material": "pantile",
+     "colours": [
+      "#a85438",
+      "#b4603e",
+      "#c26a45",
+      "#a9563b",
+      "#cc7c54"
+     ]
+    },
+    {
+     "material": "pantile",
+     "colours": [
+      "#a05036",
+      "#c26a45",
+      "#a9563b",
+      "#cc7c54"
+     ]
+    },
+    {
+     "material": "plain-tile",
+     "colours": [
+      "#9a4a34",
+      "#8e4430"
+     ]
+    }
+   ],
+   "flat": {
+    "material": "screed",
+    "colours": [
+     "#b8a890"
+    ]
+   },
+   "socle": {
+    "material": "ashlar",
+    "colours": [
+     "#d8ccb4",
+     "#cfc2a8"
+    ]
+   },
+   "socleChance": 0.5,
+   "shutters": [
+    "#6f836a",
+    "#667c8c",
+    "#3a4a3a",
+    "#6a4a36"
+   ],
+   "trim": [
+    "#e6dcc8"
+   ],
+   "surrounds": true,
+   "forms": [
+    "hip",
+    "gable"
+   ],
+   "pitch": [
+    0.32,
+    0.42
+   ],
+   "eaves": 0.5,
+   "roof": "low"
+  },
+  "alpine": {
+   "walls": [
+    {
+     "material": "logs",
+     "colours": [
+      "#7a5232",
+      "#6e4a2e",
+      "#8a5c36",
+      "#5e4029"
+     ]
+    }
+   ],
+   "odd": [
+    {
+     "material": "render",
+     "colours": [
+      "#efeae0",
+      "#e8e0cc"
+     ]
+    }
+   ],
+   "oddChance": 0.15,
+   "roofs": [
+    {
+     "material": "stone-slab",
+     "colours": [
+      "#8e8c88",
+      "#7e7c78",
+      "#9a968e"
+     ]
+    },
+    {
+     "material": "stone-slab",
+     "colours": [
+      "#86847e"
+     ]
+    },
+    {
+     "material": "shingle",
+     "colours": [
+      "#6a5a4c",
+      "#5c4e42",
+      "#7a6a5a"
+     ]
+    }
+   ],
+   "flat": {
+    "material": "stone-slab",
+    "colours": [
+     "#8e8c88"
+    ]
+   },
+   "socle": {
+    "material": "rubble",
+    "colours": [
+     "#a8a49c",
+     "#9c9890",
+     "#b2aca0"
+    ]
+   },
+   "socleChance": 1,
+   "shutters": [
+    "#4a6a3a",
+    "#8a2e2a",
+    "#5a4030"
+   ],
+   "trim": [
+    "#e8e2d6"
+   ],
+   "forms": [
+    "gable"
+   ],
+   "pitch": [
+    0.45,
+    0.6
+   ],
+   "eaves": 1.2,
+   "chimney": {
+    "material": "rubble",
+    "colours": [
+     "#a8a49c"
+    ]
+   },
+   "roof": "wide"
+  },
+  "lake-brick": {
+   "walls": [
+    {
+     "material": "brick",
+     "colours": [
+      "#a65a40",
+      "#96523e"
+     ]
+    },
+    {
+     "material": "brick",
+     "colours": [
+      "#b0705a",
+      "#b87a5e"
+     ]
+    },
+    {
+     "material": "brick",
+     "colours": [
+      "#b98a68",
+      "#c49c78"
+     ]
+    },
+    {
+     "material": "weatherboard",
+     "colours": [
+      "#f2efe6",
+      "#dce4e0",
+      "#a9b8b4"
+     ]
+    }
+   ],
+   "odd": [
+    {
+     "material": "flint",
+     "colours": [
+      "#6e6e6c",
+      "#7a7a76"
+     ]
+    },
+    {
+     "material": "weatherboard",
+     "colours": [
+      "#f2efe6",
+      "#dce4e0"
+     ]
+    }
+   ],
+   "oddChance": 0.18,
+   "roofs": [
+    {
+     "material": "slate",
+     "colours": [
+      "#4e535c",
+      "#585e68",
+      "#4a4e56"
+     ]
+    },
+    {
+     "material": "slate",
+     "colours": [
+      "#50555e"
+     ]
+    },
+    {
+     "material": "plain-tile",
+     "colours": [
+      "#8e4a36",
+      "#9a5440"
+     ]
+    }
+   ],
+   "flat": {
+    "material": "screed",
+    "colours": [
+     "#8a8a86"
+    ]
+   },
+   "trim": [
+    "#f2f0ea"
+   ],
+   "surrounds": true,
+   "forms": [
+    "gable",
+    "gable",
+    "hip"
+   ],
+   "pitch": [
+    0.75,
+    0.95
+   ],
+   "eaves": 0.35,
+   "chimney": {
+    "material": "brick",
+    "colours": [
+     "#8c4634"
+    ]
+   },
+   "roof": "steep"
+  },
+  "lake-timber": {
+   "walls": [
+    {
+     "material": "weatherboard",
+     "colours": [
+      "#2e2e30",
+      "#e8e2d2",
+      "#8fa48c",
+      "#6f8fa6",
+      "#efede6"
+     ]
+    }
+   ],
+   "odd": [
+    {
+     "material": "brick",
+     "colours": [
+      "#9a4e38"
+     ]
+    },
+    {
+     "material": "flint",
+     "colours": [
+      "#707070"
+     ]
+    }
+   ],
+   "oddChance": 0.15,
+   "roofs": [
+    {
+     "material": "plain-tile",
+     "colours": [
+      "#8a4634",
+      "#9a5440",
+      "#7c3e2e"
+     ]
+    },
+    {
+     "material": "plain-tile",
+     "colours": [
+      "#864232"
+     ]
+    },
+    {
+     "material": "slate",
+     "colours": [
+      "#4e535c"
+     ]
+    }
+   ],
+   "flat": {
+    "material": "screed",
+    "colours": [
+     "#8a8a86"
+    ]
+   },
+   "socle": {
+    "material": "brick",
+    "colours": [
+     "#8c4634",
+     "#7e4232"
+    ]
+   },
+   "socleChance": 0.5,
+   "trim": [
+    "#f4f2ea"
+   ],
+   "forms": [
+    "gable"
+   ],
+   "pitch": [
+    0.8,
+    1.0
+   ],
+   "eaves": 0.4,
+   "chimney": {
+    "material": "brick",
+    "colours": [
+     "#8c4634"
+    ]
+   },
+   "roof": "steep-plain"
+  },
+  "pastel-render": {
+   "walls": [
+    {
+     "material": "render",
+     "colours": [
+      "#f8d35e",
+      "#f2866a",
+      "#45bdbd",
+      "#f2bd78",
+      "#fbe6c0",
+      "#ee86a0",
+      "#f291a8",
+      "#b9a2e6"
+     ]
+    }
+   ],
+   "odd": [
+    {
+     "material": "limewash",
+     "colours": [
+      "#f4f1ea"
+     ]
+    },
+    {
+     "material": "ashlar",
+     "colours": [
+      "#d9c7a6"
+     ]
+    }
+   ],
+   "oddChance": 0.12,
+   "roofs": [
+    {
+     "material": "pantile",
+     "colours": [
+      "#b4613f",
+      "#c0704a",
+      "#a85a3e",
+      "#c26a45",
+      "#a9563b",
+      "#cc7c54"
+     ]
+    }
+   ],
+   "flat": {
+    "material": "screed",
+    "colours": [
+     "#e8e2d6"
+    ]
+   },
+   "socle": {
+    "material": "render",
+    "colours": [
+     "#b8ac9c",
+     "#a89c8c"
+    ]
+   },
+   "socleChance": 0.35,
+   "shutters": [
+    "#2f6b5e",
+    "#3a5a8c",
+    "#2e6b3a",
+    "#f4f4f4"
+   ],
+   "trim": [
+    "#f4f0e6"
+   ],
+   "surrounds": true,
+   "forms": [
+    "hip",
+    "gable"
+   ],
+   "pitch": [
+    0.28,
+    0.38
+   ],
+   "eaves": 0.3,
+   "roof": "low"
+  },
+  "ochre-render": {
+   "walls": [
+    {
+     "material": "render",
+     "colours": [
+      "#e8a63c",
+      "#f0c25c",
+      "#e27a48",
+      "#ec8f86",
+      "#cf5f42",
+      "#f6dca0",
+      "#3fb0a8",
+      "#f0a088"
+     ]
+    }
+   ],
+   "odd": [
+    {
+     "material": "ashlar",
+     "colours": [
+      "#d6c29c",
+      "#cdb892"
+     ]
+    }
+   ],
+   "oddChance": 0.15,
+   "roofs": [
+    {
+     "material": "pantile",
+     "colours": [
+      "#a8553a",
+      "#b66244",
+      "#c26a45",
+      "#a9563b",
+      "#cc7c54"
+     ]
+    }
+   ],
+   "flat": {
+    "material": "screed",
+    "colours": [
+     "#d8c8a8"
+    ]
+   },
+   "socle": {
+    "material": "ashlar",
+    "colours": [
+     "#cfc2a8",
+     "#c4b69c"
+    ]
+   },
+   "socleChance": 0.4,
+   "shutters": [
+    "#3e6a42",
+    "#2e5a3a",
+    "#4e6e5a"
+   ],
+   "trim": [
+    "#f0e6d0"
+   ],
+   "surrounds": true,
+   "forms": [
+    "hip",
+    "gable"
+   ],
+   "pitch": [
+    0.3,
+    0.38
+   ],
+   "eaves": 0.45,
+   "roof": "low"
+  },
+  "white-and-blue": {
+   "walls": [
+    {
+     "material": "limewash",
+     "colours": [
+      "#f6f4ee",
+      "#f2efe6"
+     ]
+    },
+    {
+     "material": "render",
+     "colours": [
+      "#f7f5f0"
+     ]
+    }
+   ],
+   "odd": [
+    {
+     "material": "render",
+     "colours": [
+      "#f6d35c",
+      "#7fc0ea"
+     ]
+    }
+   ],
+   "oddChance": 0.15,
+   "roofs": [
+    {
+     "material": "pantile",
+     "colours": [
+      "#b8684a",
+      "#c47452",
+      "#c26a45",
+      "#a9563b",
+      "#cc7c54"
+     ]
+    }
+   ],
+   "flat": {
+    "material": "screed",
+    "colours": [
+     "#f0eee8"
+    ]
+   },
+   "socle": {
+    "material": "render",
+    "colours": [
+     "#a8b4bc",
+     "#9ca8b2"
+    ]
+   },
+   "socleChance": 0.3,
+   "shutters": [
+    "#2a6cc0",
+    "#1f5a9e",
+    "#3a86c8"
+   ],
+   "trim": [
+    "#fafaf6"
+   ],
+   "forms": [
+    "hip",
+    "gable",
+    "flat"
+   ],
+   "pitch": [
+    0.28,
+    0.36
+   ],
+   "eaves": 0.25,
+   "roof": "low-plain"
+  },
+  "deep-wash": {
+   "walls": [
+    {
+     "material": "render",
+     "colours": [
+      "#c8402f",
+      "#eab02c",
+      "#2f7cc0",
+      "#3f9a62",
+      "#f0783c",
+      "#dd5f92",
+      "#28a6a8"
+     ]
+    }
+   ],
+   "odd": [
+    {
+     "material": "ashlar",
+     "colours": [
+      "#cfbe9e"
+     ]
+    },
+    {
+     "material": "limewash",
+     "colours": [
+      "#f2f0ea"
+     ]
+    }
+   ],
+   "oddChance": 0.12,
+   "roofs": [
+    {
+     "material": "pantile",
+     "colours": [
+      "#a85438",
+      "#b4603e",
+      "#c26a45",
+      "#a9563b",
+      "#cc7c54"
+     ]
+    }
+   ],
+   "flat": {
+    "material": "screed",
+    "colours": [
+     "#e0d8cc"
+    ]
+   },
+   "shutters": [
+    "#2f4a3a",
+    "#edede6",
+    "#3a3a3a"
+   ],
+   "trim": [
+    "#f2eee4"
+   ],
+   "surrounds": true,
+   "forms": [
+    "gable",
+    "hip"
+   ],
+   "pitch": [
+    0.3,
+    0.4
+   ],
+   "eaves": 0.3,
+   "roof": "low"
+  },
+  "granite-cove": {
+   "walls": [
+    {
+     "material": "rubble",
+     "colours": [
+      "#9c9a94",
+      "#8e8c88",
+      "#a8a49c",
+      "#b0a898"
+     ]
+    }
+   ],
+   "odd": [
+    {
+     "material": "limewash",
+     "colours": [
+      "#f2f0ea"
+     ]
+    }
+   ],
+   "oddChance": 0.18,
+   "roofs": [
+    {
+     "material": "slate",
+     "colours": [
+      "#5a5e66",
+      "#4e525a"
+     ]
+    },
+    {
+     "material": "slate",
+     "colours": [
+      "#54585f"
+     ]
+    },
+    {
+     "material": "stone-slab",
+     "colours": [
+      "#8a8884"
+     ]
+    }
+   ],
+   "flat": {
+    "material": "screed",
+    "colours": [
+     "#9a9894"
+    ]
+   },
+   "shutters": [
+    "#2e5a7a",
+    "#7a2e2a"
+   ],
+   "trim": [
+    "#f0eee8"
+   ],
+   "forms": [
+    "gable"
+   ],
+   "pitch": [
+    0.5,
+    0.65
+   ],
+   "eaves": 0.2,
+   "chimney": {
+    "material": "rubble",
+    "colours": [
+     "#9c9a94"
+    ]
+   },
+   "roof": "mid"
+  },
+  "tufa": {
+   "walls": [
+    {
+     "material": "ashlar",
+     "colours": [
+      "#e0c890",
+      "#d8bc80",
+      "#e6d2a2"
+     ]
+    },
+    {
+     "material": "rubble",
+     "colours": [
+      "#d2b888",
+      "#c8ac7c"
+     ]
+    }
+   ],
+   "odd": [
+    {
+     "material": "render",
+     "colours": [
+      "#f2e8d6",
+      "#e8a88a"
+     ]
+    }
+   ],
+   "oddChance": 0.2,
+   "roofs": [
+    {
+     "material": "pantile",
+     "colours": [
+      "#b4613f",
+      "#a85a3e",
+      "#c26a45",
+      "#a9563b",
+      "#cc7c54"
+     ]
+    }
+   ],
+   "flat": {
+    "material": "screed",
+    "colours": [
+     "#d8c8a0"
+    ]
+   },
+   "shutters": [
+    "#5e7452",
+    "#3e5a6a"
+   ],
+   "trim": [
+    "#eadcb8"
+   ],
+   "forms": [
+    "hip",
+    "flat",
+    "gable"
+   ],
+   "pitch": [
+    0.28,
+    0.36
+   ],
+   "eaves": 0.3,
+   "roof": "low-plain"
+  },
+  "white-cubes": {
+   "walls": [
+    {
+     "material": "limewash",
+     "colours": [
+      "#f7f6f2",
+      "#f4f2ec"
+     ]
+    },
+    {
+     "material": "render",
+     "colours": [
+      "#f8f7f3"
+     ]
+    }
+   ],
+   "odd": [
+    {
+     "material": "render",
+     "colours": [
+      "#f6d35c",
+      "#7fc0ea"
+     ]
+    }
+   ],
+   "oddChance": 0.15,
+   "roofs": [
+    {
+     "material": "pantile",
+     "colours": [
+      "#b8684a",
+      "#c26a45",
+      "#a9563b",
+      "#cc7c54"
+     ]
+    }
+   ],
+   "flat": {
+    "material": "screed",
+    "colours": [
+     "#f2f0ea",
+     "#eeebe4"
+    ]
+   },
+   "shutters": [
+    "#2a6cc0",
+    "#2e8a9a",
+    "#3a5abf"
+   ],
+   "trim": [
+    "#f8f8f6"
+   ],
+   "forms": [
+    "flat",
+    "flat",
+    "flat",
+    "hip"
+   ],
+   "pitch": [
+    0.25,
+    0.3
+   ],
+   "eaves": 0.15,
+   "roof": "low-plain"
+  },
+  "adobe": {
+   "walls": [
+    {
+     "material": "adobe",
+     "colours": [
+      "#c9966a",
+      "#d4a478",
+      "#be8a60",
+      "#d9b08a"
+     ]
+    }
+   ],
+   "odd": [
+    {
+     "material": "render",
+     "colours": [
+      "#f29a86",
+      "#5cc4bc",
+      "#f5cc62",
+      "#ee8fa8",
+      "#fbf0d8"
+     ]
+    }
+   ],
+   "oddChance": 0.2,
+   "roofs": [
+    {
+     "material": "pantile",
+     "colours": [
+      "#b0603c",
+      "#c26a45",
+      "#a9563b",
+      "#cc7c54"
+     ]
+    }
+   ],
+   "flat": {
+    "material": "adobe",
+    "colours": [
+     "#be9068",
+     "#c8a07a"
+    ]
+   },
+   "shutters": [
+    "#3a7a8a",
+    "#2e6a7a",
+    "#8a3a2a"
+   ],
+   "trim": [
+    "#e8d8bc"
+   ],
+   "forms": [
+    "flat"
+   ],
+   "pitch": [
+    0.2,
+    0.25
+   ],
+   "eaves": 0.0,
+   "roof": "low-plain"
+  }
+ },
+ "styleOf": {
+  "villages": {
+   "Trefoglio": "honey-stone",
+   "San Vito": "sienna-render",
+   "Otto": "market-brick",
+   "Valle": "alpine",
+   "Lago": "lake-brick",
+   "Boathouse": "lake-timber",
+   "Spiaggia": "pastel-render",
+   "Marina di Mezzo": "pastel-render",
+   "Capo": "ochre-render",
+   "Porto Velora": "ochre-render",
+   "Faro": "white-and-blue",
+   "Porto Levante": "deep-wash",
+   "Cala Vento": "granite-cove",
+   "Cala Ponente": "tufa",
+   "Cala Bianca": "white-cubes",
+   "Fuego": "adobe"
+  },
+  "regions": {
+   "Vineyard Hills": "honey-stone",
+   "Eight Hills": "market-brick",
+   "South Shore": "pastel-render",
+   "Isola Mezzo": "pastel-render",
+   "The Corniche": "ochre-render",
+   "Harbour City": "ochre-render",
+   "South East Shore": "white-and-blue",
+   "Isola Levante": "deep-wash",
+   "Isola Ponente": "tufa",
+   "Isola Bianca": "white-cubes",
+   "Velora Alps": "alpine",
+   "Glacier Shoulder": "alpine",
+   "Alpine Valley": "alpine",
+   "Lake Velora": "lake-brick",
+   "Fuego Flats": "adobe"
+  },
+  "otherwise": "honey-stone"
+ },
+ "chalets": "alpine",
+ "kinds": {
+  "fishing": {
+   "core": [
+    {
+     "share": 0.35,
+     "houses": [
+      "townhouse-2-shop",
+      "townhouse-3-shop"
+     ],
+     "shop": true
+    },
+    {
+     "share": 0.49,
+     "houses": [
+      "townhouse-2",
+      "townhouse-3"
+     ]
+    },
+    {
+     "share": 0.16,
+     "houses": [
+      "deco-2-shop"
+     ],
+     "shop": true,
+     "walls": [
+      "render"
+     ]
+    },
+    {
+     "share": 0.16,
+     "houses": [
+      "townhouse-2",
+      "townhouse-3"
+     ],
+     "walls": [
+      "limewash",
+      "ashlar",
+      "rubble"
+     ]
+    }
+   ],
+   "inner": [
+    {
+     "share": 0.3,
+     "houses": [
+      "villa"
+     ]
+    },
+    {
+     "share": 0.7,
+     "houses": [
+      "cottage",
+      "cottage-b"
+     ]
+    }
+   ],
+   "edge": [
+    {
+     "share": 0.5,
+     "houses": [
+      "boat-shed"
+     ]
+    }
+   ],
+   "shops": [
+    "PESCHERIA",
+    "BAR MARINA",
+    "GELATERIA",
+    "TRATTORIA DEL PORTO",
+    "NOLEGGIO BICI",
+    "ALIMENTARI",
+    "BIKAR CYCLES",
+    "MIRAMARE",
+    "SALA GIOCHI",
+    "DISCHI"
+   ],
+   "lamp": "base:street-lamp-ornate",
+   "lights": "base:festoon-mixed",
+   "neon": [
+    "#22d3ee",
+    "#ff4a8a",
+    "#ffb03a",
+    "#3fd89a"
+   ],
+   "fronts": [
+    "base:cafe-table",
+    "base:village-bench",
+    "base:bike-parked",
+    "base:planter"
+   ],
+   "kerb": "base:bollard",
+   "lane": "wall",
+   "square": "square-fishing",
+   "pier": true,
+   "boats": true,
+   "cars": [
+    "base:convertible-80s",
+    "velora:velora-car",
+    "base:pickup"
+   ]
+  },
+  "hill": {
+   "core": [
+    {
+     "share": 0.3,
+     "houses": [
+      "townhouse-2-shop",
+      "townhouse-3-shop"
+     ],
+     "shop": true
+    },
+    {
+     "share": 0.7,
+     "houses": [
+      "townhouse-2",
+      "townhouse-3"
+     ]
+    }
+   ],
+   "inner": [
+    {
+     "share": 0.35,
+     "houses": [
+      "villa"
+     ]
+    },
+    {
+     "share": 0.65,
+     "houses": [
+      "stone-cottage"
+     ]
+    }
+   ],
+   "edge": [
+    {
+     "share": 0.45,
+     "houses": [
+      "farmhouse"
+     ]
+    }
+   ],
+   "shops": [
+    "PANIFICIO",
+    "ENOTECA",
+    "OSTERIA",
+    "ALIMENTARI",
+    "FARMACIA",
+    "CAFFÈ CENTRALE",
+    "BIKAR CYCLES"
+   ],
+   "lamp": "base:street-lamp-ornate",
+   "lights": "base:festoon-warm",
+   "neon": [
+    "#ffb03a",
+    "#ff6a5a",
+    "#ff7ab0"
+   ],
+   "fronts": [
+    "base:cafe-table",
+    "base:village-bench",
+    "base:bike-parked",
+    "base:planter"
+   ],
+   "kerb": "base:planter",
+   "lane": "wall",
+   "square": "square-hill",
+   "cars": [
+    "velora:velora-car",
+    "base:saloon-80s",
+    "base:pickup"
+   ]
+  },
+  "market": {
+   "core": [
+    {
+     "share": 0.5,
+     "houses": [
+      "townhouse-3w-shop"
+     ],
+     "shop": true
+    },
+    {
+     "share": 0.35,
+     "houses": [
+      "townhouse-3w"
+     ]
+    },
+    {
+     "share": 0.15,
+     "houses": [
+      "townhouse-4w"
+     ]
+    }
+   ],
+   "inner": [
+    {
+     "share": 0.5,
+     "houses": [
+      "townhouse-2"
+     ]
+    },
+    {
+     "share": 0.5,
+     "houses": [
+      "cottage",
+      "cottage-b"
+     ]
+    }
+   ],
+   "edge": [
+    {
+     "share": 0.4,
+     "houses": [
+      "cottage",
+      "cottage-b"
+     ]
+    }
+   ],
+   "shops": [
+    "CAFFÈ OTTO",
+    "MERCATO",
+    "LIBRERIA",
+    "TABACCHI",
+    "RISTORANTE",
+    "BANCA",
+    "HOTEL OTTO",
+    "BIKAR CYCLES"
+   ],
+   "lamp": "base:street-lamp-ornate",
+   "lights": "base:festoon-mixed",
+   "neon": [
+    "#ff4a8a",
+    "#ffb03a",
+    "#3fd8c0",
+    "#b07aff"
+   ],
+   "fronts": [
+    "base:village-bench",
+    "base:bike-parked",
+    "base:planter"
+   ],
+   "kerb": "base:bollard",
+   "square": "square-market",
+   "cars": [
+    "base:saloon-80s",
+    "velora:velora-car",
+    "base:pickup"
+   ]
+  },
+  "alpine": {
+   "core": [
+    {
+     "share": 0.3,
+     "houses": [
+      "alpine-house-shop"
+     ],
+     "shop": true
+    },
+    {
+     "share": 0.455,
+     "houses": [
+      "alpine-house"
+     ]
+    },
+    {
+     "share": 0.245,
+     "houses": [
+      "alpine-house-2"
+     ]
+    }
+   ],
+   "inner": [
+    {
+     "share": 1.0,
+     "houses": [
+      "chalet"
+     ]
+    }
+   ],
+   "edge": [
+    {
+     "share": 0.5,
+     "houses": [
+      "barn-timber"
+     ]
+    }
+   ],
+   "shops": [
+    "GASTHAUS",
+    "BÄCKEREI",
+    "SPORT ALPIN",
+    "KÄSEREI",
+    "CAFÉ GLETSCHER",
+    "HOTEL VALLE",
+    "BIKAR CYCLES"
+   ],
+   "lamp": "base:street-lamp-alpine",
+   "lights": "base:festoon-warm",
+   "neon": [
+    "#ffa03c",
+    "#ffc060",
+    "#ff7a4a"
+   ],
+   "fronts": [
+    "base:village-bench",
+    "base:bike-parked",
+    "base:planter"
+   ],
+   "kerb": "base:planter",
+   "lane": "fence",
+   "square": "square-alpine",
+   "washing": false,
+   "cars": [
+    "base:saloon-80s",
+    "velora:velora-car",
+    "base:pickup"
+   ]
+  },
+  "lakeside": {
+   "core": [
+    {
+     "share": 0.3,
+     "houses": [
+      "timber-house-shop"
+     ],
+     "shop": true,
+     "walls": [
+      "weatherboard"
+     ]
+    },
+    {
+     "share": 0.7,
+     "houses": [
+      "timber-house-l"
+     ],
+     "walls": [
+      "weatherboard"
+     ]
+    },
+    {
+     "share": 0.3,
+     "houses": [
+      "townhouse-2-shop"
+     ],
+     "shop": true,
+     "walls": [
+      "brick",
+      "flint"
+     ]
+    },
+    {
+     "share": 0.7,
+     "houses": [
+      "townhouse-2"
+     ],
+     "walls": [
+      "brick",
+      "flint"
+     ]
+    }
+   ],
+   "inner": [
+    {
+     "share": 1.0,
+     "houses": [
+      "timber-house"
+     ]
+    }
+   ],
+   "edge": [
+    {
+     "share": 0.4,
+     "houses": [
+      "cabin"
+     ]
+    }
+   ],
+   "shops": [
+    "BOAT HIRE",
+    "LAKESIDE CAFÉ",
+    "BAIT & TACKLE",
+    "GENERAL STORE",
+    "BIKAR CYCLES"
+   ],
+   "lamp": "base:street-lamp-alpine",
+   "lights": "base:festoon-warm",
+   "neon": [
+    "#ffb050",
+    "#3fc8c0",
+    "#ff8a5a"
+   ],
+   "fronts": [
+    "base:village-bench",
+    "base:bike-parked",
+    "base:planter"
+   ],
+   "kerb": "base:planter",
+   "lane": "fence",
+   "square": "square-lakeside",
+   "jetties": true,
+   "boats": true,
+   "cars": [
+    "base:convertible-80s",
+    "base:saloon-80s",
+    "base:pickup"
+   ]
+  },
+  "desert": {
+   "core": [
+    {
+     "share": 0.6,
+     "houses": [
+      "adobe",
+      "adobe",
+      "adobe-2"
+     ]
+    },
+    {
+     "share": 0.14,
+     "houses": [
+      "deco-2-shop"
+     ],
+     "shop": true
+    }
+   ],
+   "inner": [
+    {
+     "share": 0.3,
+     "houses": [
+      "adobe-s"
+     ]
+    }
+   ],
+   "shops": [
+    "MOTEL",
+    "ARCADE",
+    "CANTINA",
+    "RECORDS",
+    "ROLLER DISCO",
+    "BIKAR CYCLES"
+   ],
+   "lamp": "base:street-lamp-ornate",
+   "lights": "base:festoon-neon",
+   "neon": [
+    "#ff2e88",
+    "#22e4ff",
+    "#ff8a3d"
+   ],
+   "kerb": "base:planter",
+   "bunting": false,
+   "square": "square-desert",
+   "flowers": false,
+   "washing": false,
+   "cars": [
+    "base:coupe-80s",
+    "base:convertible-80s",
+    "base:saloon-80s",
+    "base:pickup-rusty"
+   ]
+  },
+  "harbour": {
+   "lamp": "base:street-lamp-ornate",
+   "lights": "base:festoon-mixed",
+   "quay": true,
+   "flowers": false,
+   "washing": false,
+   "light": "base:harbour-light",
+   "cars": [
+    "base:coupe-80s",
+    "base:convertible-80s",
+    "base:saloon-80s"
+   ],
+   "yards": [
+    "harbour-containers",
+    "harbour-car-park",
+    "harbour-green"
+   ]
+  }
+ },
+ "squares": {
+  "Faro": "square-lighthouse"
+ },
+ "shops": {
+  "townhouse-2-shop": {
+   "sign": [
+    0,
+    3.45,
+    -4.08
+   ],
+   "size": [
+    5.76,
+    0.6
+   ],
+   "fill": "#2a2a2a",
+   "text": "#f4efe2",
+   "fills": {
+    "render": "#1a3a6a"
+   }
+  },
+  "townhouse-3-shop": {
+   "sign": [
+    0,
+    3.45,
+    -4.58
+   ],
+   "size": [
+    6,
+    0.6
+   ],
+   "fill": "#2a2a2a",
+   "text": "#f4efe2",
+   "fills": {
+    "render": "#1a3a6a"
+   }
+  },
+  "townhouse-3w-shop": {
+   "sign": [
+    0,
+    3.45,
+    -5.33
+   ],
+   "size": [
+    6,
+    0.6
+   ],
+   "fill": "#2a2a2a",
+   "text": "#f4efe2",
+   "fills": {
+    "render": "#1a3a6a"
+   }
+  },
+  "alpine-house-shop": {
+   "sign": [
+    0,
+    2.05,
+    -5.1
+   ],
+   "size": [
+    5,
+    0.55
+   ],
+   "fill": "#4a3020",
+   "text": "#f4e8c8"
+  },
+  "timber-house-shop": {
+   "sign": [
+    0,
+    3.0,
+    -6.3
+   ],
+   "size": [
+    5,
+    0.55
+   ],
+   "fill": "#2a3a4a",
+   "text": "#f4f4f0"
+  },
+  "deco-2-shop": {
+   "sign": [
+    0,
+    3.45,
+    -4.58
+   ],
+   "size": [
+    6.6,
+    0.62
+   ],
+   "fill": "#2a2a2a",
+   "text": "#f4efe2"
+  }
+ },
+ "signs": {
+  "square-lakeside": [
+   {
+    "text": "GELATO",
+    "at": [
+     1.95,
+     2.2,
+     5.6
+    ],
+    "yaw": 90,
+    "size": [
+     1.8,
+     0.4
+    ],
+    "fill": "#e05a7a",
+    "ink": "#ffffff"
+   },
+   {
+    "text": "BOATHOUSE",
+    "at": [
+     13.4,
+     5.2,
+     0
+    ],
+    "yaw": 90,
+    "size": [
+     4.5,
+     0.6
+    ],
+    "fill": "#2a3a4a",
+    "ink": "#f4f4f0"
+   }
+  ],
+  "square-desert": [
+   {
+    "text": "FUEGO DINER",
+    "sub": "OPEN 24 H",
+    "at": [
+     5.4,
+     5.0,
+     -8
+    ],
+    "yaw": 90,
+    "size": [
+     7,
+     1.8
+    ],
+    "fill": "#ff2e88",
+    "neon": true
+   }
+  ]
+ },
+ "town": {
+  "colours": [
+   "#f4dca6",
+   "#efb39a",
+   "#f8eed8",
+   "#e8a7a2",
+   "#a6d2ca",
+   "#e9c587"
+  ],
+  "below": 30,
+  "pitched": 0.55,
+  "pitchedBelow": 24
+ },
+ "zones": {
+  "kinds": {
+   "parade": {"trades": ["baker", "cafe", "greengrocer", "clothes", "tea", "books", "chemist", "florist", "gelato", "deli", "sport", "sweets", "cycles", "post", "cheese", "shoes", "wine", "toys", "barber", "newsagent", "butcher", "ironmonger", "stationer", "gifts", "jeweller", "optician", "laundry"], "every": 11.5, "boards": [["#7a1f2b", "#fff4dc"], ["#234d3c", "#f6dfa0"], ["#cfe6ea", "#1f4f86"], ["#1b2f4c", "#ffe9b8"], ["#f2c25a", "#4a2414"]], "neon": ["#ffb03a", "#ffd98a"]},
+   "market": {"trades": ["cafe", "bank", "greengrocer", "hotel", "baker", "deli", "books", "restaurant", "newsagent", "florist"], "every": 11.5, "boards": [["#8a2430", "#ffe9c8"], ["#1f3f5c", "#f0d48a"], ["#2f6a4c", "#fff4dc"], ["#f4e6c4", "#7a2a1c"]], "neon": ["#ffb03a", "#ff7a5a"]},
+   "nightlife": {"trades": ["pub", "restaurant", "bar", "arcade", "late-food", "club", "records"], "every": 14, "boards": [["#2a1758", "#5af0ff"], ["#4a1030", "#ffb8d8"], ["#101a4a", "#ffe14a"], ["#16382a", "#f0cf7a"]], "neon": ["#ff2e88", "#22e4ff", "#b07aff", "#ffb03a"]},
+   "waterfront": {"trades": ["fishmonger", "seafood", "gelato", "cafe", "boat-hire", "hotel", "baker", "chandler", "gifts", "newsagent"], "every": 12, "boards": [["#1f5f94", "#ffffff"], ["#e9f3f2", "#0f4f78"], ["#148a86", "#fff0c8"], ["#d8402c", "#ffffff"]], "neon": ["#22d3ee", "#3fd89a"]},
+   "works": {"trades": ["garage", "hardware", "joiner", "tyres", "builder"], "every": 20, "boards": [["#f2b134", "#1d1b1c"], ["#1f4f9a", "#ffffff"], ["#2f5a3c", "#ffe2a0"], ["#c8502a", "#ffffff"]], "neon": ["#ffb03a"]},
+   "homes": {"trades": ["grocer", "pub", "inn"], "every": 60, "boards": [["#3f6a3a", "#fff4d0"], ["#5a2f1c", "#ffdf9a"]], "neon": ["#ffb03a"]},
+   "out-of-town": {"trades": ["motel", "diner", "garage", "car-wash"], "every": 34, "boards": [["#ff5a7a", "#fff4dc"], ["#1f8f95", "#fff2c0"], ["#f2a02e", "#3a1a14"]], "neon": ["#ff2e88", "#22e4ff", "#ff8a3d"]}
+  },
+  "otherwise": "homes",
+  "places": {
+   "Porto Velora": {
+    "zones": [{"zone": "nightlife", "at": [-270, 4350], "radius": 175}, {"zone": "works", "at": [-950, 3790], "radius": 330}, {"zone": "waterfront", "at": [-650, 4290], "radius": 220}, {"zone": "waterfront", "at": [150, 4395], "radius": 262}, {"zone": "works", "at": [1190, 4000], "radius": 265}, {"zone": "market", "at": [450, 3010], "radius": 130}, {"zone": "parade", "at": [90, 3030], "radius": 250}, {"zone": "parade", "at": [780, 3100], "radius": 235}, {"zone": "waterfront", "at": [1950, 4130], "radius": 260}, {"zone": "out-of-town", "at": [374, 1452], "radius": 120}, {"zone": "out-of-town", "at": [1720, 1420], "radius": 90}, {"zone": "out-of-town", "at": [300, 2150], "radius": 360}, {"zone": "out-of-town", "at": [1450, 2300], "radius": 420}]
+   },
+   "Trefoglio": {
+    "zones": [{"zone": "works", "at": [150, -800], "radius": 75}, {"zone": "parade", "at": [440, -640], "radius": 190}],
+    "shops": {"baker": ["PANIFICIO DEL COLLE", "FORNO ANTICO"], "cafe": ["CAFFÈ CENTRALE", "BAR DELLA PIAZZA"], "greengrocer": ["FRUTTA E VERDURA"], "clothes": ["ABBIGLIAMENTO", "MERCERIA"], "tea": ["LA TEIERA"], "books": ["LIBRERIA"], "chemist": ["FARMACIA"], "florist": ["FIORI DI CAMPO"], "gelato": ["GELATERIA"], "deli": ["SALUMERIA"], "sweets": ["PASTICCERIA"], "cycles": ["BIKAR CYCLES"], "post": ["UFFICIO POSTALE"], "cheese": ["FORMAGGI"], "shoes": ["CALZOLERIA"], "wine": ["ENOTECA TRE FOGLIE"], "toys": ["GIOCATTOLI"], "barber": ["BARBIERE"], "newsagent": ["EDICOLA"], "butcher": ["MACELLERIA"], "ironmonger": ["FERRAMENTA"], "stationer": ["CARTOLERIA"], "jeweller": ["GIOIELLERIA"], "optician": ["OTTICA"], "laundry": ["LAVANDERIA"], "gifts": ["CERAMICHE"], "sport": ["ARTICOLI SPORTIVI"], "garage": ["OFFICINA CONTI"], "grocer": ["ALIMENTARI"], "pub": ["OSTERIA DEL TRIFOGLIO"]}
+   },
+   "San Vito": {
+    "zones": [{"zone": "parade", "at": [900, -1350], "radius": 110}],
+    "shops": {"baker": ["PANE E SOLE"], "cafe": ["CAFFÈ SAN VITO"], "greengrocer": ["ORTOFRUTTA"], "clothes": ["ABBIGLIAMENTO"], "chemist": ["FARMACIA SAN VITO"], "deli": ["SALUMERIA"], "post": ["UFFICIO POSTALE"], "wine": ["ENOTECA"], "barber": ["BARBIERE"], "grocer": ["ALIMENTARI"], "pub": ["OSTERIA LA VIGNA"]}
+   },
+   "Otto": {
+    "zones": [{"zone": "works", "at": [1650, 300], "radius": 75}, {"zone": "out-of-town", "at": [2164, 76], "radius": 70}, {"zone": "nightlife", "at": [1560, 740], "radius": 125}, {"zone": "market", "at": [1750, 550], "radius": 110}, {"zone": "parade", "at": [1780, 680], "radius": 150}, {"zone": "parade", "at": [1700, 430], "radius": 120}],
+    "shops": {"cafe": ["CAFFÈ OTTO", "BAR DEL MERCATO"], "bank": ["BANCA DI OTTO"], "greengrocer": ["MERCATO COPERTO", "ORTO BELLO"], "hotel": ["HOTEL OTTO"], "baker": ["PANETTERIA", "FORNO ANTICO"], "deli": ["SALUMERIA"], "books": ["LIBRERIA"], "restaurant": ["RISTORANTE", "PIZZERIA"], "newsagent": ["EDICOLA"], "florist": ["FIORISTA"], "clothes": ["SARTORIA"], "tea": ["SALA DA TÈ"], "chemist": ["FARMACIA"], "gelato": ["GELATERIA"], "cycles": ["BIKAR CYCLES"], "sweets": ["PASTICCERIA"], "pub": ["BIRRERIA"], "bar": ["BAR NOTTURNO"], "arcade": ["SALA GIOCHI"], "late-food": ["PANINOTECA"], "club": ["DISCOTECA OTTO"], "records": ["DISCHI"], "garage": ["AUTOFFICINA"], "hardware": ["FERRAMENTA"], "tyres": ["GOMMISTA"], "joiner": ["FALEGNAMERIA"], "grocer": ["ALIMENTARI"]}
+   },
+   "Valle": {
+    "zones": [{"zone": "works", "at": [-2520, 1190], "radius": 90}, {"zone": "parade", "at": [-2600, 1450], "radius": 190}, {"zone": "parade", "at": [-2720, 1650], "radius": 120}],
+    "shops": {"baker": ["BÄCKEREI"], "cafe": ["CAFÉ GLETSCHER"], "sport": ["SPORT ALPIN"], "greengrocer": ["OBST UND GEMÜSE"], "tea": ["TEESTUBE"], "books": ["BUCHHANDLUNG"], "chemist": ["APOTHEKE"], "florist": ["BLUMEN"], "deli": ["KÄSEREI"], "cycles": ["BIKAR CYCLES"], "clothes": ["TRACHTEN"], "sweets": ["KONDITOREI"], "garage": ["AUTOWERKSTATT"], "joiner": ["SCHREINEREI"], "hardware": ["EISENWAREN"], "grocer": ["DORFLADEN"], "pub": ["GASTHAUS"], "inn": ["HOTEL VALLE"]}
+   },
+   "Ronco": {
+    "zones": [{"zone": "parade", "at": [-4068, 1051], "radius": 60}],
+    "shops": {"baker": ["BÄCKEREI"], "cafe": ["CAFÉ RONCO"], "deli": ["KÄSEREI"], "sport": ["SPORT RONCO"], "butcher": ["METZGEREI"], "post": ["POSTAMT"], "sweets": ["KONDITOREI"], "inn": ["GASTHAUS"], "grocer": ["DORFLADEN"]}
+   },
+   "Pradella": {
+    "zones": [{"zone": "parade", "at": [-4887, -192], "radius": 85}],
+    "shops": {"baker": ["BÄCKEREI"], "cafe": ["CAFÉ EDELWEISS"], "deli": ["BERGKÄSE"], "sport": ["SPORT ALPIN"], "cycles": ["BIKAR CYCLES"], "chemist": ["APOTHEKE"], "florist": ["BLUMEN"], "sweets": ["KONDITOREI"], "butcher": ["METZGEREI"], "barber": ["FRISEUR"], "inn": ["GASTHOF PRADELLA"], "grocer": ["DORFLADEN"]}
+   },
+   "Pian del Géant": {
+    "zones": [{"zone": "parade", "at": [-4464, -1537], "radius": 150}],
+    "shops": {"sport": ["SKIVERLEIH", "BERGSPORT"], "cafe": ["CAFÉ GLETSCHER"], "baker": ["BÄCKEREI"], "deli": ["KÄSEREI"], "tea": ["TEESTUBE"], "clothes": ["WOLLE UND LODEN"], "cycles": ["BIKAR CYCLES"], "chemist": ["APOTHEKE"], "gifts": ["ANDENKEN"], "butcher": ["METZGEREI"], "pub": ["GASTHAUS"], "inn": ["BERGHOTEL"], "grocer": ["DORFLADEN"]}
+   },
+   "Lago": {
+    "zones": [{"zone": "waterfront", "at": [-2450, -2400], "radius": 130}],
+    "shops": {"boat-hire": ["BOAT HIRE"], "cafe": ["LAKESIDE CAFÉ"], "gelato": ["ICES"], "hotel": ["LAKE HOTEL"], "chandler": ["BAIT & TACKLE"], "grocer": ["GENERAL STORE"], "pub": ["THE OLD OAR"], "fishmonger": ["SMOKED TROUT"], "baker": ["BAKERY"], "gifts": ["POSTCARDS & GIFTS"], "newsagent": ["NEWSAGENT"]}
+   },
+   "Boathouse": {
+    "zones": [{"zone": "waterfront", "at": [-250, -2000], "radius": 105}],
+    "shops": {"boat-hire": ["ROWING BOATS"], "cafe": ["BOATHOUSE CAFÉ"], "chandler": ["OARS & ROPES"], "gelato": ["ICE CREAM"], "grocer": ["VILLAGE STORE"], "pub": ["THE HERON"], "baker": ["BAKERY"], "gifts": ["GIFT SHOP"]}
+   },
+   "Spiaggia": {
+    "zones": [{"zone": "works", "at": [-1612, 3526], "radius": 50}, {"zone": "nightlife", "at": [-1960, 3475], "radius": 85}, {"zone": "waterfront", "at": [-1700, 3440], "radius": 175}],
+    "shops": {"fishmonger": ["PESCHERIA"], "seafood": ["TRATTORIA DEL PORTO"], "gelato": ["GELATERIA"], "cafe": ["BAR LA SPIAGGIA"], "grocer": ["ALIMENTARI"], "hotel": ["HOTEL MIRAMARE"], "boat-hire": ["NOLEGGIO PEDALÒ"], "chandler": ["TUTTO PER IL MARE"], "pub": ["BIRRERIA"], "bar": ["BAR TROPICALE"], "arcade": ["SALA GIOCHI"], "records": ["DISCHI"], "late-food": ["PIADINERIA"], "club": ["DISCO ONDA"], "restaurant": ["PIZZERIA"], "garage": ["AUTOFFICINA"], "inn": ["PENSIONE SOLE"]}
+   },
+   "Capo": {
+    "zones": [{"zone": "works", "at": [4675, 3330], "radius": 60}, {"zone": "waterfront", "at": [5000, 3200], "radius": 165}],
+    "shops": {"fishmonger": ["PESCHERIA"], "seafood": ["TRATTORIA DEL PORTO"], "gelato": ["GELATERIA"], "cafe": ["BAR MARINA"], "grocer": ["ALIMENTARI"], "hotel": ["HOTEL DEL CAPO"], "boat-hire": ["NOLEGGIO BARCHE"], "chandler": ["NAUTICA"], "garage": ["AUTOFFICINA"], "hardware": ["FERRAMENTA"], "pub": ["OSTERIA"], "inn": ["LOCANDA"]}
+   },
+   "Faro": {
+    "zones": [{"zone": "waterfront", "at": [3920, 3790], "radius": 120}],
+    "shops": {"fishmonger": ["PESCHERIA"], "seafood": ["TRATTORIA DEL PORTO"], "gelato": ["GELATERIA"], "cafe": ["BAR DEL FARO"], "grocer": ["ALIMENTARI"], "boat-hire": ["GITE IN BARCA"], "hotel": ["ALBERGO FARO"], "pub": ["OSTERIA"], "baker": ["PANIFICIO"]}
+   },
+   "Porto Levante": {
+    "zones": [{"zone": "works", "at": [-2550, 3972], "radius": 60}, {"zone": "waterfront", "at": [-2350, 4100], "radius": 150}],
+    "shops": {"fishmonger": ["PESCHERIA"], "seafood": ["TRATTORIA DEL PORTO"], "gelato": ["GELATERIA"], "cafe": ["BAR LEVANTE"], "grocer": ["ALIMENTARI"], "hotel": ["HOTEL LEVANTE"], "boat-hire": ["NOLEGGIO BARCHE"], "chandler": ["VELERIA"], "joiner": ["MAESTRO D'ASCIA"], "garage": ["MOTORI MARINI"], "pub": ["OSTERIA"], "inn": ["LOCANDA"]}
+   },
+   "Cala Vento": {
+    "zones": [{"zone": "waterfront", "at": [-3540, 4610], "radius": 105}],
+    "shops": {"fishmonger": ["PESCHERIA"], "seafood": ["TRATTORIA DEL PORTO"], "gelato": ["GELATERIA"], "cafe": ["BAR DEL VENTO"], "grocer": ["ALIMENTARI"], "boat-hire": ["SCUOLA DI VELA"], "pub": ["OSTERIA"], "inn": ["LOCANDA DEL VENTO"], "baker": ["PANIFICIO"], "gifts": ["CONCHIGLIE"], "newsagent": ["EDICOLA"]}
+   },
+   "Marina di Mezzo": {
+    "zones": [{"zone": "waterfront", "at": [-1000, 5500], "radius": 130}],
+    "shops": {"fishmonger": ["PESCHERIA"], "seafood": ["TRATTORIA DEL PORTO"], "gelato": ["GELATERIA"], "cafe": ["BAR DELLA MARINA"], "grocer": ["ALIMENTARI"], "hotel": ["ALBERGO MEZZO"], "boat-hire": ["NOLEGGIO BARCHE"], "chandler": ["NAUTICA"], "pub": ["OSTERIA"], "baker": ["PANIFICIO"], "newsagent": ["EDICOLA"]}
+   },
+   "Cala Ponente": {
+    "zones": [{"zone": "waterfront", "at": [-4000, 5560], "radius": 115}],
+    "shops": {"fishmonger": ["PESCHERIA"], "seafood": ["TRATTORIA DEL PORTO"], "gelato": ["GELATERIA"], "cafe": ["BAR TRAMONTO"], "grocer": ["ALIMENTARI"], "hotel": ["HOTEL TRAMONTO"], "boat-hire": ["NOLEGGIO BICI E BARCHE"], "pub": ["OSTERIA"], "inn": ["PENSIONE CALA"], "baker": ["PANIFICIO"], "newsagent": ["EDICOLA"]}
+   },
+   "Cala Bianca": {
+    "zones": [{"zone": "waterfront", "at": [7790, 1700], "radius": 120}],
+    "shops": {"fishmonger": ["PESCHERIA"], "seafood": ["TRATTORIA DEL PORTO"], "gelato": ["GELATERIA"], "cafe": ["BAR SCOGLIO"], "grocer": ["ALIMENTARI"], "boat-hire": ["IMMERSIONI"], "hotel": ["PENSIONE BIANCA"], "pub": ["OSTERIA"], "baker": ["PANIFICIO"], "gifts": ["CONCHIGLIE"]}
+   },
+   "Borgo Lungo": {
+    "zones": [{"zone": "waterfront", "at": [-6180, 6030], "radius": 150}],
+    "shops": {"fishmonger": ["PESCHERIA"], "seafood": ["TRATTORIA DEL PORTO"], "gelato": ["GELATERIA"], "cafe": ["BAR DELLA DIGA"], "grocer": ["ALIMENTARI"], "boat-hire": ["NOLEGGIO BARCHE"], "pub": ["OSTERIA LUNGA"], "inn": ["LOCANDA"], "baker": ["PANIFICIO"], "gifts": ["CONCHIGLIE"], "newsagent": ["EDICOLA"], "chandler": ["RETI E CORDE"]}
+   },
+   "Corvo": {
+    "zones": [{"zone": "waterfront", "at": [8720, 1500], "radius": 125}],
+    "shops": {"fishmonger": ["PESCHERIA"], "seafood": ["TRATTORIA DEL PORTO"], "gelato": ["GELATERIA"], "cafe": ["BAR DEL CORVO"], "grocer": ["ALIMENTARI"], "chandler": ["RETI E CORDE"], "pub": ["OSTERIA"], "inn": ["LOCANDA"], "baker": ["PANIFICIO"], "gifts": ["CONCHIGLIE"], "newsagent": ["EDICOLA"]}
+   },
+   "Fuego": {
+    "zones": [{"zone": "nightlife", "at": [5600, -1200], "radius": 120}, {"zone": "out-of-town", "at": [5600, -1200], "radius": 260}],
+    "shops": {"pub": ["CANTINA FUEGO"], "arcade": ["ARCADE"], "club": ["ROLLER DISCO"], "records": ["RECORDS"], "restaurant": ["TAQUERIA"], "late-food": ["ALL NIGHT GRILL"], "bar": ["COYOTE BAR"], "motel": ["CACTUS MOTEL"], "diner": ["DESERT DINER"], "garage": ["DUST & DIESEL"], "car-wash": ["CAR WASH"], "grocer": ["TRADING POST"]}
+   }
+  }
+ }
+}

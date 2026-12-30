@@ -1,0 +1,4 @@
+{ "pieces": [
+    { "model": "base:scene-charge-dock", "at": [0, 0] },
+    { "model": "base:light-cycle-orange", "at": [-0.5, -2.2], "yaw": -94.93 }
+] }
