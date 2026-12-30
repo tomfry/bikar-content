@@ -25,8 +25,8 @@ or change it. Each script is plain Python 3 with numpy, Pillow, pyproj and tifff
    - samples the LIDAR along it;
    - turns the profile into legs within 35 cm of the ground, with no leg steeper than 11%;
    - writes `heights.png`, an 8 m grid with the road's own height pressed into the cells beside it.
-4. **The rest.** `make_scenery.py <work>` (with `BIKAR_REPO` set to a Bikar checkout, for the roadside scenes it
-   borrows from Velora) writes the following:
+4. **The rest.** `make_scenery.py <work>` (it borrows some roadside scenes from Velora, in this repository's
+   `Maps/velora`) writes the following:
    - `map.json`, with the country as an 800 m grid of regions, forest where OpenStreetMap's woods are, and the River Mole;
    - `theme.json`;
    - `props.json`: the viewpoint, the café stop, beeches and yews on the hanger, and Bikar's base cottages on the real

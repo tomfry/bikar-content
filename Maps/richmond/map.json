@@ -3,7 +3,7 @@
     "name": "Bikar"
   },
   "blurb": "Richmond Park from OpenStreetMap: the park road through its gates, the lodges, the ponds, the woods and every tree the LIDAR saw, on the real ground.",
-  "credits": "Map data © OpenStreetMap contributors (ODbL). Heights and trees: Environment Agency LIDAR, OGL v3.0.",
+  "credits": "Map data © OpenStreetMap contributors (ODbL). Heights and trees: Environment Agency LIDAR (© Environment Agency copyright and/or database right), OGL v3.0.",
   "format": 2,
   "id": "richmond",
   "license": "ODbL-1.0",

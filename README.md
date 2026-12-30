@@ -51,6 +51,8 @@ Run the tools from this repository's root (`Content/` in a Bikar checkout):
   them, its regions, coast and courses into the pack, `bake.py` lays the ground into `Maps/velora/heights.png`,
   `base.py` builds the base, and `lap.py` works out a route's ridden heights as the app does, to check against. (The
   crowds' buggy is made in the app's repository, by `Tools/models/gen/vehicles.py`.)
+- **Streets** (`tools/streets`): the shop fronts and windows the villages and towns wear (`shopfronts.py`, `windows.py`,
+  `windows_town.py`). They need the same environment, and the shop fronts' lettering needs a Mac's fonts.
 - Anything else in a pack (its landmarks, its world's fields, a route's blurb or winds) is edited in `map.json` itself.
   Check every change with `bikar map check Maps/<pack>`.
 
@@ -69,6 +71,6 @@ How to contribute anything else, and how to report a security problem privately,
   contributors, under the Open Database License: `MAP-DATA-LICENSE.md`.
 - A community map's own licence and credits are in its `map.json` (`license`, `credits`).
 - The pictures on Piccadilly's video boards (`Maps/london/textures/board-1.png` to `board-4.png`) are Bikar's own.
-- The textures' sources and authors are in `Base/textures/CREDITS.md`; the rest of Bikar's third-party models and data
-  are credited in Bikar's `NOTICE`.
+- The textures' sources and authors are in `Base/textures/CREDITS.md`, the maps' own pictures in `Maps/CREDITS.md`, and
+  the models and data made by others in `NOTICE`.
 - Everything else is under Bikar's licence, Apache 2.0 (`LICENSE`).

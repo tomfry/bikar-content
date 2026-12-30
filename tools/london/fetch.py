@@ -37,7 +37,7 @@ def table_box():
 BOX = ','.join(f'{v:.4f}' for v in table_box()) if os.path.exists(areas.path('city')) else '0,0,0,0'
 SOUTH = '51.462,-0.172,51.486,-0.136' if areas.NAME == 'london' else BOX
 ENDPOINTS = ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter',
-             'https://overpass.private.coffee/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter']
+             'https://overpass.private.coffee/api/interpreter']
 # BIKAR_OVERPASS=<url> sends every query to that server (when the public ones are full).
 if os.environ.get('BIKAR_OVERPASS'):
     ENDPOINTS = [os.environ['BIKAR_OVERPASS']]

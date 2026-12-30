@@ -1,6 +1,6 @@
 [
   {"id": "rider", "name": "Rider", "category": "riders", "maps": ["*"], "file": "rider", "lods": ["", "-far", "-distant"], "source": "authored", "triangles": [13255, 2376, 608]},
-  {"id": "rider-mars", "name": "Rider on Mars", "category": "riders", "maps": ["olympus", "marswarp", "tour"], "file": "rider-mars", "lods": ["", "-far", "-distant"], "source": "authored", "triangles": [11298, 2318, 572]},
+  {"id": "rider-mars", "name": "Rider on Mars", "category": "riders", "maps": ["tour"], "file": "rider-mars", "lods": ["", "-far", "-distant"], "source": "authored", "triangles": [11298, 2318, 572]},
   {"id": "rider-neon", "name": "Rider in the Neon Quarter", "category": "riders", "maps": ["neon", "grandtour", "tour"], "file": "rider-neon", "lods": ["", "-far", "-distant"], "source": "authored", "triangles": [12110, 2448, 722]},
   {"id": "man", "name": "Man", "category": "people", "maps": ["*"], "file": "man", "lods": ["", "-mid", "-far"], "source": "authored", "triangles": [713, 234, 60], "script": "people"},
   {"id": "woman", "name": "Woman", "category": "people", "maps": ["*"], "file": "woman", "lods": ["", "-mid", "-far"], "source": "authored", "triangles": [724, 236, 60], "script": "people"},
@@ -34,8 +34,8 @@
   {"id": "dog", "name": "Dog", "category": "animals", "maps": ["*"], "file": "dog", "lods": ["", "-far"], "source": "adapted", "triangles": [3000, 500]},
   {"id": "black-cab", "name": "Black cab (TX4)", "category": "vehicles", "maps": ["london", "clapham", "hydepark"], "file": "black-cab", "lods": ["", "-far"], "source": "authored", "triangles": [1940, 304]},
   {"id": "routemaster", "name": "Routemaster bus", "category": "vehicles", "maps": ["london", "clapham", "hydepark"], "file": "routemaster", "lods": ["", "-far"], "source": "authored", "triangles": [1315, 355]},
-  {"id": "tractor", "name": "Tractor", "category": "vehicles", "maps": ["lakeside", "eight", "trefoil", "corniche", "geant", "harbour", "highway", "grandtour", "islands", "marswarp", "tour", "corona", "bianca", "saddle", "orchard", "terrace", "summits"], "file": "tractor", "lods": ["", "-far"], "source": "adapted", "triangles": [14000, 1500]},
-  {"id": "velora-car", "name": "Velora car", "category": "vehicles", "maps": ["lakeside", "eight", "trefoil", "corniche", "geant", "harbour", "highway", "grandtour", "islands", "marswarp", "tour", "corona", "bianca", "saddle", "orchard", "terrace", "summits"], "file": "velora-car", "lods": ["", "-far"], "source": "authored", "triangles": [1162, 248]},
+  {"id": "tractor", "name": "Tractor", "category": "vehicles", "maps": ["lakeside", "eight", "trefoil", "corniche", "geant", "harbour", "highway", "grandtour", "islands", "tour", "corona", "bianca", "saddle", "orchard", "terrace", "summits"], "file": "tractor", "lods": ["", "-far"], "source": "adapted", "triangles": [14000, 1500]},
+  {"id": "velora-car", "name": "Velora car", "category": "vehicles", "maps": ["lakeside", "eight", "trefoil", "corniche", "geant", "harbour", "highway", "grandtour", "islands", "tour", "corona", "bianca", "saddle", "orchard", "terrace", "summits"], "file": "velora-car", "lods": ["", "-far"], "source": "authored", "triangles": [1162, 248]},
   {"id": "starship", "name": "Starship", "category": "vehicles", "maps": [], "file": "starship", "lods": ["", "-far"], "source": "authored", "triangles": [366, 92]},
   {"id": "river-bus", "name": "River bus", "category": "boats", "maps": [], "file": "river-bus", "lods": ["", "-far"], "source": "authored", "triangles": [428, 156]},
   {"id": "barge", "name": "Barge", "category": "boats", "maps": [], "file": "barge", "lods": ["", "-far"], "source": "authored", "triangles": [216, 56]},

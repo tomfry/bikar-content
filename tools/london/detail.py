@@ -32,7 +32,7 @@ LAT0, LON0 = areas.origin()
 KX = math.cos(math.radians(LAT0)) * 111320
 KY = 110574
 SERVERS = ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter',
-           'https://maps.mail.ru/osm/tools/overpass/api/interpreter']
+           'https://overpass.private.coffee/api/interpreter']
 if os.environ.get('BIKAR_OVERPASS'):            # one server for every query (when the public ones are full)
     SERVERS = [os.environ['BIKAR_OVERPASS']]
 # Tiles on a fixed grid of degrees, so a course that grows only adds tiles.

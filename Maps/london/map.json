@@ -3,7 +3,7 @@
     "name": "Bikar"
   },
   "blurb": "Central London from OpenStreetMap: every street, building, bridge and tree where it really is, and the Thames between its real banks.",
-  "credits": "Map data © OpenStreetMap contributors (ODbL). Heights from EU-DEM. Trees: Environment Agency LIDAR and GLA tree data, OGL v3.0.",
+  "credits": "Map data © OpenStreetMap contributors (ODbL). Heights from EU-DEM. Trees: Environment Agency LIDAR (© Environment Agency copyright and/or database right) and GLA tree data, OGL v3.0.",
   "format": 2,
   "id": "london",
   "license": "ODbL-1.0",

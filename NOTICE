@@ -1,0 +1,230 @@
+Bikar's content: maps, models, textures and city data
+Copyright 2026 The Bikar authors
+
+Licensed under the Apache License 2.0 (LICENSE), except what's listed here.
+The app's own notices are in its repository, https://github.com/tomfry/bikar.
+
+Map data
+--------
+
+OpenStreetMap (https://www.openstreetmap.org/copyright)
+  Map data © OpenStreetMap contributors, available under the Open Database
+  License (ODbL) 1.0. Used for the London and Richmond Park maps: streets,
+  buildings, bridges, parks, water and trees (Cities/London,
+  Cities/Richmond, Maps/london, Maps/richmond); for
+  the community maps Box Hill and Cheddar Gorge (community/maps, and
+  packed in ExampleMaps).
+
+EU-DEM (Copernicus Land Monitoring Service)
+  Produced using Copernicus data and information funded by the European Union.
+  Heights for the London map.
+
+Environment Agency LIDAR (https://environment.data.gov.uk/survey)
+  Contains public sector information licensed under the Open Government
+  Licence v3.0. © Environment Agency copyright and/or database right.
+  Ground heights and tree canopy for the London and Richmond Park maps, and
+  ground heights for Box Hill and Cheddar Gorge.
+
+Greater London Authority tree data (https://data.london.gov.uk)
+  Contains public sector information licensed under the Open Government
+  Licence v3.0. Street and park trees for the London map.
+
+Terrain Tiles (https://registry.opendata.aws/terrain-tiles/)
+  Open elevation data from many sources, hosted by AWS Open Data; their
+  attributions are at
+  https://github.com/tilezen/joerd/blob/master/docs/attribution.md.
+  Heights for the Cheddar Gorge map.
+
+Mars 2020 Science Investigation CTX DEM Mosaic (USGS Astrogeology Science
+Center, NASA/JPL/MSSS)
+  Public domain. The ground of Velora's Mars, Jezero crater
+  (Maps/velora/heights.png).
+
+3D models
+---------
+
+The animals (Base/models/animals), the pickups and the tractor
+(vehicles), the fishing, rowing and sailing boats and the ferry (boats), the
+balloons and the airship (aircraft) and the beach huts, the country church, the
+windmill, the motel and the wind turbine (buildings) are adapted from models
+their makers share openly, under Creative Commons Attribution
+(https://creativecommons.org/licenses/by/4.0/,
+https://creativecommons.org/licenses/by/3.0/) or CC0.
+Tools/models/adapt.py, in Bikar's repository, adapts them: posed, recoloured, coloured from their
+textures, scaled and simplified into Bikar's levels of detail. Each one's
+source is in Tools/models/adapted.json there and at the top of its files.
+Some of these models have since been made again by Bikar's own scripts; the
+top of each file says how it's made now. Every maker stays credited here.
+
+"Cow frame test" by Nyilonelycompany
+  https://sketchfab.com/3d-models/cow-frame-test-c5782e43dcf442718a25b49bed00f582
+  CC BY 4.0. The cows: Friesian, black, chestnut and white, and Jersey,
+  standing and grazing (cow-*).
+
+"Sheep" by kenchoo
+  https://sketchfab.com/3d-models/sheep-08b05ae799d947f1a68c49b2d661eb53
+  CC BY 4.0. The sheep, white and black, standing and grazing (sheep*).
+
+"border collie" by vicente betoret ferrero
+  https://sketchfab.com/3d-models/border-collie-f5b9cb8ae12b46898afbc0d0e8cc8051
+  CC BY 4.0. The dog (dog*).
+
+"Marmot rig" by quentin.cdt
+  https://sketchfab.com/3d-models/marmot-rig-bf70e9fdea114943b0dc5cff336bf3e0
+  CC BY 4.0. The marmots, on all fours and sitting up (marmot*).
+
+"Walia Ibex (mountain goat)" by yared
+  https://sketchfab.com/3d-models/walia-ibex-mountain-goat-fceb1ae54dfd45009feec0ea970295ea
+  CC BY 4.0. The ibex (ibex*).
+
+"Seagull" by Dayvable
+  https://sketchfab.com/3d-models/seagull-dc42ffc81c86480e9e7f7752fa134174
+  CC BY 4.0. The gull (gull*).
+
+"Heron" by Poly by Google, from Poly Pizza
+  https://poly.pizza/m/74guNhJR5Ij
+  CC BY 3.0. The heron (heron*).
+
+"Old Deer Male" by Čestmír Dammer (CDmir), for the Kelgar project
+  https://opengameart.org/content/old-deer-male
+  CC0. The deer (deer*).
+
+"Chicken (animated)" by Čestmír Dammer (CDmir), for the Kelgar project; its
+texture from photographs by Rick Hoppmann
+  https://opengameart.org/content/chicken-animated
+  CC0. The hen (hen*).
+
+"Horse basemesh" by Sid Ahearne
+  https://sketchfab.com/3d-models/horse-basemesh-0ef074acfc834c769a6ec37d6a4be1b9
+  CC BY 4.0. The horse, standing and grazing (horse*).
+
+"Donkey" by Quaternius, from Poly Pizza
+  https://poly.pizza/m/qmX6nhnvp7
+  CC0. The donkey, standing and grazing (donkey*).
+
+"Goat" by GerardoA400
+  https://sketchfab.com/3d-models/goat-5d7431517b634f4e9e8c0f3729cd9c59
+  CC BY 4.0. The goat, standing and grazing (goat*).
+
+"Domestic Pig - male" by Noa Seller
+  https://sketchfab.com/3d-models/domestic-pig-male-3abdf13ff0c341078526d4a4a79560f5
+  CC BY 4.0. The black pig (pig.*).
+
+"Piglet" by grs (sgrosjean)
+  https://sketchfab.com/3d-models/piglet-8343f141936f4c799ed980a3c7c3ae27
+  CC BY 4.0. The piglet (piglet*).
+
+"Boar" by Polynudj
+  https://sketchfab.com/3d-models/boar-fdd9a3b960994ee3938f3ae45c2bcb37
+  CC BY 4.0. The wild boar (boar*).
+
+"Fox" by Quaternius, from Poly Pizza
+  https://poly.pizza/m/Bc97C66HKi
+  CC0. The fox (fox*).
+
+"Jackrabbit" by Poly by Google, from Poly Pizza
+  https://poly.pizza/m/biNOm96olTH
+  CC BY 3.0. The hare (hare*).
+
+"Mallard Duck - Male" by Yvonne DeBandi
+  https://sketchfab.com/3d-models/mallard-duck-male-8e460c98b5364c55b5ac4260ece97114
+  CC BY 4.0. The mallard (mallard*).
+
+"Swan" by merlincodes
+  https://sketchfab.com/3d-models/swan-56291f4202ba4d6f8755e71109107651
+  CC BY 4.0. The swan (swan*).
+
+"Stork-lowpoly" by Thirrum
+  https://sketchfab.com/3d-models/stork-lowpoly-e449b573c2be4a498f063d22de3248d7
+  CC BY 4.0. The stork (stork*).
+
+"Flamingosf" by kenchoo, rebuilt from "American_flamingo_obj" by
+SAVIA_Colombia (https://sketchfab.com/3d-models/american-flamingo-obj-244fd81d3a7e4810826832e032b86ccf,
+CC BY 4.0)
+  https://sketchfab.com/3d-models/flamingosf-1e3177972173413c9533f59395bd4910
+  CC BY 4.0. The flamingo (flamingo*).
+
+"Conquer '89 Pickup - Low poly model" by Daniel Zhabotinsky
+  https://sketchfab.com/3d-models/conquer-89-pickup-low-poly-model-6c48c94be8974dc7a5932f697c0ba68f
+  CC BY 4.0. The pickup truck (pickup*).
+
+"Rusty Old Truck (Free Raw Scan)" by Renafox
+  https://sketchfab.com/3d-models/rusty-old-truck-free-raw-scan-b811ddeee5db4508b3815c64a9d6ab7e
+  CC BY 4.0. The rusty truck (pickup-rusty*).
+
+"Tractor" by le0tard
+  https://sketchfab.com/3d-models/tractor-278fc1e0516c401eba358d3aa2e55635
+  CC BY 4.0. The tractor (tractor*).
+
+"Large Beach Hut 1" by rhcreations
+  https://sketchfab.com/3d-models/large-beach-hut-1-fde51449d03840528d31d060597c53e5
+  CC BY 4.0. The beach huts (beach-hut*).
+
+"St. Guevroc Chapel" by Loïc Norgeot
+  https://sketchfab.com/3d-models/st-guevroc-chapel-bb4098bdeec84cfbaf0476540662dd37
+  CC BY 4.0. The country church (country-church*).
+
+"Windmill" by Yury Misiyuk
+  https://sketchfab.com/3d-models/windmill-0730705327e045bd8cb98a888bd0f954
+  CC BY 4.0. The windmill (country-windmill*).
+
+"Fishing Ship game-ready asset" by Dominik Biały
+  https://sketchfab.com/3d-models/fishing-ship-game-ready-asset-f791868a8b5f4996a49a3c8cd99336f6
+  CC BY 4.0. The fishing boat (fishing-boat*).
+
+"Old Boat" by donnichols
+  https://sketchfab.com/3d-models/old-boat-a9ce4ca0cac14f448c72bb94ad193437
+  CC BY 4.0. The rowing boats: upright, upturned, the dinghy and the boat
+  drawn up on the beach (rowing-boat*, dinghy*, beach-boat*).
+
+"Tartane" by fan3d
+  https://sketchfab.com/3d-models/tartane-170e890a4f4542dead948b6218ec65ff
+  CC BY 4.0. The sailing boat (yacht-sailing*).
+
+"Paddle Steamer Searadia" by martyn169
+  https://sketchfab.com/3d-models/paddle-steamer-searadia-52b4108f27cf4b7aa211295b8bdd2189
+  CC BY 4.0. The island ferry (ferry*).
+
+"UNDERPOLY: Free Hot-Air Balloons" by UNDERPOLY Project
+  https://sketchfab.com/3d-models/underpoly-free-hot-air-balloons-e57c211493db4b4fba6474e608a6e696
+  CC BY 4.0. The hot-air balloons (balloon-*).
+
+"UNDERPOLY: Free Generic Airship" by UNDERPOLY Project
+  https://sketchfab.com/3d-models/underpoly-free-generic-airship-4e02f913150b4dbb8aefa40742f4fc33
+  CC BY 4.0. The airship, repainted (airship*).
+
+"Roadside Motel" by novusod
+  https://sketchfab.com/3d-models/roadside-motel-f52cfdfa6711424289ecc9df463acede
+  CC BY 4.0. The motel (motel*).
+
+"Game Ready Wind Turbine (Animated)" by ThomasRedfern12
+  https://sketchfab.com/3d-models/game-ready-wind-turbine-animated-72cf2bacbe3e4bb9901280be9ce96514
+  CC BY 4.0. The wind turbine (wind-turbine*).
+
+Human Base Meshes, version 1.4.1, by Blender Studio and community contributors
+  https://www.blender.org/download/demo-files/
+  CC0. The heads the riders' and the crowd's are made from
+  (Tools/models/heads in Bikar's repository).
+
+Textures
+--------
+
+ambientCG (https://ambientcg.com) and Poly Haven (https://polyhaven.com)
+  CC0 1.0 (public domain). The photographed surfaces some of Bikar's own
+  models are drawn with: timber, weathered and painted planks, bark (pine,
+  oak and palm), thatch, stone wall, cut and mossy stone, brick, render,
+  concrete, cobbles, gravel, rock, a cliff's strata, roof tiles, slates,
+  painted, rusty and corrugated metal, riveted plate, rubber, canvas,
+  knitted and denim cloth, and the village houses' plaster, stone, logs,
+  boards, slates, shingles and tiles
+  (Base/textures; each source and author is in its
+  CREDITS.md).
+
+Everything else
+---------------
+
+The example maps Inferno Run and The Blocklands are made by the Bikar authors
+and are under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), as
+their map.json files say. The maps' own textures are listed in
+Maps/CREDITS.md. Everything else is made by the Bikar authors, mostly by
+scripts, and is under the Apache License 2.0.

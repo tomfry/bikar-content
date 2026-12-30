@@ -27,10 +27,11 @@ The same files also hold heights and trees from public sector sources, used unde
 - Contains public sector information licensed under the Open Government Licence v3.0: Environment Agency LIDAR (ground
   heights and tree canopy) and Greater London Authority tree data.
   Box Hill's and Cheddar Gorge's heights are Environment Agency LIDAR too.
+  © Environment Agency copyright and/or database right.
 - Produced using Copernicus data and information funded by the European Union: EU-DEM heights.
 
 Cheddar Gorge's heights beyond the LIDAR are from [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (AWS Open
-Data).
+Data), whose sources ask for [their own credits](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
 
 ## Everything else
 
@@ -39,7 +40,7 @@ Data).
   (USGS Astrogeology, Mars 2020 CTX DEM mosaic).
 - The example maps Inferno Run and The Blocklands are under CC BY 4.0, as their `map.json` files say.
 - Most of the 3D models and some of the textures are made by the Bikar authors, under the Apache License 2.0. The rest are
-  adapted from others' work under CC BY 4.0, CC BY 3.0 or CC0: Bikar's [NOTICE](https://github.com/tomfry/bikar/blob/main/NOTICE) credits each model, and
+  adapted from others' work under CC BY 4.0, CC BY 3.0 or CC0: [NOTICE](NOTICE) credits each model, and
   `Base/textures/CREDITS.md` each texture.
 
 ## Credits in the app

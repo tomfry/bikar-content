@@ -481,7 +481,7 @@ write("scenes/cafe-stop.json", cafe_scene)
 
 # The roadside's scenes, borrowed from Bikar's own island (all of them Bikar's base models): farms, sheep and cows in
 # the fields, timber and stumps in the woods, a cairn on top of the climb, a fingerpost.
-VELORA = os.path.join(os.environ.get("BIKAR_REPO", ""), "Content/Maps/velora")
+VELORA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../../Maps/velora")
 BORROW = ["farmstead", "sheep-fold", "cow-pasture", "hay-cart", "trough-gate", "scarecrow", "orchard",
           "timber-landing", "stumps", "mushroom-bank", "forestry-sign", "summit", "fingerpost"]
 vr = json.load(open(os.path.join(VELORA, "roadside.json")))
